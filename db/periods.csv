@@ -39,7 +39,7 @@ king_south_light,0600-01-01,1300-01-01,31,,king_south_light_c,,,0500-01-01,1400-
 king_south,BCE0320-01-01,BCE0031-01-01,31,,king_south1,king_south,,BCE0320-01-01,BCE0031-01-01,TRUE
 king_south2,1870-01-01,2060-01-01,31,king_south2,king_south3,,,1870-01-01,2060-01-01,TRUE
 time_of_end,1914-11-13,2060-01-01,25,time_of_end,time_of_end2,,,1914-11-13,2060-01-01,TRUE
-suryavaman2,1113-01-01,1150-01-01,40.8,suryavaman2, ,,,1113-01-01,1150-01-01,TRUE
+suryavarman2,1113-01-01,1150-01-01,40.8,suryavarman2, ,,,1113-01-01,1150-01-01,TRUE
 notre-dame,1163-01-01,1260-01-01,38.5,notre-dame, ,,,1163-01-01,1260-01-01,TRUE
 daniel2_iron,0300-01-01,1050-01-01,36.5,,daniel2_iron_c,,,0250-01-01,1130-01-01,FALSE
 Babylon2,BCE0607-01-01,BCE0539-01-01,33.5,,Babylon_c,,no explanation,BCE0607-01-01,BCE0539-01-01,TRUE
@@ -47,7 +47,7 @@ Medopersia,BCE0539-01-01,BCE0331-01-01,34.5,,Medopersia_c,Medopersia,,BCE0539-01
 Greece,BCE0331-01-01,BCE0063-01-01,35.5,,Greece_c,Greece,,BCE0331-01-01,BCE0063-01-01,TRUE
 Rome,BCE0063-01-01,0070-01-01,36.5,,Rome_c,Rome,,BCE0063-01-01,0100-01-01,TRUE
 Angloamerica2,1914-11-13,2060-01-01,36.5,Angloamerica2,Angloamerica_c,,,1914-11-13,2060-01-01,TRUE
-infliction2,BCE1913-04-01,BCE1513-04-01,4.9,,infliction1,infliction2,,BCE1913-04-01,BCE1513-04-01,TRUE
+affliction2,BCE1913-04-01,BCE1513-04-01,4.9,,affliction1,affliction2,,BCE1913-04-01,BCE1513-04-01,TRUE
 qing-dynasty,1636-01-01,1912-01-01,41,qing-dynasty,qing-dynasty_c,,,1636-01-01,1912-01-01,TRUE
 ming-dynasty,1368-01-01,1644-01-01,42,ming-dynasty,ming-dynasty_c,,,1368-01-01,1644-01-01,TRUE
 yuan-dynasty,1271-01-01,1368-01-01,43,yuan-dynasty,yuan-dynasty_c,,,1271-01-01,1368-01-01,TRUE
@@ -69,7 +69,7 @@ tang-dynasty2,0705-01-01,0907-01-01,43,,tang-dynasty2_c,tang-dynasty2,,0705-01-0
 wu-zhou,0690-01-01,0705-01-01,44,, ,wu-zhou,,0690-01-01,0705-01-01,TRUE
 gonghe,BCE0841-01-01,BCE0828-01-01,43.2,gonghe, ,,,BCE0841-01-01,BCE0828-01-01,TRUE
 siloam-tunnel,BCE0740-01-01,BCE0732-01-01,36.5,siloam-tunnel, ,,,BCE0742-01-01,BCE0732-01-01,TRUE
-millenium,2060-01-01,2120-01-01,30,millenium, ,,2120-2150_2320-2350,2060-01-01,2150-01-01,TRUE
+millennium,2060-01-01,2120-01-01,30,millennium, ,,2120-2150_2320-2350,2060-01-01,2150-01-01,TRUE
 khmer_empire,0802-01-01,1431-01-01,39.7,khmer_empire,khmer_empire_c,,,0802-01-01,1431-01-01,TRUE
 byzantine_empire,0330-01-01,1453-01-01,35.4,byzantine_empire,byzantine_empire_c,,,0330-01-01,1453-01-01,TRUE
 ottoman_empire,1299-01-01,1922-01-01,38.5,,ottoman_empire_c,ottoman_empire,,1299-01-01,1922-01-01,TRUE

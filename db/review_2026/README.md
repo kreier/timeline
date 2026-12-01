@@ -19,6 +19,10 @@ Every dictionary on `6.12` has **572 data rows** (**539 active**, 33 `deprecated
 | **Chinese** (`zh`) | [dictionary_zh.csv](../dictionary_zh.csv) | 61 / 539 | **Applied & Pushed** | 161 updated | `b222c28` | [dictionary_zh_review.md](./dictionary_zh_review.md) |
 | **French** (`fr`) | [dictionary_fr.csv](../dictionary_fr.csv) | 149 / 539 | **Applied & Pushed** | 90 updated | `ee3376e` | [dictionary_fr_review.md](./dictionary_fr_review.md) |
 
+### Cross-Repo Follow-up (`6.12`)
+- **Reference `english` sync:** Synced all 54 updated `english` cells from [dictionary_reference.csv](../dictionary_reference.csv) across all 55 non-English dictionaries (2,970 cells updated, preserving existing `text` and `checked` values).
+- **Misspelled key renames (11 keys across 57 dictionaries, 8 data CSVs, `python/6000.py`, and `python/reportlab_6000.py`):** `Jeoahaz` → `Jehoahaz2` (preserving `Jehoahaz` for Judah at `kings.csv` L21), `JeoahazJehoash` → `JehoahazJehoash`, `Schallum` → `Shallum`, `Habakuk` → `Habakkuk`, `Schammah` → `Shammah`, `suryavaman2` → `suryavarman2`, `annointed` → `anointed`, `millenium` → `millennium`, and `infliction` / `infliction1` / `infliction2` → `affliction` / `affliction1` / `affliction2`.
+
 ---
 
 ## 2. Common Cross-Language Failure Patterns
