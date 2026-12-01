@@ -1,15 +1,16 @@
 # 2026 Dictionary Translation Review (`db/review_2026/`)
 
-This folder tracks the 2026 quality audit of translation dictionaries (`db/dictionary_<lang>.csv`) on branch `6.12`, plus reusable review instructions distilled from the first 7 languages so future batches can follow the same methodology.
+This folder tracks the 2026 quality audit of translation dictionaries (`db/dictionary_<lang>.csv`) and the English source (`db/dictionary_en.csv` + `db/dictionary_reference.csv`) on branch `6.12`, plus reusable review instructions distilled from Batch 1 so future batches can follow the same methodology.
 
 ---
 
-## 1. Review Status (Batch 1 — 7 Languages)
+## 1. Review Status (Batch 1 — 8 Languages + Reference Source)
 
-Every dictionary on `6.12` has **572 data rows** (**539 active**, 33 `deprecated`). Only column 1 (`text`) of active rows is edited; `deprecated` rows and all other columns remain untouched.
+Every dictionary on `6.12` has **572 data rows** (**539 active**, 33 `deprecated`). Only column 1 (`text`) of active rows is edited in language dictionaries (plus `english` in `dictionary_en.csv` and `dictionary_reference.csv`); keys, `deprecated` rows, and all other columns remain untouched.
 
 | Language | File | `checked=True` (before audit) | Status | Rows Changed / Flagged | Commit | Review Log |
 |---|---|---:|---|---:|---|---|
+| **English** (`en` + `reference`) | [dictionary_en.csv](../dictionary_en.csv) / [dictionary_reference.csv](../dictionary_reference.csv) | 536 / 539 | **Applied & Pushed** | 57 updated (54 ref) | `a9af930` | [dictionary_en_review.md](./dictionary_en_review.md) |
 | **Lao** (`lo`) | [dictionary_lo.csv](../dictionary_lo.csv) | 26 / 539 | **Applied & Pushed** | 288 updated | `fedb777` | [dictionary_lo_review.md](./dictionary_lo_review.md) |
 | **Vietnamese** (`vi`) | [dictionary_vi.csv](../dictionary_vi.csv) | 499 / 539 | **Applied & Pushed** | 80 updated | `7260f45` | [dictionary_vi_review.md](./dictionary_vi_review.md) |
 | **German** (`de`) | [dictionary_de.csv](../dictionary_de.csv) | 538 / 539 | **Applied & Pushed** | 49 updated | `043bca1` | [dictionary_de_review.md](./dictionary_de_review.md) |
