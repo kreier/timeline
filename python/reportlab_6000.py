@@ -704,7 +704,7 @@ def create_periods(edition):
         y_box = y_position(row.row_y)
         # x_boxwidth = (end - start) * dots_year
         x_boxwidth = x_position(end) - x_position(start) 
-        if row.key == "millenium" and edition == "print":
+        if row.key == "millennium" and edition == "print":
             x_boxwidth = x_position(end + 230) - x_position(start) 
         co = color[f"{row.key}"]
         c.setFillColorRGB(co[0], co[1], co[2])
