@@ -3,7 +3,7 @@
 # Update 2026: multi-provider automated translation suggestions (Step 10).
 
 # dictionary_reference.csv has 'key', 'version', 'english', 'notes', 'tag'                 and               'link' - 2026-06-30
-# dictionary_XX.csv        has 'key', 'text',    'english', 'notes', 'tag', 'checked', 'checked_by', 'date', 'link', 'google', 'chatgpt', 'gemini', 'claude', 'deepl'
+# dictionary_XX.csv        has 'key', 'text',    'english', 'notes', 'tag', 'checked', 'checked_by', 'date', 'link', 'google', 'chatgpt', 'gemini', 'claude', 'deepl', 'shortened'
 
 # Step 1: Compare the number of keys in both dictionaries and report differences
 # Step 2: Find keys that are in dict_translated but not in dict
@@ -131,11 +131,11 @@ def check_existing(language, filename):
 
 
         # Step 3: Check if dict_translated has the required columns
-        required_cols = ["key", "text", "english", "notes", "tag", "checked", "checked_by", "date", "link", "google", "chatgpt", "gemini", "claude", "deepl"]
+        required_cols = ["key", "text", "english", "notes", "tag", "checked", "checked_by", "date", "link", "google", "chatgpt", "gemini", "claude", "deepl", "shortened"]
         # Add missing columns to dict_translated
         for col in required_cols:
             if col not in dict_translated.columns:
-                dict_translated[col] = " "   # or use None / pd.NA if you prefer
+                dict_translated[col] = False if col == "shortened" else " "  # or use None / pd.NA if you prefer
                 print(f"Added missing column: {col}")
         # Reorder columns in dict_translated
         dict_translated = dict_translated[required_cols]
@@ -225,6 +225,7 @@ def check_existing(language, filename):
             dict_translated["checked"] = dict_translated["checked"].astype("boolean")
             # Step 3: fill missing values with False
             dict_translated["checked"] = dict_translated["checked"].fillna(False)
+            dict_translated["shortened"] = False
             print("Updated dict_translated with cleaned 'checked' column:")
             print(dict_translated.head())
         # Ensure column is strictly boolean
