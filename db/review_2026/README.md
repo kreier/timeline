@@ -21,7 +21,30 @@ Every dictionary on `6.12` has **572 data rows** (**539 active**, 33 `deprecated
 
 ### Cross-Repo Follow-up (`6.12`)
 - **Reference `english` sync:** Synced all 54 updated `english` cells from [dictionary_reference.csv](../dictionary_reference.csv) across all 55 non-English dictionaries (2,970 cells updated, preserving existing `text` and `checked` values).
-- **Misspelled key renames (11 keys across 57 dictionaries, 8 data CSVs, `python/6000.py`, and `python/reportlab_6000.py`):** `Jeoahaz` → `Jehoahaz2` (preserving `Jehoahaz` for Judah at `kings.csv` L21), `JeoahazJehoash` → `JehoahazJehoash`, `Schallum` → `Shallum`, `Habakuk` → `Habakkuk`, `Schammah` → `Shammah`, `suryavaman2` → `suryavarman2`, `annointed` → `anointed`, `millenium` → `millennium`, and `infliction` / `infliction1` / `infliction2` → `affliction` / `affliction1` / `affliction2`.
+- **Misspelled key renames (11 keys across 57 dictionaries, 8 data CSVs, `python/6000.py`, and `python/reportlab_6000.py`):** `Jeoahaz` → `Jehoahaz2` (preserving `Jehoahaz` for Judah at `kings.csv` L21), `JeoahazJehoash` → `JehoahazJehoash`, `Schallum` → `Shallum`, `Habakuk` → `Habakkuk`, `Schammah` → `Shammah`, `suryavaman2` → `suryavarman2`, `annointed` → `anointed`, `millenium` → `millennium`, and `infliction` / `infliction1` / `infliction2` → `affliction` / `affliction1` / `affliction2` (`e1542cd`).
+
+## Batch 2 Review Status (15 Languages)
+
+| Language | File | `checked=True` (before audit) | Status | Rows Changed | Commit | Review Log |
+|---|---|---:|---|---:|---|---|
+| **Greek** (`el`) | [dictionary_el.csv](../dictionary_el.csv) | 77 / 539 | **Applied & Pushed** | 222 updated | `b9ea238` | [dictionary_el_review.md](./dictionary_el_review.md) |
+| **Finnish** (`fi`) | [dictionary_fi.csv](../dictionary_fi.csv) | 212 / 539 | **Applied & Pushed** | 136 updated | `8d72a95` | [dictionary_fi_review.md](./dictionary_fi_review.md) |
+| **Armenian** (`hy`) | [dictionary_hy.csv](../dictionary_hy.csv) | 143 / 539 | **Applied & Pushed** | 268 updated | `68fcb55` | [dictionary_hy_review.md](./dictionary_hy_review.md) |
+| **Italian** (`it`) | [dictionary_it.csv](../dictionary_it.csv) | 200 / 539 | **Applied & Pushed** | 233 updated | `b5e1f5b` | [dictionary_it_review.md](./dictionary_it_review.md) |
+| **Dutch** (`nl`) | [dictionary_nl.csv](../dictionary_nl.csv) | 137 / 539 | **Applied & Pushed** | 147 updated | `8e1480e` | [dictionary_nl_review.md](./dictionary_nl_review.md) |
+| **Norwegian** (`no`) | [dictionary_no.csv](../dictionary_no.csv) | 33 / 539 | **Applied & Pushed** | 238 updated | `73c48b7` | [dictionary_no_review.md](./dictionary_no_review.md) |
+| **Japanese** (`ja`) | [dictionary_ja.csv](../dictionary_ja.csv) | 27 / 539 | **Applied & Pushed** | 165 updated | `1c90b64` | [dictionary_ja_review.md](./dictionary_ja_review.md) |
+| **Sinhala** (`si`) | [dictionary_si.csv](../dictionary_si.csv) | 29 / 539 | **Applied & Pushed** | 197 updated | `55dbb9c` | [dictionary_si_review.md](./dictionary_si_review.md) |
+| **Igbo** (`ig`) | [dictionary_ig.csv](../dictionary_ig.csv) | 78 / 539 | **Applied & Pushed** | 312 updated | `52db746` | [dictionary_ig_review.md](./dictionary_ig_review.md) |
+| **Khmer** (`km`) | [dictionary_km.csv](../dictionary_km.csv) | 28 / 539 | **Applied & Pushed** | 265 updated | `35a3e29` | [dictionary_km_review.md](./dictionary_km_review.md) |
+| **Khmer (Arabic numerals)** (`kman`) | [dictionary_kman.csv](../dictionary_kman.csv) | 29 / 539 | **Applied & Pushed** | 299 updated | `72fe436` | [dictionary_kman_review.md](./dictionary_kman_review.md) |
+| **Cebuano** (`ceb`) | [dictionary_ceb.csv](../dictionary_ceb.csv) | 26 / 539 | **Applied & Pushed** | 219 updated | `65d4ee3` | [dictionary_ceb_review.md](./dictionary_ceb_review.md) |
+| **Iloko** (`ilo`) | [dictionary_ilo.csv](../dictionary_ilo.csv) | 168 / 539 | **Applied & Pushed** | 185 updated | `1b00a9d` | [dictionary_ilo_review.md](./dictionary_ilo_review.md) |
+| **Tagalog** (`tl`) | [dictionary_tl.csv](../dictionary_tl.csv) | 33 / 539 | **Applied & Pushed** | 152 updated | `d37eeb3` | [dictionary_tl_review.md](./dictionary_tl_review.md) |
+| **Kankana-ey** (`kne`) | [dictionary_kne.csv](../dictionary_kne.csv) | 128 / 539 | **Applied & Pushed** | 241 updated | `edb8daa` | [dictionary_kne_review.md](./dictionary_kne_review.md) |
+
+- **Igbo (`ig`) era verification:** Standardized all active era markers to **`T.O.N.K.` / `O.N.K.`** after verifying the official JW Igbo NWT Appendix B Daniel 2 chart (`jw.org/ig`).
+- **Blank-row & variant completions:** Populated all **109** blank active rows in `kman` from corrected `km` text using Arabic numerals (`0–9`, stripping edge/punctuation `\u200b` while keeping internal Khmer word-segmentation `\u200b`), and populated all **89** blank active rows in `kne` plus fixed `years_age` (L18 `ay tawen`).
 
 ---
 
