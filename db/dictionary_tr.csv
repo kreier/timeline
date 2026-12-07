@@ -1,473 +1,473 @@
 key,text,english,notes,tag,checked,checked_by,date,link,google,chatgpt,gemini,claude,deepl,shortened
 version,6.12,6.12, ,float,False, , , , , , , , ,False
-pdf_title,"6,000 Years of Human History — A Timeline","6,000 Years of Human History — A Timeline",2026-12-01,text,False, , , ,6.000 Yıllık İnsanlık Tarihi — Bir Zaman Çizelgesi,6.000 Yıllık İnsanlık Tarihi — Bir Zaman Çizelgesi,İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi,İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi, ,False
-pdf_subject,Timeline of human history from 4000 BCE to present,Timeline of human history from 4000 B.C.E. to present,Timeline of humankind,text,False, , , ,İnsanlık tarihinin MÖ 4000'den günümüze zaman çizelgesi,MÖ 4000'den günümüze insanlık tarihinin zaman çizelgesi,MÖ 4000'den günümüze insanlık tarihi zaman çizelgesi,M.Ö. 4000'den günümüze insanlık tarihinin zaman çizelgesi, ,False
-BCE,B.C.E.,B.C.E.,appendix B9,B9,False, , , , , ,MÖ (Milattan Önce),M.Ö., ,False
-CE,C.E.,C.E., ,B9,False, , , , , ,MS (Milattan Sonra),M.S., ,False
-month,month,month, ,text,False, , , ,ay,ay,ay,ay, ,False
-months,months,months, ,text,False, , , ,aylar,ay,ay,ay, ,False
-day,day,day, ,text,False, , , ,gün,gün,gün,gün, ,False
-days,days,days, ,text,False, , , ,günler,gün,gün,gün, ,False
-to,to,to, ,text,False, , , ,ile,ila,-e kadar,ile, ,False
-Deluge,Deluge,Deluge, ,text,False, , , ,Tufan,Tufan,Tufan,Tufan, ,False
-moses2,1593 to 1473 B.C.E. – 120 years,1593 to 1473 B.C.E. – 120 years, ,text,False, , , ,MÖ 1593 - 1473 – 120 yıl,MÖ 1593 - MÖ 1473 – 120 yıl,MÖ 1593 - 1473 arası – 120 yıl,M.Ö. 1593'ten 1473'e kadar – 120 yıl, ,False
-temple1,Nisan 1513 B.C.E. to Ziv 1034 B.C.E.,Nisan 1513 B.C.E. to Ziv 1034 B.C.E., ,text,False, , , ,Nisan 1513 M.Ö. MÖ 1034'te Ziv'e.,MÖ Nisan 1513'ten MÖ Ziv 1034'e,Nisan MÖ 1513 ile Ziv MÖ 1034 arası,M.Ö. 1513 Nisan ayından M.Ö. 1034 Ziv ayına kadar, ,False
-69weeks,Jesus baptized autumn 29 C.E.,Jesus baptized autumn 29 C.E., ,text,False, , , ,İsa MS 29 sonbaharında vaftiz etti.,İsa'nın vaftiz edilmesi 29 sonbaharı M.S.,"İsa'nın vaftiz edilmesi, sonbahar MS 29",İsa M.S. 29 sonbaharında vaftiz edildi, ,False
-year,year,year,"timespan, age (Adam was 130 years old when Shem was born)",text,False, , , ,yıl,yıl,yıl,yıl, ,False
-years,years,years, ,text,False, , , ,yıllar,yıllar,yıl,yıl, ,False
-years_age,years,years,"years when used as age for a person (different word than years in some languages), like he is 23 years old",text,False, , , ,yıllar,yıllar,yıl,yıl, ,False
+pdf_title,İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi,"6,000 Years of Human History — A Timeline",2026-12-01,text,False, , , ,6.000 Yıllık İnsanlık Tarihi — Bir Zaman Çizelgesi,6.000 Yıllık İnsanlık Tarihi — Bir Zaman Çizelgesi,İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi,İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi, ,False
+pdf_subject,MÖ 4000'den günümüze insanlık tarihinin zaman çizelgesi,Timeline of human history from 4000 B.C.E. to present,Timeline of humankind,text,False, , , ,İnsanlık tarihinin MÖ 4000'den günümüze zaman çizelgesi,MÖ 4000'den günümüze insanlık tarihinin zaman çizelgesi,MÖ 4000'den günümüze insanlık tarihi zaman çizelgesi,M.Ö. 4000'den günümüze insanlık tarihinin zaman çizelgesi, ,False
+BCE,MÖ,B.C.E.,appendix B9,B9,False, , , , , ,MÖ (Milattan Önce),M.Ö., ,False
+CE,MS,C.E., ,B9,False, , , , , ,MS (Milattan Sonra),M.S., ,False
+month,ay,month, ,text,False, , , ,ay,ay,ay,ay, ,False
+months,ay,months, ,text,False, , , ,aylar,ay,ay,ay, ,False
+day,gün,day, ,text,False, , , ,gün,gün,gün,gün, ,False
+days,gün,days, ,text,False, , , ,günler,gün,gün,gün, ,False
+to,ila,to, ,text,False, , , ,ile,ila,-e kadar,ile, ,False
+Deluge,Tufan,Deluge, ,text,False, , , ,Tufan,Tufan,Tufan,Tufan, ,False
+moses2,MÖ 1593'ten 1473'e kadar – 120 yıl,1593 to 1473 B.C.E. – 120 years, ,text,False, , , ,MÖ 1593 - 1473 – 120 yıl,MÖ 1593 - MÖ 1473 – 120 yıl,MÖ 1593 - 1473 arası – 120 yıl,M.Ö. 1593'ten 1473'e kadar – 120 yıl, ,False
+temple1,MÖ 1513 Nisan ayından MÖ 1034 Ziv ayına kadar,Nisan 1513 B.C.E. to Ziv 1034 B.C.E., ,text,False, , , ,Nisan 1513 M.Ö. MÖ 1034'te Ziv'e.,MÖ Nisan 1513'ten MÖ Ziv 1034'e,Nisan MÖ 1513 ile Ziv MÖ 1034 arası,M.Ö. 1513 Nisan ayından M.Ö. 1034 Ziv ayına kadar, ,False
+69weeks,İsa MS 29 sonbaharında vaftiz edildi,Jesus baptized autumn 29 C.E., ,text,False, , , ,İsa MS 29 sonbaharında vaftiz etti.,İsa'nın vaftiz edilmesi 29 sonbaharı M.S.,"İsa'nın vaftiz edilmesi, sonbahar MS 29",İsa M.S. 29 sonbaharında vaftiz edildi, ,False
+year,yıl,year,"timespan, age (Adam was 130 years old when Shem was born)",text,False, , , ,yıl,yıl,yıl,yıl, ,False
+years,yıl,years, ,text,False, , , ,yıllar,yıllar,yıl,yıl, ,False
+years_age,yıl,years,"years when used as age for a person (different word than years in some languages), like he is 23 years old",text,False, , , ,yıllar,yıllar,yıl,yıl, ,False
 age_kings,yaşında kral oldu, ,"if the word ""year"" appears after the numeral, like ""at the age of 35 years""",text,False, , , , , ,yaşında kral oldu, , ,False
-wilderness,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years, ,text,False, , , ,"Çöldeki İsrail, MÖ 1513 ila 1473. – 40 yıl",İsrail çölde MÖ 1513 - MÖ 1473 – 40 yıl,İsrailoğullarının çölde geçirdiği dönem: MÖ 1513 - 1473 – 40 yıl,İsrail çölde M.Ö. 1513'ten 1473'e kadar – 40 yıl, ,False
-timespan_judges,1473 to 1117 B.C.E. – 356 years,1473 to 1117 B.C.E. – 356 years, ,text,False, , , ,MÖ 1473 - 1117 – 356 yıl,MÖ 1473 - MÖ 1117 – 356 yıl,MÖ 1473 - 1117 arası – 356 yıl,M.Ö. 1473'ten 1117'ye kadar – 356 yıl, ,False
-timespan_judges2,Time of the judges,Time of the judges, ,text,False, , , ,Hakimlerin zamanı,Hakimler dönemi,Hakimler dönemi,Hâkimler dönemi, ,False
-temple2,479 years until the temple construction – 1 Kings 6:1,479 years until the temple construction – 1 Kings 6:1,1034 BCE,text,False, , , ,Tapınağın inşasına 479 yıl kaldı – 1 Krallar 6:1,Tapınak inşaatına kadar 479 yıl – 1. Krallar 6:1,Tapınak yapımına kadar 479 yıl – 1. Krallar 6:1,Tapınağın inşasına kadar 479 yıl – 1. Krallar 6:1, ,False
-69weeks2,69 weeks to the Messiah – Daniel 9:25,69 weeks to the Messiah – Daniel 9:25, ,text,False, , , ,Mesih'e 69 hafta kaldı – Daniel 9:25,Mesih'e kadar 69 hafta – Daniel 9:25,Mesih'e kadar 69 hafta – Daniel 9:25,Mesih'e kadar 69 hafta – Daniel 9:25, ,False
-jesus_service,"3.5 years of Jesus service, executed Nisan 14th, 33 C.E.","3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.", ,text,False, , , ,"İsa'nın 3,5 yıllık hizmeti, MS 33 yılının 14 Nisan'ında idam edildi.","İsa'nın 3,5 yıllık hizmeti, MÖ Nisan 14'ünde 33 M.S. idam edildi","İsa'nın 3,5 yıllık hizmeti, MS 33 yılının 14 Nisan günü idamı","İsa'nın 3,5 yıllık hizmeti, M.S. 33'te Nisan ayının 14'ünde idam edildi", ,False
-jesus_life,Jesus born 2 B.C.E.,Jesus born 2 B.C.E., ,text,False, , , ,İsa MÖ 2'de doğdu.,İsa'nın doğumu MÖ 2,İsa'nın doğumu MÖ 2,İsa M.Ö. 2'de doğdu, ,False
-exile,607 to 537 B.C.E. – 70 years (Jeremiah 25:11),607 to 537 B.C.E. – 70 years (Jeremiah 25:11), ,text,False, , , ,MÖ 607 ila 537 – 70 yıl (Yeremya 25:11),MÖ 607 - MÖ 537 – 70 yıl (Yeremya 25:11),MÖ 607 - 537 arası – 70 yıl (Yeremya 25:11),M.Ö. 607'den 537'ye kadar – 70 yıl (Yeremya 25:11), ,False
-exile2,Exile,Exile, ,text,False, , , ,Sürgün,Sürgün,Sürgün,Sürgün, ,False
-7times2,7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23),7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23), ,text,False, , , ,"7 kez – Mesih Krallığının 2520 yılı, MS 1914 (Daniel 4:23)",Mesih Krallığı'na 7 kez – 2520 yıl 1914 M.S. (Daniel 4:23),"7 vakit – Mesih Krallığına kadar 2520 yıl, MS 1914 (Daniel 4:23)","7 dönem – Mesih Krallığı'na kadar 2520 yıl, M.S. 1914 (Daniel 4:23)", ,False
-ww1,World War I – 1914–1918,World War I – 1914–1918, ,text,False, , , ,Birinci Dünya Savaşı – 1914–1918,Birinci Dünya Savaşı – 1914–1918,I. Dünya Savaşı – 1914–1918,I. Dünya Savaşı – 1914–1918, ,False
-ww2,World War II – 1939–1945,World War II – 1939–1945, ,text,False, , , ,İkinci Dünya Savaşı – 1939–1945,İkinci Dünya Savaşı – 1939–1945,II. Dünya Savaşı – 1939–1945,II. Dünya Savaşı – 1939–1945, ,False
-30_year_war,Thirty Years' War in Europe 1618-1648,Thirty Years’ War in Europe 1618-1648, ,text,False, , , ,Avrupa'da Otuz Yıl Savaşları 1618-1648,Avrupa'da Otuz Yıl Savaşı 1618-1648,Avrupa'da Otuz Yıl Savaşları 1618-1648,Avrupa'da Otuz Yıl Savaşları 1618-1648, ,False
-joshua,110 years,110 years, ,text,False, , , ,110 yıl,110 yıl,110 yıl,110 yıl, ,False
-caleb,more than 85 years,more than 85 years, ,text,False, , , ,85 yıldan fazla,85 yıldan fazla,85 yıldan fazla,85 yıldan fazla, ,False
-missionary1,"First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark","First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark", ,text,False, , , ,"Pavlus'un İlk Misyonerlik Yolculuğu, c. Barnabas ve Yuhanna Markos ile MS 47-48","Pavlus'un Birinci Misyon Yolculuğu, yaklaşık M.S. 47-48, Barnaba ve Yuhanna Markos ile birlikte","Pavlus'un Birinci Müjdeleme Yolculuğu, yaklaşık MS 47-48, Barnaba ve Yuhanna Markos ile","Pavlus'un Barnaba ve Yuhanna Markos ile birlikte yaptığı Birinci Misyonerlik Yolculuğu, yaklaşık M.S. 47-48", ,False
-circumcision,"Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.","Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.", ,text,False, , , ,"Antakya'da sünnet meselesi, Kudüs'te konferans c. MS 49","Antakya'da sünnet meselesi, Yaklaşık M.S. 49'da Kudüs konferansı","Antakya'daki sünnet meselesi, Yeruşalim'deki toplantı, yaklaşık MS 49","Antakya'da sünnet sorunu, Yeruşalim'de yaklaşık M.S. 49'da toplantı", ,False
-missionary2,Second Missionary Journey c. 49-52 C.E with Silas (Silvanus),Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus), ,text,False, , , ,İkinci Misyoner Yolculuğu c. MS 49-52 Silas (Silvanus) ile birlikte,İkinci Misyon Yolculuğu yaklaşık M.S. 49-52 Silas (Silvanus) ile,"İkinci Müjdeleme Yolculuğu, yaklaşık MS 49-52, Silas (Silvanus) ile",Silas (Silvanus) ile birlikte yaklaşık M.S. 49-52'de İkinci Misyonerlik Yolculuğu, ,False
-missionary3,Third Missionary Journey c. 52-56 C.E.,Third Missionary Journey c. 52-56 C.E., ,text,False, , , ,Üçüncü Misyonerlik Yolculuğu c. MS 52-56,Üçüncü Misyon Yolculuğu yaklaşık M.S. 52-56,"Üçüncü Müjdeleme Yolculuğu, yaklaşık MS 52-56",Yaklaşık M.S. 52-56'da Üçüncü Misyonerlik Yolculuğu, ,False
-caesarea,Paul in custody in Caesarea c. 56-58 C.E.,Paul in custody in Caesarea c. 56-58 C.E., ,text,False, , , ,Pavlus Kayserya'da gözaltında tutuluyor c. MS 56-58,Pavlus'un Seyris'te yaklaşık M.S. 56-58 gözetim altında,"Pavlus'un Kayseri'de tutukluluğu, yaklaşık MS 56-58",Pavlus yaklaşık M.S. 56-58'de Sezare'de tutuklu, ,False
-rome1,Paul’s first imprisonment in Rome c. 59-61 C.E.,Paul’s first imprisonment in Rome c. 59-61 C.E., ,text,False, , , ,Pavlus'un Roma'daki ilk hapsedilmesi c. MS 59-61,Pavlus'un Roma'daki ilk tutukluluğu yaklaşık M.S. 59-61,"Pavlus'un Roma'daki ilk tutukluluğu, yaklaşık MS 59-61",Pavlus'un Roma'daki birinci tutukluluğu yaklaşık M.S. 59-61, ,False
-rome2,"Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed","Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed", ,text,False, , , ,"Pavlus'un Roma'da ikinci kez hapsedilmesi c. MS 65, Timoteos'un 2. yılı yazıldı, Pavlus idam edildi","Pavlus'un Roma'daki ikinci tutukluluğu yaklaşık M.S. 65, 2. Timoteos yazıldı, Pavlus idam edildi","Pavlus'un Roma'daki ikinci tutukluluğu, yaklaşık MS 65, 2. Timoteos'un yazılması, Pavlus'un idamı","Pavlus'un Roma'daki ikinci tutukluluğu yaklaşık M.S. 65, 2. Timoteos yazıldı, Pavlus idam edildi", ,False
-event_exodus,"Exodus from Egypt on Nisan 14th, 1513 B.C.E.","Exodus from Egypt on Nisan 14th, 1513 B.C.E.", ,text,False, , , ,MÖ 14 Nisan 1513’te Mısır’dan çıkış.,"MÖ Nisan 14, 1513'te Mısır'dan Çıkış","Mısır'dan çıkış, 14 Nisan MÖ 1513",M.Ö. 1513'te Nisan ayının 14'ünde Mısır'dan Çıkış, ,False
-event_division_kingdom,Division of Israel 997 BCE,Division of Israel 997 B.C.E., ,text,False, , , ,İsrail'in bölünmesi MÖ 997,İsrail'in Bölünmesi MÖ 997,"İsrail'in bölünmesi, MÖ 997",İsrail'in bölünmesi M.Ö. 997, ,False
-event_destruction_samaria,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,text,False, , , ,Samiriye'nin yıkılışı MÖ 740 Asur tarafından,Asur tarafından Samiriye'nin Yıkılması MÖ 740,Samiriye'nin Asur tarafından yıkılışı M.Ö. 740,Samiriye'nin M.Ö. 740'ta Asur tarafından yıkılması, ,False
-event_destruction_jerusalem1,"Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)","Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)", ,text,False, , , ,"Yeruşalim'in Yıkılışı MÖ 607 Babil tarafından, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Babil tarafından Kudüs'ün Yıkılması MÖ 607, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Yeruşalim'in Babil tarafından yıkılışı M.Ö. 607, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Yeruşalim'in M.Ö. 607'de Babil tarafından yıkılması, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)", ,False
-event_temple_rebuilt,Temple in Jerusalem rebuilt 515 B.C.E.,Temple in Jerusalem rebuilt 515 B.C.E., ,text,False, , , ,Kudüs'teki tapınak MÖ 515'te yeniden inşa edildi.,Kudüs'teki Tapınağın Yeniden İnşası MÖ 515,Yeruşalim'deki tapınağın yeniden inşası M.Ö. 515,Yeruşalim'deki tapınak M.Ö. 515'te yeniden inşa edildi, ,False
-event_jerusalem_rebuilt,Jerusalem wall rebuilt 455 B.C.E.,Jerusalem wall rebuilt 455 B.C.E., ,text,False, , , ,Kudüs duvarı MÖ 455'te yeniden inşa edildi.,Kudüs Surlarının Yeniden İnşası MÖ 455,Yeruşalim surlarının yeniden inşası M.Ö. 455,Yeruşalim surları M.Ö. 455'te yeniden inşa edildi, ,False
-event_destruction_jerusalem2,Destruction of Jerusalem 70 C.E. by Rome under Titus,Destruction of Jerusalem 70 C.E. by Rome under Titus, ,text,False, , , ,Kudüs'ün MS 70'de Titus yönetimindeki Roma tarafından yıkılması,Titus'un yönetimindeki Roma tarafından Kudüs'ün Yıkılması M.S. 70,Yeruşalim'in Roma tarafından Titus komutasında yıkılışı M.S. 70,Yeruşalim'in M.S. 70'te Titus komutasındaki Roma tarafından yıkılması, ,False
-event_1914,"End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.","End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",include scripture Luke 21:24,text,False, , , ,"Milletlerin zamanının sonunda (Luka 21:24), Tanrı'nın Krallığı MS 1914'te gökte hüküm sürmeye başlar.","Milletlerin zamanının sonu (Luka 21:24), Tanrı'nın Krallığı'nın M.S. 1914'te gökte hüküm sürmeye başlaması","Milletlerin zamanının sonu (Luka 21:24), Tanrı'nın Krallığı'nın gökte hüküm sürmeye başlaması M.S. 1914","Ulusların zamanının sonu (Luka 21:24), Tanrı'nın Krallığı M.S. 1914'te gökte yönetmeye başladı", ,False
+wilderness,İsrail çölde MÖ 1513'ten 1473'e kadar – 40 yıl,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years, ,text,False, , , ,"Çöldeki İsrail, MÖ 1513 ila 1473. – 40 yıl",İsrail çölde MÖ 1513 - MÖ 1473 – 40 yıl,İsrailoğullarının çölde geçirdiği dönem: MÖ 1513 - 1473 – 40 yıl,İsrail çölde M.Ö. 1513'ten 1473'e kadar – 40 yıl, ,False
+timespan_judges,MÖ 1473'ten 1117'ye kadar – 356 yıl,1473 to 1117 B.C.E. – 356 years, ,text,False, , , ,MÖ 1473 - 1117 – 356 yıl,MÖ 1473 - MÖ 1117 – 356 yıl,MÖ 1473 - 1117 arası – 356 yıl,M.Ö. 1473'ten 1117'ye kadar – 356 yıl, ,False
+timespan_judges2,Hâkimler dönemi,Time of the judges, ,text,False, , , ,Hakimlerin zamanı,Hakimler dönemi,Hakimler dönemi,Hâkimler dönemi, ,False
+temple2,Tapınağın inşasına kadar 479 yıl – 1. Krallar 6:1,479 years until the temple construction – 1 Kings 6:1,1034 BCE,text,False, , , ,Tapınağın inşasına 479 yıl kaldı – 1 Krallar 6:1,Tapınak inşaatına kadar 479 yıl – 1. Krallar 6:1,Tapınak yapımına kadar 479 yıl – 1. Krallar 6:1,Tapınağın inşasına kadar 479 yıl – 1. Krallar 6:1, ,False
+69weeks2,Mesih'e kadar 69 hafta – Daniel 9:25,69 weeks to the Messiah – Daniel 9:25, ,text,False, , , ,Mesih'e 69 hafta kaldı – Daniel 9:25,Mesih'e kadar 69 hafta – Daniel 9:25,Mesih'e kadar 69 hafta – Daniel 9:25,Mesih'e kadar 69 hafta – Daniel 9:25, ,False
+jesus_service,"İsa'nın 3,5 yıllık hizmeti, MS 33'te Nisan ayının 14'ünde idam edildi","3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.", ,text,False, , , ,"İsa'nın 3,5 yıllık hizmeti, MS 33 yılının 14 Nisan'ında idam edildi.","İsa'nın 3,5 yıllık hizmeti, MÖ Nisan 14'ünde 33 M.S. idam edildi","İsa'nın 3,5 yıllık hizmeti, MS 33 yılının 14 Nisan günü idamı","İsa'nın 3,5 yıllık hizmeti, M.S. 33'te Nisan ayının 14'ünde idam edildi", ,False
+jesus_life,İsa MÖ 2'de doğdu,Jesus born 2 B.C.E., ,text,False, , , ,İsa MÖ 2'de doğdu.,İsa'nın doğumu MÖ 2,İsa'nın doğumu MÖ 2,İsa M.Ö. 2'de doğdu, ,False
+exile,MÖ 607'den 537'ye kadar – 70 yıl (Yeremya 25:11),607 to 537 B.C.E. – 70 years (Jeremiah 25:11), ,text,False, , , ,MÖ 607 ila 537 – 70 yıl (Yeremya 25:11),MÖ 607 - MÖ 537 – 70 yıl (Yeremya 25:11),MÖ 607 - 537 arası – 70 yıl (Yeremya 25:11),M.Ö. 607'den 537'ye kadar – 70 yıl (Yeremya 25:11), ,False
+exile2,Sürgün,Exile, ,text,False, , , ,Sürgün,Sürgün,Sürgün,Sürgün, ,False
+7times2,"7 vakit – Mesih Krallığı'na kadar 2520 yıl, MS 1914 (Daniel 4:23)",7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23), ,text,False, , , ,"7 kez – Mesih Krallığının 2520 yılı, MS 1914 (Daniel 4:23)",Mesih Krallığı'na 7 kez – 2520 yıl 1914 M.S. (Daniel 4:23),"7 vakit – Mesih Krallığına kadar 2520 yıl, MS 1914 (Daniel 4:23)","7 dönem – Mesih Krallığı'na kadar 2520 yıl, M.S. 1914 (Daniel 4:23)", ,False
+ww1,I. Dünya Savaşı – 1914–1918,World War I – 1914–1918, ,text,False, , , ,Birinci Dünya Savaşı – 1914–1918,Birinci Dünya Savaşı – 1914–1918,I. Dünya Savaşı – 1914–1918,I. Dünya Savaşı – 1914–1918, ,False
+ww2,II. Dünya Savaşı – 1939–1945,World War II – 1939–1945, ,text,False, , , ,İkinci Dünya Savaşı – 1939–1945,İkinci Dünya Savaşı – 1939–1945,II. Dünya Savaşı – 1939–1945,II. Dünya Savaşı – 1939–1945, ,False
+30_year_war,Avrupa'da Otuz Yıl Savaşları 1618-1648,Thirty Years’ War in Europe 1618-1648, ,text,False, , , ,Avrupa'da Otuz Yıl Savaşları 1618-1648,Avrupa'da Otuz Yıl Savaşı 1618-1648,Avrupa'da Otuz Yıl Savaşları 1618-1648,Avrupa'da Otuz Yıl Savaşları 1618-1648, ,False
+joshua,110 yıl,110 years, ,text,False, , , ,110 yıl,110 yıl,110 yıl,110 yıl, ,False
+caleb,85 yıldan fazla,more than 85 years, ,text,False, , , ,85 yıldan fazla,85 yıldan fazla,85 yıldan fazla,85 yıldan fazla, ,False
+missionary1,"Pavlus'un Barnaba ve Yuhanna Markos ile Birinci Vaizlik Turu, yak. MS 47-48","First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark", ,text,False, , , ,"Pavlus'un İlk Misyonerlik Yolculuğu, c. Barnabas ve Yuhanna Markos ile MS 47-48","Pavlus'un Birinci Misyon Yolculuğu, yaklaşık M.S. 47-48, Barnaba ve Yuhanna Markos ile birlikte","Pavlus'un Birinci Müjdeleme Yolculuğu, yaklaşık MS 47-48, Barnaba ve Yuhanna Markos ile","Pavlus'un Barnaba ve Yuhanna Markos ile birlikte yaptığı Birinci Misyonerlik Yolculuğu, yaklaşık M.S. 47-48", ,False
+circumcision,"Antakya'da sünnet sorunu, Yeruşalim'de yak. MS 49'da toplantı","Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.", ,text,False, , , ,"Antakya'da sünnet meselesi, Kudüs'te konferans c. MS 49","Antakya'da sünnet meselesi, Yaklaşık M.S. 49'da Kudüs konferansı","Antakya'daki sünnet meselesi, Yeruşalim'deki toplantı, yaklaşık MS 49","Antakya'da sünnet sorunu, Yeruşalim'de yaklaşık M.S. 49'da toplantı", ,False
+missionary2,"İkinci Vaizlik Turu, yak. MS 49-52, Silas (Silvanus) ile",Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus), ,text,False, , , ,İkinci Misyoner Yolculuğu c. MS 49-52 Silas (Silvanus) ile birlikte,İkinci Misyon Yolculuğu yaklaşık M.S. 49-52 Silas (Silvanus) ile,"İkinci Müjdeleme Yolculuğu, yaklaşık MS 49-52, Silas (Silvanus) ile",Silas (Silvanus) ile birlikte yaklaşık M.S. 49-52'de İkinci Misyonerlik Yolculuğu, ,False
+missionary3,"Üçüncü Vaizlik Turu, yak. MS 52-56",Third Missionary Journey c. 52-56 C.E., ,text,False, , , ,Üçüncü Misyonerlik Yolculuğu c. MS 52-56,Üçüncü Misyon Yolculuğu yaklaşık M.S. 52-56,"Üçüncü Müjdeleme Yolculuğu, yaklaşık MS 52-56",Yaklaşık M.S. 52-56'da Üçüncü Misyonerlik Yolculuğu, ,False
+caesarea,Pavlus yak. MS 56-58'de Sezare'de tutuklu,Paul in custody in Caesarea c. 56-58 C.E., ,text,False, , , ,Pavlus Kayserya'da gözaltında tutuluyor c. MS 56-58,Pavlus'un Seyris'te yaklaşık M.S. 56-58 gözetim altında,"Pavlus'un Kayseri'de tutukluluğu, yaklaşık MS 56-58",Pavlus yaklaşık M.S. 56-58'de Sezare'de tutuklu, ,False
+rome1,Pavlus'un Roma'daki birinci tutukluluğu yak. MS 59-61,Paul’s first imprisonment in Rome c. 59-61 C.E., ,text,False, , , ,Pavlus'un Roma'daki ilk hapsedilmesi c. MS 59-61,Pavlus'un Roma'daki ilk tutukluluğu yaklaşık M.S. 59-61,"Pavlus'un Roma'daki ilk tutukluluğu, yaklaşık MS 59-61",Pavlus'un Roma'daki birinci tutukluluğu yaklaşık M.S. 59-61, ,False
+rome2,"Pavlus'un Roma'daki ikinci tutukluluğu yak. MS 65, 2. Timoteos yazıldı, Pavlus idam edildi","Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed", ,text,False, , , ,"Pavlus'un Roma'da ikinci kez hapsedilmesi c. MS 65, Timoteos'un 2. yılı yazıldı, Pavlus idam edildi","Pavlus'un Roma'daki ikinci tutukluluğu yaklaşık M.S. 65, 2. Timoteos yazıldı, Pavlus idam edildi","Pavlus'un Roma'daki ikinci tutukluluğu, yaklaşık MS 65, 2. Timoteos'un yazılması, Pavlus'un idamı","Pavlus'un Roma'daki ikinci tutukluluğu yaklaşık M.S. 65, 2. Timoteos yazıldı, Pavlus idam edildi", ,False
+event_exodus,MÖ 1513'te Nisan ayının 14'ünde Mısır'dan Çıkış,"Exodus from Egypt on Nisan 14th, 1513 B.C.E.", ,text,False, , , ,MÖ 14 Nisan 1513’te Mısır’dan çıkış.,"MÖ Nisan 14, 1513'te Mısır'dan Çıkış","Mısır'dan çıkış, 14 Nisan MÖ 1513",M.Ö. 1513'te Nisan ayının 14'ünde Mısır'dan Çıkış, ,False
+event_division_kingdom,İsrail'in bölünmesi MÖ 997,Division of Israel 997 B.C.E., ,text,False, , , ,İsrail'in bölünmesi MÖ 997,İsrail'in Bölünmesi MÖ 997,"İsrail'in bölünmesi, MÖ 997",İsrail'in bölünmesi M.Ö. 997, ,False
+event_destruction_samaria,Samiriye'nin MÖ 740'ta Asur tarafından yıkılması,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,text,False, , , ,Samiriye'nin yıkılışı MÖ 740 Asur tarafından,Asur tarafından Samiriye'nin Yıkılması MÖ 740,Samiriye'nin Asur tarafından yıkılışı M.Ö. 740,Samiriye'nin M.Ö. 740'ta Asur tarafından yıkılması, ,False
+event_destruction_jerusalem1,"Yeruşalim'in MÖ 607'de Babil tarafından yıkılması, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)", ,text,False, , , ,"Yeruşalim'in Yıkılışı MÖ 607 Babil tarafından, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Babil tarafından Kudüs'ün Yıkılması MÖ 607, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Yeruşalim'in Babil tarafından yıkılışı M.Ö. 607, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)","Yeruşalim'in M.Ö. 607'de Babil tarafından yıkılması, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)", ,False
+event_temple_rebuilt,Yeruşalim'deki tapınak MÖ 515'te yeniden inşa edildi,Temple in Jerusalem rebuilt 515 B.C.E., ,text,False, , , ,Kudüs'teki tapınak MÖ 515'te yeniden inşa edildi.,Kudüs'teki Tapınağın Yeniden İnşası MÖ 515,Yeruşalim'deki tapınağın yeniden inşası M.Ö. 515,Yeruşalim'deki tapınak M.Ö. 515'te yeniden inşa edildi, ,False
+event_jerusalem_rebuilt,Yeruşalim surları MÖ 455'te yeniden inşa edildi,Jerusalem wall rebuilt 455 B.C.E., ,text,False, , , ,Kudüs duvarı MÖ 455'te yeniden inşa edildi.,Kudüs Surlarının Yeniden İnşası MÖ 455,Yeruşalim surlarının yeniden inşası M.Ö. 455,Yeruşalim surları M.Ö. 455'te yeniden inşa edildi, ,False
+event_destruction_jerusalem2,Yeruşalim'in MS 70'te Titus komutasındaki Roma tarafından yıkılması,Destruction of Jerusalem 70 C.E. by Rome under Titus, ,text,False, , , ,Kudüs'ün MS 70'de Titus yönetimindeki Roma tarafından yıkılması,Titus'un yönetimindeki Roma tarafından Kudüs'ün Yıkılması M.S. 70,Yeruşalim'in Roma tarafından Titus komutasında yıkılışı M.S. 70,Yeruşalim'in M.S. 70'te Titus komutasındaki Roma tarafından yıkılması, ,False
+event_1914,"Ulusların zamanının sonu (Luka 21:24), Tanrı'nın Krallığı MS 1914'te gökte yönetmeye başladı","End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",include scripture Luke 21:24,text,False, , , ,"Milletlerin zamanının sonunda (Luka 21:24), Tanrı'nın Krallığı MS 1914'te gökte hüküm sürmeye başlar.","Milletlerin zamanının sonu (Luka 21:24), Tanrı'nın Krallığı'nın M.S. 1914'te gökte hüküm sürmeye başlaması","Milletlerin zamanının sonu (Luka 21:24), Tanrı'nın Krallığı'nın gökte hüküm sürmeye başlaması M.S. 1914","Ulusların zamanının sonu (Luka 21:24), Tanrı'nın Krallığı M.S. 1914'te gökte yönetmeye başladı", ,False
 became_king, ,becomes king at age,2025-04-14,text,False, , , ,yaşında kral olur,yaşında kral oluyor, ,yaşında kral oldu, ,False
-vulgate,Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.,Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E., ,text,False, , , ,Jerome tarafından tamamlanan Vulgate (İncil'in Latince çevirisi) c. MS 405,Vulgat'ın (İncil'in Latince çevirisi) Hieronymus tarafından tamamlanması yaklaşık M.S. 405,Vulgate'in Jerome tarafından tamamlanması (Kutsal Kitabın Latince çevirisi) yaklaşık M.S. 405,Yeronimus tarafından tamamlanan Vulgate (İncilin Latince çevirisi) yaklaşık M.S. 405, ,False
-gutenberg,Gutenberg Bible printed 1455,Gutenberg Bible printed 1455, ,text,False, , , ,Gutenberg İncili 1455'te basıldı,Gutenberg İncili'nin basılması 1455,Gutenberg Kutsal Kitabı'nın basılması 1455,Gutenberg İncili 1455'te basıldı, ,False
-erasmus,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516, ,text,False, , , ,Rotterdamlı Desiderius Erasmus tarafından 1516'da yayınlanan Yunanca Hıristiyan Kutsal Yazılarının Yunanca metni,Hıristiyan Yunan Kutsal Yazıları'nın Yunanca metninin Rotterdamlı Desiderius Erasmus tarafından yayınlanması 1516,Hristiyan Yunanca Yazıların Yunanca metninin Rotterdamlı Desiderius Erasmus tarafından yayımlanması 1516,Hristiyan Yunan Yazıları'nın Yunanca metni Desiderius Erasmus tarafından 1516'da yayımlandı, ,False
-luther,Luther Bible translation in September 1522,Luther Bible translation in September 1522, ,text,False, , , ,Eylül 1522'de Luther İncil çevirisi,Luther İncil çevirisi Eylül 1522,Luther Kutsal Kitap çevirisi Eylül 1522,Luther İncili Eylül 1522'de çevrildi, ,False
-tyndale,English Bible translation by Tyndale 1536,English Bible translation by Tyndale 1536, ,text,False, , , ,Tyndale 1536 tarafından İngilizce İncil çevirisi,Tyndale'ın İngilizce İncil çevirisi 1536,Tyndale tarafından İngilizce Kutsal Kitap çevirisi 1536,Tyndale tarafından İngilizce İncil çevirisi 1536, ,False
-king_james,King James Bible 1611,King James Bible 1611, ,text,False, , , ,Kral James İncili 1611,Kral James İncili 1611,Kral James Kutsal Kitabı 1611,Kral James İncili 1611, ,False
-69weeks3,"Jesus starts his service 29 CE (Luke 3:1, 21)","Jesus starts his service 29 C.E. (Luke 3:1, 21)", ,text,False, , , ,"İsa hizmetine MS 29'da başlıyor (Luka 3:1, 21)","İsa hizmetine 29 CE'de başlar (Luka 3:1, 21)","İsa'nın hizmetine başlaması M.S. 29 (Luka 3:1, 21)","İsa M.S. 29'da hizmetine başladı (Luka 3:1, 21)", ,False
-ransom,Middle of week “sacrifice to cease” Daniel 9:27,Middle of week “sacrifice to cease” Daniel 9:27, ,text,False, , , ,Hafta ortası “kurban kesilsin” Daniel 9:27,"Haftanın ortasında ""kurban kesme durur"" Daniel 9:27",Haftanın ortası “kurbanı sona erdirecek” Daniel 9:27,"Haftanın ortasında ""kurban sunmaya son verilecek"" Daniel 9:27", ,False
-cornelius,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E., ,text,False, , , ,Kornelius MS 36 yılında 70 haftanın sonunda (Daniel 9:24) vaftiz etti.,"Kornelius, 70 haftanın sonunda (Daniel 9:24) 36 C.E.'de vaftiz edilir",Kornelius'un 70 haftanın sonunda (Daniel 9:24) M.S. 36'da vaftiz edilmesi,Kornelyus 70 haftanın sonunda (Daniel 9:24) M.S. 36'da vaftiz edildi, ,False
-columbus,End of the pre-columbian period in the Americas 1492,End of the pre-Columbian period in the Americas 1492, ,text,False, , , ,Amerika'da Kolomb öncesi dönemin sonu 1492,Amerika'da Kolomb öncesi dönemin sonu 1492,Amerika kıtasında Kolomb öncesi dönemin sonu 1492,Amerika'da Kolomb öncesi dönemin sonu 1492, ,False
-declaration_independence,Declaration of independence of 13 colonies in America 1776,Declaration of Independence of 13 colonies in America 1776, ,text,False, , , ,Amerika'daki 13 koloninin bağımsızlık ilanı 1776,13 koloninin bağımsızlık bildirgesi Amerika'da 1776,Amerika'daki 13 koloninin bağımsızlık bildirgesi 1776,Amerika'daki 13 koloninin bağımsızlık bildirisi 1776, ,False
-tischendorf,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844, ,text,False, , , ,"Tischendorf, 1844'te 4. yüzyıldan kalma Codex Sinaiticus'u keşfeder","Tischendorf, 1844'te 4. yüzyıldan kalma Sinay Codex'ini keşfeder",Tischendorf'un 4. yüzyıla ait Codex Sinaiticus'u keşfetmesi 1844,Tischendorf 1844'te 4. yüzyıldan kalma Codex Sinaiticus'u keşfetti, ,False
-dead_sea_scrolls,Dead Sea Scrolls written,Dead Sea Scrolls written, ,text,False, , , ,Ölü Deniz Parşömenleri yazılı,Ölü Deniz Parşömenleri yazılmıştır,Ölü Deniz Parşömenleri'nin yazılması,Ölü Deniz Tomarları yazıldı, ,False
-septuagint,Septuagint LXX translated,Septuagint LXX translated, ,text,False, , , ,Septuagint LXX çevrildi,Septuaginta LXX çevrilmiştir,Septuagint LXX çevirisi,Septuagint LXX çevrildi, ,False
-watchtower,The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879,First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879, ,text,False, , , ,“Zion Gözetleme Kulesi ve İsa’nın Varlığının Habercisi” kitabının ilk sayısı 1879’da yayımlandı,"""Zion's Watch Tower and Herald of Christ's Presence"" dergisinin ilk sayısı 1879'da yayımlanır","""Zion’s Watch Tower and Herald of Christ’s Presence"" dergisinin ilk sayısının yayımlanması 1879","""Siyon'un Gözetleme Kulesi ve Mesih'in Varlığının Habercisi""nin ilk sayısı 1879'da yayımlandı", ,False
-jehovahs_witnesses,"The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931","The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",include scripture,text,False, , , ,"Mukaddes Kitap Tetkikçileri yeni bir isim benimsiyor: Yehova'nın Şahitleri (İşaya 43:10, 12), Columbus, Ohio, 1931","İncil Öğrencileri yeni bir isim benimser – Yehova'nın Şahitleri (İşaya 43:10, 12) Columbus, Ohio, 1931","Kutsal Kitap Öğrencileri'nin yeni bir isim alması – Yehova'nın Şahitleri (Yeşaya 43:10, 12), Columbus, Ohio, 1931","Kutsal Kitap Öğrencileri Columbus, Ohio'da 1931'de yeni bir isim benimsedi – Yehova'nın Şahitleri (Yeşaya 43:10, 12)", ,False
-gilead_school,"Watchtower Bible School of Gilead begins on Monday, February 1, 1943","Watchtower Bible School of Gilead begins on Monday, February 1, 1943", ,text,False, , , ,Watchtower Gilead Kutsal Kitap Okulu 1 Şubat 1943 Pazartesi günü başlıyor,Gilead İncil Okulu 1 Şubat 1943 Pazartesi günü eğitime başlar,"Gilead Gözcü Kulesi Kutsal Kitap Okulu'nun başlaması, Pazartesi, 1 Şubat 1943","Gilead Watchtower Kutsal Kitap Okulu Pazartesi, 1 Şubat 1943'te başladı", ,False
-new_world_translation1,"“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible","“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",hightlight reintroduction of Jehovah’s name,text,False, , , ,"18 Haziran 1960'ta İngiltere'nin Manchester kentinde yayımlanan “Kutsal Yazıların Yeni Dünya Çevirisi”, Kutsal Kitabın birçok yerinde Yehova ismini yeniden kullanıyor","""Kutsal Yazıların Yeni Dünya Tercümesi"" İngiltere'nin Manchester kentinde 18 Haziran 1960'da yayımlanır ve İncil'in birçok yerinde Yehova ismini yeniden tanıtır","""Kutsal Yazıların Yeni Dünya Çevirisi""nin Manchester, İngiltere'de 18 Haziran 1960'ta yayımlanması ve Yehova ismini Kutsal Kitabın birçok kısmına geri kazandırması","""Kutsal Yazıların Yeni Dünya Çevirisi"" 18 Haziran 1960'ta İngiltere'nin Manchester şehrinde yayımlandı ve İncil'in birçok bölümüne Yehova adını yeniden kazandırdı", ,False
-new_world_translation2,"Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online","Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",new edition with digital and online in mind,text,False, , , ,"Gözden geçirilmiş “Kutsal Yazıların Yeni Dünya Çevirisi” 2013 yıllık toplantısında yayınlandı, dijital ve çevrimiçi olarak kullanılmak üzere optimize edildi","Revize edilmiş ""Kutsal Yazıların Yeni Dünya Tercümesi"" 2013 yıllık toplantısında yayımlanır ve dijital olarak ve çevrimiçi kullanıma uygun hâle getirilir","Gözden geçirilmiş ""Kutsal Yazıların Yeni Dünya Çevirisi""nin yıllık toplantıda 2013 yılında yayımlanması, dijital ve çevrimiçi kullanım için optimize edilmesi","Yıllık toplantıda 2013'te yayımlanan gözden geçirilmiş ""Kutsal Yazıların Yeni Dünya Çevirisi"", dijital ve çevrimiçi kullanım için optimize edildi", ,False
-cold_war,Geopolitical situation labeled “Cold War” 1945-1991,Geopolitical situation labeled “Cold War” 1945-1991, ,text,False, , , ,“Soğuk Savaş” olarak adlandırılan jeopolitik durum 1945-1991,"""Soğuk Savaş"" olarak etiketlenen jeopolitik durum 1945-1991","""Soğuk Savaş"" olarak adlandırılan jeopolitik durum 1945-1991","Jeopolitik durum ""Soğuk Savaş"" olarak adlandırıldı 1945-1991", ,False
-codex_sinaiticus,Codex Sinaiticus written,Codex Sinaiticus written, ,text,False, , , ,Codex Sinaiticus yazılı,Sinay Codex'i yazılmıştır,Codex Sinaiticus'un yazılması,Codex Sinaiticus yazıldı, ,False
-codex_vaticanus,Codex Vaticanus written,Codex Vaticanus written, ,text,False, , , ,Codex Vatikanus yazılı,Vatikan Codex'i yazılmıştır,Codex Vaticanus'un yazılması,Codex Vaticanus yazıldı, ,False
-leningrad_codex,Leningrad Codex written in Cairo AD 1008,Leningrad Codex written in Cairo 1008 C.E., ,text,False, , , ,Kahire'de MS 1008'de yazılmış Leningrad Kodeksi,Leningrad Codex'i Kahire'de MS 1008'de yazılmıştır,Leningrad Kodeksi'nin Kahire'de M.S. 1008'de yazılması,Leningrad Kodeksi M.S. 1008'de Kahire'de yazıldı, ,False
-john,John writes “revelation” while exiled on Patmos 96-98 C.E.,John writes “Revelation” while exiled on Patmos 96-98 C.E., ,text,False, , , ,Yuhanna MS 96-98'de Patmos'ta sürgündeyken “vahiy” yazıyor.,"Yuhanna Patmos adasında sürgündeyken ""vahiy""i yazar 96-98 C.E.","Yuhanna'nın Patmos'ta sürgündeyken ""Vahiy"" kitabını yazması M.S. 96-98","Yuhanna, sürgünde Patmos'tayken M.S. 96-98'de ""vahiy""i yazdı", ,False
-buddha,The Buddha – Siddhartha Gautama c.563-c.483 B.C.E,The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E., ,text,False, , , ,Buda – Siddhartha Gautama MÖ 563-483 civarı,Buda – Siddhartha Gautama yaklaşık MÖ 563-yaklaşık MÖ 483,Buda – Siddhartha Gautama yaklaşık M.Ö. 563-M.Ö. 483,Buda – Siddhartha Gautama yaklaşık M.Ö. 563 – yaklaşık M.Ö. 483, ,False
-buddha2,Buddha alternatively c. 480-400 B.C.E.,Buddha alternatively c. 480-400 B.C.E., ,text,False, , , ,Buda alternatif olarak c. MÖ 480-400,Buda alternatif olarak yaklaşık MÖ 480-400,Buda'nın alternatif dönemi yaklaşık M.Ö. 480-400,Buda alternatif olarak yaklaşık M.Ö. 480-400, ,False
-mohammed,Mohammed c. 570-632,Mohammed c. 570-632, ,text,False, , , ,Muhammed c. 570-632,Muhammed yaklaşık 570-632,Muhammed yaklaşık 570-632,Muhammed yaklaşık 570-632, ,False
-confucius,Confucius c.551-c.479 B.C.E.,Confucius c. 551–c. 479 B.C.E., ,text,False, , , ,Konfüçyüs MÖ 551-479 civarı,Konfüçyüs yaklaşık MÖ 551-yaklaşık MÖ 479,Konfüçyüs yaklaşık M.Ö. 551-M.Ö. 479,Konfüçyüs yaklaşık M.Ö. 551 – yaklaşık M.Ö. 479, ,False
-hijrah,Hijrah - Journey Mecca to Medina 16 July 622,"Hijrah – Journey from Mecca to Medina, July 16, 622", ,text,False, , , ,Hicret - Mekke'den Medine'ye Yolculuk 16 Temmuz 622,Hicret - Mekke'den Medine'ye yolculuk 16 Temmuz 622,Hicret - Mekke'den Medine'ye yolculuk 16 Temmuz 622,Hicret – Mekke'den Medine'ye Yolculuk 16 Temmuz 622, ,False
-moses_escape,"1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23","1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23", ,text,False, , , ,"MÖ 1553 Musa Mısır'dan kaçmak zorunda - Çıkış 2:15, Elçilerin İşleri 7:23","MÖ 1553 Musa Mısır'dan kaçmak zorunda kalır – Mısır'dan Çıkış 2:15, Elçilerin İşleri 7:23","M.Ö. 1553 Musa'nın Mısır'dan kaçmak zorunda kalması – Çıkış 2:15, Elçilerin İşleri 7:23","M.Ö. 1553 Musa Mısır'dan kaçmak zorunda kaldı – Çıkış 2:15, Elçilerin İşleri 7:23", ,False
-10plagues,1513 B.C.E Egypt receives 10 plagues,1513 B.C.E. Egypt receives 10 plagues, ,text,False, , , ,MÖ 1513 Mısır 10 belayla karşılaştı,MÖ 1513 Mısır 10 felaketi alır,M.Ö. 1513 Mısır'ın 10 belaya uğraması,M.Ö. 1513 Mısır 10 belaya uğradı, ,False
-joseph_sold,Joseph sold as slave at the age of 17 – Gen 37:2,Joseph sold as a slave at the age of 17 – Gen 37:2, ,text,False, , , ,Yusuf 17 yaşındayken köle olarak satıldı – Yaratılış 37:2,Yusuf 17 yaşında köle olarak satılır – Yaratılış 37:2,Yusuf'un 17 yaşında köle olarak satılması – Yaratılış 37:2,Yusuf 17 yaşında köle olarak satıldı – Yar 37:2, ,False
-affliction,400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E,400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E., ,text,False, , , ,"400 yıllık ceza (Elçilerin İşleri 7:6) – İsmail, MÖ 1913",400 yıllık zulüm (Elçilerin İşleri 7:6) – İsmail MÖ 1913,400 yıllık çile (Elçilerin İşleri 7:6) – İsmail M.Ö. 1913,400 yıllık baskı (Elçilerin İşleri 7:6) – İsmail M.Ö. 1913, ,False
-Alexander,Alexander the Great (Daniel 11:3),Alexander the Great (Daniel 11:3), ,text,False, , , ,Büyük İskender (Daniel 11:3),Büyük İskender (Daniel 11:3),Büyük İskender (Daniel 11:3),Büyük İskender (Daniel 11:3), ,False
-persia,"Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)","Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)", ,text,False, , , ,"Büyük Kiros, Kambyses II, Darius I MÖ 490, Xerxes I MÖ 480 (Ester'in kocası, Daniel 11:2)","Büyük Cyrus, Cambyses II, Darius I MÖ 490, Kserkses I MÖ 480 (Ester'in kocası, Daniel 11:2)","Büyük Koreş, Kambises II, Darius I MÖ 490, Kserkses I MÖ 480 (Ester'in eşi, Daniel 11:2)","Büyük Kiros, II. Kambises, I. Darius M.Ö. 490, Kserkses I M.Ö. 480 (Ester'in kocası, Daniel 11:2)", ,False
-king_north,"Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)","Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)", ,text,False, , , ,"Seleucus I Nicator (v5) Suriye'den Antiochus III'e (v10) ve Seleucus IV'ten (v18, 19) Octavianus'a (v20) ve Tiberius'a (v21-24) kadar","Seleucus I Nicator (v5) Suriye'den Antiokhus III'e (v10) ve Seleucus IV'e (v18, 19) Octavian'a (v20) ve Tiberius'a (v21-24) kadar","Selevkos I Nikator (v5), Suriye'den III. Antiokhos'a (v10) ve IV. Selevkos'a (v18, 19), oradan Oktavian'a (v20) ve Tiberius'a (v21-24) kadar","I. Seleukos Nikator (5. ayet) Suriye'den III. Antiokhos'a (10. ayet) ve IV. Seleukos'a (18, 19. ayetler) Octavianus'a (20. ayet) ve Tiberius'a (21-24. ayetler) kadar", ,False
-king_north1,King of the North,King of the North, ,text,False, , , ,Kuzeyin Kralı,Kuzey Kralı,Kuzey Kralı,Kuzey Kralı, ,False
-king_south,"Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.", ,text,False, , , ,"Ptolemy I, II, III, IV (v11, 12), V (v15, 16) Actium 31 B.C.E savaşına.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) MÖ 31 Actium Savaşı'na kadar","Batlamyus I, II, III, IV (v11, 12), V (v15, 16) ve MÖ 31 Aktium savaşına kadar","I., II., III., IV. Ptolemaios (11, 12. ayetler), V. Ptolemaios (15, 16. ayetler) M.Ö. 31'deki Aktium Savaşı'na kadar", ,False
-king_south1,King of the South,King of the South, ,text,False, , , ,Güney Kralı,Güney Kralı,Güney Kralı,Güney Kralı, ,False
-king_south2,"British Empire 1870, Anglo-American World Power since 1914","British Empire 1870, Anglo-American World Power since 1914", ,text,False, , , ,"Britanya İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Kudreti","İngiliz İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Gücü","Britanya İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Gücü","1870'te Britanya İmparatorluğu, 1914'ten itibaren Anglo-Amerikan Dünya Gücü", ,False
-king_south3,King of the South,King of the South, ,text,False, , , ,Güney Kralı,Güney Kralı,Güney Kralı,Güney Kralı, ,False
-king_north2,"Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,text,False, , , ,"İmparator I. William ile Almanya 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","İmparator I. Wilhelm ile Almanya 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Almanya, İmparator I. William ile 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","I. Kaiser Wilhelm ile birlikte Almanya 1871 (28. ayet), 1914 (29. ayet), 1935 (30b. ayet), 1939 (31a. ayet)", ,False
-king_north3,North,North, ,text,False, , , ,Kuzey,Kuzey,Kuzey,Kuzey, ,False
-king_north4,"Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)","Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)", ,text,False, , , ,"Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)", ,False
-king_north5,Russia since 2017 (w20 May),Russia since 2017 (w20 May), ,text,False, , , ,2017'den beri Rusya (20 Mayıs),2017'den beri Rusya (w20 Mayıs),Rusya 2017'den beri (w20 Mayıs),2017'den bu yana Rusya (w20 Mayıs), ,False
-time_of_end,"Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)","Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",scriptures written out,text,False, , , ,"Mesih'in varlığı, bu ortamın sonu (Matta 24:3), son günler (2 Timoteos 3:1)","Mesih'in Varlığı, Dünya Düzeninin Sonu (Matta 24:3), son günler (2. Timoteos 3:1)","Mesih'in hazır bulunuşu, ortamın sonu (Matta 24:3), son günler (2. Timoteos 3:1)","Mesih'in varlığı, düzenlerin sonu (Matta 24:3), son günler (2. Timoteos 3:1)", ,False
-time_of_end2,Last days,Last days, ,text,False, , , ,Son günler,Son günler,Son günler,Son günler, ,False
-suryavarman2,King Suryavarman II builds Angkor Wat 1113-1150,King Suryavarman II builds Angkor Wat 1113-1150, ,text,False, , , ,Kral Suryavarman II Angkor Wat'u inşa etti 1113-1150,Kral Suryavarman II Angkor Wat'ı inşa eder 1113-1150,"Kral Suryavarman II, Angkor Vat'ı inşa eder 1113-1150",Kral II. Suryavarman Angkor Wat'ı 1113-1150'de inşa etti, ,False
-notre-dame,Notre-Dame de Paris built 1163-1260,Notre-Dame de Paris built 1163-1260, ,text,False, , , ,"Notre-Dame de Paris, 1163-1260'ı inşa etti",Notre-Dame de Paris inşa edilir 1163-1260,Notre-Dame de Paris'in inşası 1163-1260,Paris Notre-Dame Katedrali 1163-1260'ta inşa edildi, ,False
-babel,Tower of Babel built,Tower of Babel built, ,text,False, , , ,Babil Kulesi inşa edildi,Babil Kulesi inşa edilmiştir,Babil Kulesi'nin inşası,Babil Kulesi inşa edildi, ,False
-affliction1,400 year infliction,400-year affliction,Acts 7:6,text,False, , , ,400 yıllık ceza,400 yıllık zulüm,400 yıllık çile,400 yıllık baskı, ,False
-Lots_wife,Lot’s wife,Lot’s wife, ,text,False, , , ,Lut'un karısı,Lût'un karısı,Lut'un karısı,Lut'un karısı, ,False
-Lots_daughters,Daughters of Lot,Daughters of Lot, ,text,False, , , ,Lut'un kızları,Lût'un kızları,Lut'un kızları,Lut'un kızları, ,False
-Moab,Moab (older daughter),Moab (older daughter),Genesis 19:37,text,False, , , ,Moab (büyük kızı),Moav (büyük kız),Moav (büyük kız),Moab (büyük kız), ,False
-rosetta,Rosetta stone 196 B.C.E.,Rosetta stone 196 B.C.E., ,text,False, , , ,"Rosetta taşı, MÖ 196.",Rosetta Taşı MÖ 196,Rosetta Taşı MÖ 196,Rosetta Taşı M.Ö. 196, ,False
-Herodotus,"Herodotus c. 484 – c. 425 BC, writes The Histories","Herodotus c. 484–425 B.C.E., writes The Histories",Father of History,text,False, , , ,"Herodot c. 484 – c. MÖ 425, Tarihleri ​​yazıyor","Herodotus MÖ yaklaşık 484 – yaklaşık 425, Herodot Tarihi'ni yazar","Heredot yaklaşık MÖ 484 – MÖ 425, Tarih adlı eseri yazar","Herodotos yaklaşık M.Ö. 484 – yaklaşık M.Ö. 425, Tarihler'i yazdı", ,False
-Aristotle,Aristotle 384 – 322 BC,Aristotle 384 – 322 B.C.E.,"The First Teacher, The Philosopher",text,False, , , ,Aristoteles MÖ 384 – 322,Aristotle MÖ 384 – 322,Aristoteles MÖ 384 – 322,Aristoteles M.Ö. 384 – 322, ,False
-Ptolemy,Ptolemy c 100 – c. 170 C.E.,Ptolemy c. 100 – c. 170 C.E., ,text,False, , , ,Ptolemaios c 100 – c. MS 170,Batlamyus yaklaşık 100 – yaklaşık 170 M.S.,Batlamyus yaklaşık MS 100 – 170,Ptolemaios yaklaşık M.S. 100 – yaklaşık M.S. 170, ,False
-Pythagoras,Pythagoras c. 570 – c. 495 BC,Pythagoras c. 570 – c. 495 B.C.E., ,text,False, , , ,Pisagor c. 570 – c. MÖ 495,Pisagor MÖ yaklaşık 570 – yaklaşık 495,Pisagor yaklaşık MÖ 570 – 495,Pisagor yaklaşık M.Ö. 570 – yaklaşık M.Ö. 495, ,False
-Plato,Plato c. 427 – c. 348 BC,Plato c. 427 – c. 348 B.C.E., ,text,False, , , ,Platon c. 427 – c. MÖ 348,Platon MÖ yaklaşık 427 – yaklaşık 348,Platon yaklaşık MÖ 427 – 348,Platon yaklaşık M.Ö. 427 – yaklaşık M.Ö. 348, ,False
-Socrates,Socrates c. 470 – c. 399 BC,Socrates c. 470 – c. 399 B.C.E., ,text,False, , , ,Sokrates c. 470 – c. MÖ 399,Sokrates MÖ yaklaşık 470 – yaklaşık 399,Sokrates yaklaşık MÖ 470 – 399,Sokrates yaklaşık M.Ö. 470 – yaklaşık M.Ö. 399, ,False
-Josephus,Josephus c. 37 – c. 100 C.E.,Josephus c. 37 – c. 100 C.E., ,text,False, , , ,Josephus c. 37 – c. MS 100,Josephus yaklaşık 37 – yaklaşık 100 M.S.,Flavius Josephus yaklaşık MS 37 – 100,Josephus yaklaşık M.S. 37 – yaklaşık M.S. 100, ,False
-Cicero,Cicero 106–43 BC,Cicero 106–43 BC,"influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",text,False, , , ,Cicero MÖ 106–43,Cicero MÖ 106–43,Çiçero MÖ 106-43,Cicero M.Ö. 106-43, ,False
-lachish_letters,Lachish letters c. 590 B.C.E.,Lachish letters c. 590 B.C.E., ,text,False, , , ,Lakiş harfleri c. MÖ 590,Lakiş mektupları MÖ yaklaşık 590,Lakiş mektupları yaklaşık MÖ 590,Laşiş mektupları yaklaşık M.Ö. 590, ,False
-lachish_reliefs,Lachish reliefs c. 681 B.C.E.,Lachish reliefs c. 681 B.C.E., ,text,False, , , ,Lakiş kabartmaları c. MÖ 681,Lakiş kabartmaları MÖ yaklaşık 681,Lakiş kabartmaları yaklaşık MÖ 681,Laşiş rölyefleri yaklaşık M.Ö. 681, ,False
-mesha_stele,Mesha Stele (Moabite stone) c. 840 B.C.E.,Mesha Stele (Moabite stone) c. 840 B.C.E.,w25/12 study article 50 paragraph 6,text,False, , , ,Mesha Steli (Moabit taşı) c. MÖ 840,Meşa Steli (Moav taşı) MÖ yaklaşık 840,Meşa Yazıtı (Moav Taşı) yaklaşık MÖ 840,Meşa Steli (Moab Taşı) yaklaşık M.Ö. 840, ,False
-gilgamesh,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,text,False, , , ,Gılgamış ve Ağa 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh ve Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gılgamış ve Agga,Gılgamış ve Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,False
-epic_gilgamesh,Epic of Gilgamesh (Sîn-lēqi-unninni),Epic of Gilgamesh (Sîn-lēqi-unninni), ,text,False, , , ,Gılgamış Destanı (Sîn-lēqi-unninni),Gılgamış Destanı (Sîn-lēqi-unninni),Gılgamış Destanı (Sîn-lēqi-unninni),Gılgamış Destanı (Sîn-lēqi-unninni), ,False
-gregorian,Gregorian calendar 1582,Gregorian calendar 1582, ,text,False, , , ,Gregoryen takvimi 1582,Gregoryen takvimi 1582,Gregoryen takvimi 1582,Gregoryen takvimi 1582, ,False
-shang-dynasty,c. 1600-1046 BC,c. 1600-1046 B.C.E., ,text,False, , , ,C. MÖ 1600-1046,MÖ yaklaşık 1600-1046,yaklaşık MÖ 1600-1046,yaklaşık M.Ö. 1600-1046, ,False
-western-zhou,c. 1046-771 BC,c. 1046-771 B.C.E., ,text,False, , , ,C. MÖ 1046-771,MÖ yaklaşık 1046-771,yaklaşık MÖ 1046-771,yaklaşık M.Ö. 1046-771, ,False
-qin-dynasty,Qin 221-207 BC,Qin 221-207 B.C.E., ,text,False, , , ,Qin 221-207 MÖ,Çin MÖ 221-207,Çin Hanedanı MÖ 221-207,Qin M.Ö. 221-207, ,False
-western-han,207 BC – 9 CE,207 BC – 9 CE, ,text,False, , , ,MÖ 207 – MS 9,MÖ 207 – MS 9,MÖ 207 – MS 9,M.Ö. 207 – M.S. 9, ,False
-three-kingdoms,Three kingdoms 220-280 CE,Three kingdoms 220-280 C.E., ,text,False, , , ,Üç krallık MS 220-280,Üç krallık MS 220-280,Üç Krallık 220-280 MS,Üç Krallık M.S. 220-280, ,False
-sixteen-kingdoms,Sixteen kingdoms 304-439 CE,Sixteen kingdoms 304-439 C.E., ,text,False, , , ,On altı krallık 304-439 CE,On Altı Krallık MS 304-439,On Altı Krallık 304-439 MS,On Altı Krallık M.S. 304-439, ,False
+vulgate,"Hieronymus tarafından tamamlanan Vulgata (Kutsal Kitabın Latince çevirisi), yak. MS 405",Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E., ,text,False, , , ,Jerome tarafından tamamlanan Vulgate (İncil'in Latince çevirisi) c. MS 405,Vulgat'ın (İncil'in Latince çevirisi) Hieronymus tarafından tamamlanması yaklaşık M.S. 405,Vulgate'in Jerome tarafından tamamlanması (Kutsal Kitabın Latince çevirisi) yaklaşık M.S. 405,Yeronimus tarafından tamamlanan Vulgate (İncilin Latince çevirisi) yaklaşık M.S. 405, ,False
+gutenberg,Gutenberg Kutsal Kitabı 1455'te basıldı,Gutenberg Bible printed 1455, ,text,False, , , ,Gutenberg İncili 1455'te basıldı,Gutenberg İncili'nin basılması 1455,Gutenberg Kutsal Kitabı'nın basılması 1455,Gutenberg İncili 1455'te basıldı, ,False
+erasmus,Hristiyan Yunan Yazıları'nın Yunanca metni Desiderius Erasmus tarafından 1516'da yayımlandı,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516, ,text,False, , , ,Rotterdamlı Desiderius Erasmus tarafından 1516'da yayınlanan Yunanca Hıristiyan Kutsal Yazılarının Yunanca metni,Hıristiyan Yunan Kutsal Yazıları'nın Yunanca metninin Rotterdamlı Desiderius Erasmus tarafından yayınlanması 1516,Hristiyan Yunanca Yazıların Yunanca metninin Rotterdamlı Desiderius Erasmus tarafından yayımlanması 1516,Hristiyan Yunan Yazıları'nın Yunanca metni Desiderius Erasmus tarafından 1516'da yayımlandı, ,False
+luther,Luther Kutsal Kitabı Eylül 1522'de çevrildi,Luther Bible translation in September 1522, ,text,False, , , ,Eylül 1522'de Luther İncil çevirisi,Luther İncil çevirisi Eylül 1522,Luther Kutsal Kitap çevirisi Eylül 1522,Luther İncili Eylül 1522'de çevrildi, ,False
+tyndale,Tyndale tarafından İngilizce Kutsal Kitap çevirisi 1536,English Bible translation by Tyndale 1536, ,text,False, , , ,Tyndale 1536 tarafından İngilizce İncil çevirisi,Tyndale'ın İngilizce İncil çevirisi 1536,Tyndale tarafından İngilizce Kutsal Kitap çevirisi 1536,Tyndale tarafından İngilizce İncil çevirisi 1536, ,False
+king_james,Kral James Kutsal Kitabı 1611,King James Bible 1611, ,text,False, , , ,Kral James İncili 1611,Kral James İncili 1611,Kral James Kutsal Kitabı 1611,Kral James İncili 1611, ,False
+69weeks3,"İsa MS 29'da hizmetine başladı (Luka 3:1, 21)","Jesus starts his service 29 C.E. (Luke 3:1, 21)", ,text,False, , , ,"İsa hizmetine MS 29'da başlıyor (Luka 3:1, 21)","İsa hizmetine 29 CE'de başlar (Luka 3:1, 21)","İsa'nın hizmetine başlaması M.S. 29 (Luka 3:1, 21)","İsa M.S. 29'da hizmetine başladı (Luka 3:1, 21)", ,False
+ransom,"Haftanın ortasında ""kurban sunmaya son verilecek"" Daniel 9:27",Middle of week “sacrifice to cease” Daniel 9:27, ,text,False, , , ,Hafta ortası “kurban kesilsin” Daniel 9:27,"Haftanın ortasında ""kurban kesme durur"" Daniel 9:27",Haftanın ortası “kurbanı sona erdirecek” Daniel 9:27,"Haftanın ortasında ""kurban sunmaya son verilecek"" Daniel 9:27", ,False
+cornelius,Kornelyus 70 haftanın sonunda (Daniel 9:24) MS 36'da vaftiz edildi,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E., ,text,False, , , ,Kornelius MS 36 yılında 70 haftanın sonunda (Daniel 9:24) vaftiz etti.,"Kornelius, 70 haftanın sonunda (Daniel 9:24) 36 C.E.'de vaftiz edilir",Kornelius'un 70 haftanın sonunda (Daniel 9:24) M.S. 36'da vaftiz edilmesi,Kornelyus 70 haftanın sonunda (Daniel 9:24) M.S. 36'da vaftiz edildi, ,False
+columbus,Amerika'da Kolomb öncesi dönemin sonu 1492,End of the pre-Columbian period in the Americas 1492, ,text,False, , , ,Amerika'da Kolomb öncesi dönemin sonu 1492,Amerika'da Kolomb öncesi dönemin sonu 1492,Amerika kıtasında Kolomb öncesi dönemin sonu 1492,Amerika'da Kolomb öncesi dönemin sonu 1492, ,False
+declaration_independence,Amerika'daki 13 koloninin bağımsızlık bildirisi 1776,Declaration of Independence of 13 colonies in America 1776, ,text,False, , , ,Amerika'daki 13 koloninin bağımsızlık ilanı 1776,13 koloninin bağımsızlık bildirgesi Amerika'da 1776,Amerika'daki 13 koloninin bağımsızlık bildirgesi 1776,Amerika'daki 13 koloninin bağımsızlık bildirisi 1776, ,False
+tischendorf,Tischendorf 1844'te 4. yüzyıldan kalma Codex Sinaiticus'u keşfetti,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844, ,text,False, , , ,"Tischendorf, 1844'te 4. yüzyıldan kalma Codex Sinaiticus'u keşfeder","Tischendorf, 1844'te 4. yüzyıldan kalma Sinay Codex'ini keşfeder",Tischendorf'un 4. yüzyıla ait Codex Sinaiticus'u keşfetmesi 1844,Tischendorf 1844'te 4. yüzyıldan kalma Codex Sinaiticus'u keşfetti, ,False
+dead_sea_scrolls,Ölü Deniz Tomarları yazıldı,Dead Sea Scrolls written, ,text,False, , , ,Ölü Deniz Parşömenleri yazılı,Ölü Deniz Parşömenleri yazılmıştır,Ölü Deniz Parşömenleri'nin yazılması,Ölü Deniz Tomarları yazıldı, ,False
+septuagint,Septuagint LXX çevrildi,Septuagint LXX translated, ,text,False, , , ,Septuagint LXX çevrildi,Septuaginta LXX çevrilmiştir,Septuagint LXX çevirisi,Septuagint LXX çevrildi, ,False
+watchtower,"""Siyon'un Gözetleme Kulesi ve Mesih'in Varlığının Habercisi""nin ilk sayısı 1879'da yayımlandı",First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879, ,text,False, , , ,“Zion Gözetleme Kulesi ve İsa’nın Varlığının Habercisi” kitabının ilk sayısı 1879’da yayımlandı,"""Zion's Watch Tower and Herald of Christ's Presence"" dergisinin ilk sayısı 1879'da yayımlanır","""Zion’s Watch Tower and Herald of Christ’s Presence"" dergisinin ilk sayısının yayımlanması 1879","""Siyon'un Gözetleme Kulesi ve Mesih'in Varlığının Habercisi""nin ilk sayısı 1879'da yayımlandı", ,False
+jehovahs_witnesses,"Mukaddes Kitap Tetkikçileri 1931'de Columbus, Ohio'da yeni bir isim benimsedi: Yehova'nın Şahitleri (İşaya 43:10, 12)","The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",include scripture,text,False, , , ,"Mukaddes Kitap Tetkikçileri yeni bir isim benimsiyor: Yehova'nın Şahitleri (İşaya 43:10, 12), Columbus, Ohio, 1931","İncil Öğrencileri yeni bir isim benimser – Yehova'nın Şahitleri (İşaya 43:10, 12) Columbus, Ohio, 1931","Kutsal Kitap Öğrencileri'nin yeni bir isim alması – Yehova'nın Şahitleri (Yeşaya 43:10, 12), Columbus, Ohio, 1931","Kutsal Kitap Öğrencileri Columbus, Ohio'da 1931'de yeni bir isim benimsedi – Yehova'nın Şahitleri (Yeşaya 43:10, 12)", ,False
+gilead_school,Watchtower Gilead Kutsal Kitap Okulu 1 Şubat 1943 Pazartesi günü başladı,"Watchtower Bible School of Gilead begins on Monday, February 1, 1943", ,text,False, , , ,Watchtower Gilead Kutsal Kitap Okulu 1 Şubat 1943 Pazartesi günü başlıyor,Gilead İncil Okulu 1 Şubat 1943 Pazartesi günü eğitime başlar,"Gilead Gözcü Kulesi Kutsal Kitap Okulu'nun başlaması, Pazartesi, 1 Şubat 1943","Gilead Watchtower Kutsal Kitap Okulu Pazartesi, 1 Şubat 1943'te başladı", ,False
+new_world_translation1,"""Kutsal Yazıların Yeni Dünya Çevirisi"" 18 Haziran 1960'ta İngiltere'nin Manchester şehrinde yayımlandı ve Kutsal Kitabın birçok bölümüne Yehova adını yeniden kazandırdı","“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",hightlight reintroduction of Jehovah’s name,text,False, , , ,"18 Haziran 1960'ta İngiltere'nin Manchester kentinde yayımlanan “Kutsal Yazıların Yeni Dünya Çevirisi”, Kutsal Kitabın birçok yerinde Yehova ismini yeniden kullanıyor","""Kutsal Yazıların Yeni Dünya Tercümesi"" İngiltere'nin Manchester kentinde 18 Haziran 1960'da yayımlanır ve İncil'in birçok yerinde Yehova ismini yeniden tanıtır","""Kutsal Yazıların Yeni Dünya Çevirisi""nin Manchester, İngiltere'de 18 Haziran 1960'ta yayımlanması ve Yehova ismini Kutsal Kitabın birçok kısmına geri kazandırması","""Kutsal Yazıların Yeni Dünya Çevirisi"" 18 Haziran 1960'ta İngiltere'nin Manchester şehrinde yayımlandı ve İncil'in birçok bölümüne Yehova adını yeniden kazandırdı", ,False
+new_world_translation2,"Yıllık toplantıda 2013'te yayımlanan gözden geçirilmiş ""Kutsal Yazıların Yeni Dünya Çevirisi"", dijital ve çevrimiçi kullanım için optimize edildi","Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",new edition with digital and online in mind,text,False, , , ,"Gözden geçirilmiş “Kutsal Yazıların Yeni Dünya Çevirisi” 2013 yıllık toplantısında yayınlandı, dijital ve çevrimiçi olarak kullanılmak üzere optimize edildi","Revize edilmiş ""Kutsal Yazıların Yeni Dünya Tercümesi"" 2013 yıllık toplantısında yayımlanır ve dijital olarak ve çevrimiçi kullanıma uygun hâle getirilir","Gözden geçirilmiş ""Kutsal Yazıların Yeni Dünya Çevirisi""nin yıllık toplantıda 2013 yılında yayımlanması, dijital ve çevrimiçi kullanım için optimize edilmesi","Yıllık toplantıda 2013'te yayımlanan gözden geçirilmiş ""Kutsal Yazıların Yeni Dünya Çevirisi"", dijital ve çevrimiçi kullanım için optimize edildi", ,False
+cold_war,"Jeopolitik durum ""Soğuk Savaş"" olarak adlandırıldı 1945-1991",Geopolitical situation labeled “Cold War” 1945-1991, ,text,False, , , ,“Soğuk Savaş” olarak adlandırılan jeopolitik durum 1945-1991,"""Soğuk Savaş"" olarak etiketlenen jeopolitik durum 1945-1991","""Soğuk Savaş"" olarak adlandırılan jeopolitik durum 1945-1991","Jeopolitik durum ""Soğuk Savaş"" olarak adlandırıldı 1945-1991", ,False
+codex_sinaiticus,Codex Sinaiticus yazıldı,Codex Sinaiticus written, ,text,False, , , ,Codex Sinaiticus yazılı,Sinay Codex'i yazılmıştır,Codex Sinaiticus'un yazılması,Codex Sinaiticus yazıldı, ,False
+codex_vaticanus,Codex Vaticanus yazıldı,Codex Vaticanus written, ,text,False, , , ,Codex Vatikanus yazılı,Vatikan Codex'i yazılmıştır,Codex Vaticanus'un yazılması,Codex Vaticanus yazıldı, ,False
+leningrad_codex,Leningrad Kodeksi MS 1008'de Kahire'de yazıldı,Leningrad Codex written in Cairo 1008 C.E., ,text,False, , , ,Kahire'de MS 1008'de yazılmış Leningrad Kodeksi,Leningrad Codex'i Kahire'de MS 1008'de yazılmıştır,Leningrad Kodeksi'nin Kahire'de M.S. 1008'de yazılması,Leningrad Kodeksi M.S. 1008'de Kahire'de yazıldı, ,False
+john,"Yuhanna, sürgünde Patmos'tayken MS 96-98'de ""vahiy""i yazdı",John writes “Revelation” while exiled on Patmos 96-98 C.E., ,text,False, , , ,Yuhanna MS 96-98'de Patmos'ta sürgündeyken “vahiy” yazıyor.,"Yuhanna Patmos adasında sürgündeyken ""vahiy""i yazar 96-98 C.E.","Yuhanna'nın Patmos'ta sürgündeyken ""Vahiy"" kitabını yazması M.S. 96-98","Yuhanna, sürgünde Patmos'tayken M.S. 96-98'de ""vahiy""i yazdı", ,False
+buddha,Buda – Siddhartha Gautama yak. MÖ 563 – yak. MÖ 483,The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E., ,text,False, , , ,Buda – Siddhartha Gautama MÖ 563-483 civarı,Buda – Siddhartha Gautama yaklaşık MÖ 563-yaklaşık MÖ 483,Buda – Siddhartha Gautama yaklaşık M.Ö. 563-M.Ö. 483,Buda – Siddhartha Gautama yaklaşık M.Ö. 563 – yaklaşık M.Ö. 483, ,False
+buddha2,Buda alternatif olarak yak. MÖ 480-400,Buddha alternatively c. 480-400 B.C.E., ,text,False, , , ,Buda alternatif olarak c. MÖ 480-400,Buda alternatif olarak yaklaşık MÖ 480-400,Buda'nın alternatif dönemi yaklaşık M.Ö. 480-400,Buda alternatif olarak yaklaşık M.Ö. 480-400, ,False
+mohammed,Muhammed yak. 570-632,Mohammed c. 570-632, ,text,False, , , ,Muhammed c. 570-632,Muhammed yaklaşık 570-632,Muhammed yaklaşık 570-632,Muhammed yaklaşık 570-632, ,False
+confucius,Konfüçyüs yak. MÖ 551 – yak. MÖ 479,Confucius c. 551–c. 479 B.C.E., ,text,False, , , ,Konfüçyüs MÖ 551-479 civarı,Konfüçyüs yaklaşık MÖ 551-yaklaşık MÖ 479,Konfüçyüs yaklaşık M.Ö. 551-M.Ö. 479,Konfüçyüs yaklaşık M.Ö. 551 – yaklaşık M.Ö. 479, ,False
+hijrah,Hicret – Mekke'den Medine'ye Yolculuk 16 Temmuz 622,"Hijrah – Journey from Mecca to Medina, July 16, 622", ,text,False, , , ,Hicret - Mekke'den Medine'ye Yolculuk 16 Temmuz 622,Hicret - Mekke'den Medine'ye yolculuk 16 Temmuz 622,Hicret - Mekke'den Medine'ye yolculuk 16 Temmuz 622,Hicret – Mekke'den Medine'ye Yolculuk 16 Temmuz 622, ,False
+moses_escape,"MÖ 1553 Musa Mısır'dan kaçmak zorunda kaldı – Çıkış 2:15, Elçilerin İşleri 7:23","1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23", ,text,False, , , ,"MÖ 1553 Musa Mısır'dan kaçmak zorunda - Çıkış 2:15, Elçilerin İşleri 7:23","MÖ 1553 Musa Mısır'dan kaçmak zorunda kalır – Mısır'dan Çıkış 2:15, Elçilerin İşleri 7:23","M.Ö. 1553 Musa'nın Mısır'dan kaçmak zorunda kalması – Çıkış 2:15, Elçilerin İşleri 7:23","M.Ö. 1553 Musa Mısır'dan kaçmak zorunda kaldı – Çıkış 2:15, Elçilerin İşleri 7:23", ,False
+10plagues,MÖ 1513 Mısır 10 belaya uğradı,1513 B.C.E. Egypt receives 10 plagues, ,text,False, , , ,MÖ 1513 Mısır 10 belayla karşılaştı,MÖ 1513 Mısır 10 felaketi alır,M.Ö. 1513 Mısır'ın 10 belaya uğraması,M.Ö. 1513 Mısır 10 belaya uğradı, ,False
+joseph_sold,Yusuf 17 yaşında köle olarak satıldı – Başlangıç 37:2,Joseph sold as a slave at the age of 17 – Gen 37:2, ,text,False, , , ,Yusuf 17 yaşındayken köle olarak satıldı – Yaratılış 37:2,Yusuf 17 yaşında köle olarak satılır – Yaratılış 37:2,Yusuf'un 17 yaşında köle olarak satılması – Yaratılış 37:2,Yusuf 17 yaşında köle olarak satıldı – Yar 37:2, ,False
+affliction,400 yıllık eziyet (Elçilerin İşleri 7:6) – İsmail MÖ 1913,400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E., ,text,False, , , ,"400 yıllık ceza (Elçilerin İşleri 7:6) – İsmail, MÖ 1913",400 yıllık zulüm (Elçilerin İşleri 7:6) – İsmail MÖ 1913,400 yıllık çile (Elçilerin İşleri 7:6) – İsmail M.Ö. 1913,400 yıllık baskı (Elçilerin İşleri 7:6) – İsmail M.Ö. 1913, ,False
+Alexander,Büyük İskender (Daniel 11:3),Alexander the Great (Daniel 11:3), ,text,False, , , ,Büyük İskender (Daniel 11:3),Büyük İskender (Daniel 11:3),Büyük İskender (Daniel 11:3),Büyük İskender (Daniel 11:3), ,False
+persia,"Büyük Koreş, II. Kambises, I. Darius MÖ 490, I. Kserkses MÖ 480 (Ester'in kocası, Daniel 11:2)","Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)", ,text,False, , , ,"Büyük Kiros, Kambyses II, Darius I MÖ 490, Xerxes I MÖ 480 (Ester'in kocası, Daniel 11:2)","Büyük Cyrus, Cambyses II, Darius I MÖ 490, Kserkses I MÖ 480 (Ester'in kocası, Daniel 11:2)","Büyük Koreş, Kambises II, Darius I MÖ 490, Kserkses I MÖ 480 (Ester'in eşi, Daniel 11:2)","Büyük Kiros, II. Kambises, I. Darius M.Ö. 490, Kserkses I M.Ö. 480 (Ester'in kocası, Daniel 11:2)", ,False
+king_north,"I. Seleukos Nikator (ay. 5) Suriye'den III. Antiokhos'a (ay. 10) ve IV. Seleukos'a (ay. 18, 19) Octavianus'a (ay. 20) ve Tiberius'a (ay. 21-24) kadar","Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)", ,text,False, , , ,"Seleucus I Nicator (v5) Suriye'den Antiochus III'e (v10) ve Seleucus IV'ten (v18, 19) Octavianus'a (v20) ve Tiberius'a (v21-24) kadar","Seleucus I Nicator (v5) Suriye'den Antiokhus III'e (v10) ve Seleucus IV'e (v18, 19) Octavian'a (v20) ve Tiberius'a (v21-24) kadar","Selevkos I Nikator (v5), Suriye'den III. Antiokhos'a (v10) ve IV. Selevkos'a (v18, 19), oradan Oktavian'a (v20) ve Tiberius'a (v21-24) kadar","I. Seleukos Nikator (5. ayet) Suriye'den III. Antiokhos'a (10. ayet) ve IV. Seleukos'a (18, 19. ayetler) Octavianus'a (20. ayet) ve Tiberius'a (21-24. ayetler) kadar", ,False
+king_north1,Kuzey Kralı,King of the North, ,text,False, , , ,Kuzeyin Kralı,Kuzey Kralı,Kuzey Kralı,Kuzey Kralı, ,False
+king_south,"I., II., III., IV. Ptolemaios (ay. 11, 12), V. Ptolemaios (ay. 15, 16) MÖ 31'deki Aktium Savaşı'na kadar","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.", ,text,False, , , ,"Ptolemy I, II, III, IV (v11, 12), V (v15, 16) Actium 31 B.C.E savaşına.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) MÖ 31 Actium Savaşı'na kadar","Batlamyus I, II, III, IV (v11, 12), V (v15, 16) ve MÖ 31 Aktium savaşına kadar","I., II., III., IV. Ptolemaios (11, 12. ayetler), V. Ptolemaios (15, 16. ayetler) M.Ö. 31'deki Aktium Savaşı'na kadar", ,False
+king_south1,Güney Kralı,King of the South, ,text,False, , , ,Güney Kralı,Güney Kralı,Güney Kralı,Güney Kralı, ,False
+king_south2,"1870'te Britanya İmparatorluğu, 1914'ten itibaren Anglo-Amerikan Dünya Gücü","British Empire 1870, Anglo-American World Power since 1914", ,text,False, , , ,"Britanya İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Kudreti","İngiliz İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Gücü","Britanya İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Gücü","1870'te Britanya İmparatorluğu, 1914'ten itibaren Anglo-Amerikan Dünya Gücü", ,False
+king_south3,Güney Kralı,King of the South, ,text,False, , , ,Güney Kralı,Güney Kralı,Güney Kralı,Güney Kralı, ,False
+king_north2,"I. Kaiser Wilhelm ile birlikte Almanya 1871 (ay. 28), 1914 (ay. 29), 1935 (ay. 30b), 1939 (ay. 31a)","Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,text,False, , , ,"İmparator I. William ile Almanya 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","İmparator I. Wilhelm ile Almanya 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Almanya, İmparator I. William ile 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","I. Kaiser Wilhelm ile birlikte Almanya 1871 (28. ayet), 1914 (29. ayet), 1935 (30b. ayet), 1939 (31a. ayet)", ,False
+king_north3,Kuzey,North, ,text,False, , , ,Kuzey,Kuzey,Kuzey,Kuzey, ,False
+king_north4,"Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)", ,text,False, , , ,"Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)", ,False
+king_north5,2017'den bu yana Rusya (w20 Mayıs),Russia since 2017 (w20 May), ,text,False, , , ,2017'den beri Rusya (20 Mayıs),2017'den beri Rusya (w20 Mayıs),Rusya 2017'den beri (w20 Mayıs),2017'den bu yana Rusya (w20 Mayıs), ,False
+time_of_end,"Mesih'in hazır bulunuşu, bu ortamın sonu (Matta 24:3), son günler (2. Timoteos 3:1)","Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",scriptures written out,text,False, , , ,"Mesih'in varlığı, bu ortamın sonu (Matta 24:3), son günler (2 Timoteos 3:1)","Mesih'in Varlığı, Dünya Düzeninin Sonu (Matta 24:3), son günler (2. Timoteos 3:1)","Mesih'in hazır bulunuşu, ortamın sonu (Matta 24:3), son günler (2. Timoteos 3:1)","Mesih'in varlığı, düzenlerin sonu (Matta 24:3), son günler (2. Timoteos 3:1)", ,False
+time_of_end2,Son günler,Last days, ,text,False, , , ,Son günler,Son günler,Son günler,Son günler, ,False
+suryavarman2,Kral II. Suryavarman Angkor Wat'ı 1113-1150'de inşa etti,King Suryavarman II builds Angkor Wat 1113-1150, ,text,False, , , ,Kral Suryavarman II Angkor Wat'u inşa etti 1113-1150,Kral Suryavarman II Angkor Wat'ı inşa eder 1113-1150,"Kral Suryavarman II, Angkor Vat'ı inşa eder 1113-1150",Kral II. Suryavarman Angkor Wat'ı 1113-1150'de inşa etti, ,False
+notre-dame,Paris Notre-Dame Katedrali 1163-1260'ta inşa edildi,Notre-Dame de Paris built 1163-1260, ,text,False, , , ,"Notre-Dame de Paris, 1163-1260'ı inşa etti",Notre-Dame de Paris inşa edilir 1163-1260,Notre-Dame de Paris'in inşası 1163-1260,Paris Notre-Dame Katedrali 1163-1260'ta inşa edildi, ,False
+babel,Babil Kulesi inşa edildi,Tower of Babel built, ,text,False, , , ,Babil Kulesi inşa edildi,Babil Kulesi inşa edilmiştir,Babil Kulesi'nin inşası,Babil Kulesi inşa edildi, ,False
+affliction1,400 yıllık eziyet,400-year affliction,Acts 7:6,text,False, , , ,400 yıllık ceza,400 yıllık zulüm,400 yıllık çile,400 yıllık baskı, ,False
+Lots_wife,Lut'un karısı,Lot’s wife, ,text,False, , , ,Lut'un karısı,Lût'un karısı,Lut'un karısı,Lut'un karısı, ,False
+Lots_daughters,Lut'un kızları,Daughters of Lot, ,text,False, , , ,Lut'un kızları,Lût'un kızları,Lut'un kızları,Lut'un kızları, ,False
+Moab,Moab (büyük kız),Moab (older daughter),Genesis 19:37,text,False, , , ,Moab (büyük kızı),Moav (büyük kız),Moav (büyük kız),Moab (büyük kız), ,False
+rosetta,Rosetta Taşı MÖ 196,Rosetta stone 196 B.C.E., ,text,False, , , ,"Rosetta taşı, MÖ 196.",Rosetta Taşı MÖ 196,Rosetta Taşı MÖ 196,Rosetta Taşı M.Ö. 196, ,False
+Herodotus,"Herodotos yak. MÖ 484 – 425, Tarihler'i yazdı","Herodotus c. 484–425 B.C.E., writes The Histories",Father of History,text,False, , , ,"Herodot c. 484 – c. MÖ 425, Tarihleri ​​yazıyor","Herodotus MÖ yaklaşık 484 – yaklaşık 425, Herodot Tarihi'ni yazar","Heredot yaklaşık MÖ 484 – MÖ 425, Tarih adlı eseri yazar","Herodotos yaklaşık M.Ö. 484 – yaklaşık M.Ö. 425, Tarihler'i yazdı", ,False
+Aristotle,Aristoteles MÖ 384 – 322,Aristotle 384 – 322 B.C.E.,"The First Teacher, The Philosopher",text,False, , , ,Aristoteles MÖ 384 – 322,Aristotle MÖ 384 – 322,Aristoteles MÖ 384 – 322,Aristoteles M.Ö. 384 – 322, ,False
+Ptolemy,Ptolemaios yak. MS 100 – yak. MS 170,Ptolemy c. 100 – c. 170 C.E., ,text,False, , , ,Ptolemaios c 100 – c. MS 170,Batlamyus yaklaşık 100 – yaklaşık 170 M.S.,Batlamyus yaklaşık MS 100 – 170,Ptolemaios yaklaşık M.S. 100 – yaklaşık M.S. 170, ,False
+Pythagoras,Pisagor yak. MÖ 570 – yak. MÖ 495,Pythagoras c. 570 – c. 495 B.C.E., ,text,False, , , ,Pisagor c. 570 – c. MÖ 495,Pisagor MÖ yaklaşık 570 – yaklaşık 495,Pisagor yaklaşık MÖ 570 – 495,Pisagor yaklaşık M.Ö. 570 – yaklaşık M.Ö. 495, ,False
+Plato,Platon yak. MÖ 427 – yak. MÖ 348,Plato c. 427 – c. 348 B.C.E., ,text,False, , , ,Platon c. 427 – c. MÖ 348,Platon MÖ yaklaşık 427 – yaklaşık 348,Platon yaklaşık MÖ 427 – 348,Platon yaklaşık M.Ö. 427 – yaklaşık M.Ö. 348, ,False
+Socrates,Sokrates yak. MÖ 470 – yak. MÖ 399,Socrates c. 470 – c. 399 B.C.E., ,text,False, , , ,Sokrates c. 470 – c. MÖ 399,Sokrates MÖ yaklaşık 470 – yaklaşık 399,Sokrates yaklaşık MÖ 470 – 399,Sokrates yaklaşık M.Ö. 470 – yaklaşık M.Ö. 399, ,False
+Josephus,Josephus yak. MS 37 – yak. MS 100,Josephus c. 37 – c. 100 C.E., ,text,False, , , ,Josephus c. 37 – c. MS 100,Josephus yaklaşık 37 – yaklaşık 100 M.S.,Flavius Josephus yaklaşık MS 37 – 100,Josephus yaklaşık M.S. 37 – yaklaşık M.S. 100, ,False
+Cicero,Cicero MÖ 106-43,Cicero 106–43 BC,"influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",text,False, , , ,Cicero MÖ 106–43,Cicero MÖ 106–43,Çiçero MÖ 106-43,Cicero M.Ö. 106-43, ,False
+lachish_letters,Lakiş mektupları yak. MÖ 590,Lachish letters c. 590 B.C.E., ,text,False, , , ,Lakiş harfleri c. MÖ 590,Lakiş mektupları MÖ yaklaşık 590,Lakiş mektupları yaklaşık MÖ 590,Laşiş mektupları yaklaşık M.Ö. 590, ,False
+lachish_reliefs,Lakiş kabartmaları yak. MÖ 681,Lachish reliefs c. 681 B.C.E., ,text,False, , , ,Lakiş kabartmaları c. MÖ 681,Lakiş kabartmaları MÖ yaklaşık 681,Lakiş kabartmaları yaklaşık MÖ 681,Laşiş rölyefleri yaklaşık M.Ö. 681, ,False
+mesha_stele,Meşa Steli (Moab Taşı) yak. MÖ 840,Mesha Stele (Moabite stone) c. 840 B.C.E.,w25/12 study article 50 paragraph 6,text,False, , , ,Mesha Steli (Moabit taşı) c. MÖ 840,Meşa Steli (Moav taşı) MÖ yaklaşık 840,Meşa Yazıtı (Moav Taşı) yaklaşık MÖ 840,Meşa Steli (Moab Taşı) yaklaşık M.Ö. 840, ,False
+gilgamesh,Gılgamış ve Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,text,False, , , ,Gılgamış ve Ağa 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh ve Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gılgamış ve Agga,Gılgamış ve Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,False
+epic_gilgamesh,Gılgamış Destanı (Sîn-lēqi-unninni),Epic of Gilgamesh (Sîn-lēqi-unninni), ,text,False, , , ,Gılgamış Destanı (Sîn-lēqi-unninni),Gılgamış Destanı (Sîn-lēqi-unninni),Gılgamış Destanı (Sîn-lēqi-unninni),Gılgamış Destanı (Sîn-lēqi-unninni), ,False
+gregorian,Gregoryen takvimi 1582,Gregorian calendar 1582, ,text,False, , , ,Gregoryen takvimi 1582,Gregoryen takvimi 1582,Gregoryen takvimi 1582,Gregoryen takvimi 1582, ,False
+shang-dynasty,yak. MÖ 1600-1046,c. 1600-1046 B.C.E., ,text,False, , , ,C. MÖ 1600-1046,MÖ yaklaşık 1600-1046,yaklaşık MÖ 1600-1046,yaklaşık M.Ö. 1600-1046, ,False
+western-zhou,yak. MÖ 1046-771,c. 1046-771 B.C.E., ,text,False, , , ,C. MÖ 1046-771,MÖ yaklaşık 1046-771,yaklaşık MÖ 1046-771,yaklaşık M.Ö. 1046-771, ,False
+qin-dynasty,Qin MÖ 221-207,Qin 221-207 B.C.E., ,text,False, , , ,Qin 221-207 MÖ,Çin MÖ 221-207,Çin Hanedanı MÖ 221-207,Qin M.Ö. 221-207, ,False
+western-han,MÖ 207 – MS 9,207 BC – 9 CE, ,text,False, , , ,MÖ 207 – MS 9,MÖ 207 – MS 9,MÖ 207 – MS 9,M.Ö. 207 – M.S. 9, ,False
+three-kingdoms,Üç Krallık MS 220-280,Three kingdoms 220-280 C.E., ,text,False, , , ,Üç krallık MS 220-280,Üç krallık MS 220-280,Üç Krallık 220-280 MS,Üç Krallık M.S. 220-280, ,False
+sixteen-kingdoms,On Altı Krallık MS 304-439,Sixteen kingdoms 304-439 C.E., ,text,False, , , ,On altı krallık 304-439 CE,On Altı Krallık MS 304-439,On Altı Krallık 304-439 MS,On Altı Krallık M.S. 304-439, ,False
 tang-dynasty2,"618-690, 705-907","618-690, 705-907", ,text,False, , , , ,"MS 618-690, 705-907","618-690, 705-907","618-690, 705-907", ,False
 wu-zhou,690-705 Wu Zhou,690-705 Wu Zhou, ,text,False, , , , ,MS 690-705 Wu Zhou,690-705 Wu Zhou,690-705 Wu Zhou, ,False
 tang-dynasty1_c,Tang,Tang, ,text,False, , , , , ,Tang,Tang, ,False
-gonghe,Gonghe Regency 841-828 BC,Gonghe Regency 841-828 B.C.E., ,text,False, , , ,Gonghe Naipliği MÖ 841-828,Gonghe Rejensi MÖ 841-828,Gonghe Dönemi 841-828 MÖ,Gonghe Naipliği M.Ö. 841-828, ,False
-Ashoka,Ashoka (c. 304-232 BC) promotes Buddhism,Ashoka (c. 304-232 B.C.E.) promotes Buddhism, ,text,False, , , ,Ashoka (M.Ö. 304-232) Budizm'i teşvik ediyor,Ashoka (yaklaşık MÖ 304-232) Budizmi destekler,Ashoka (yaklaşık 304-232 MÖ) Budizmi teşvik eder,Aşoka (yaklaşık M.Ö. 304-232) Budizmi yaydı, ,False
-siloam-tunnel,Hezekiah extends Siloam tunnel,Hezekiah extends Siloam tunnel,c. 742-732 BC,text,False, , , ,Hizkiya Siloam tünelini genişletiyor,Hezekiya Siloam tünelini genişletir,"Hizkiya, Siloam tünelini genişletir","Hizkiya, Şiloah tünelini genişletti", ,False
-Angloamerica2,"Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43","The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43", ,text,False, , , ,"Daniel 2:33, 41-43'teki peygamberlik sözünde Anglo-Amerikan, kil ile karıştırılmış demirden yapılmış ayaklarla simgelenmiştir.","Anglo-Amerikan, Daniel 2:33, 41-43'teki peygamberlikteki demir ve kil karışımı ayaklarla sembolize edilir","Anglo-Amerikan, Daniel 2:33, 41-43'teki peygamberlikte demirle karışık kille sembolize edilir","Anglo-Amerika, Daniel 2:33, 41-43'teki kehanette demir ile kilden yapılmış ayaklar simgesiyle temsil edilir", ,False
-Manetho,Manetho writes Aegyptiaca,Manetho writes Aegyptiaca, ,text,False, , , ,Manetho Aegyptiaca'yı yazıyor,Manetho Aegyptiaca'yı yazar,"Manetho, Aegyptiaca eserini yazar",Manetho Aegyptiaca'yı yazdı, ,False
-destruction_babylon,"Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)","Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",beginning of great tribulation (GT),text,False, , , ,"Büyük Babil'in Yıkılışı (Vahiy 17:3, 15-18; 18:9, 10)","Büyük Babil'in Yıkılışı (Vahiy 17:3, 15-18; 18:9, 10)","Büyük Babil'in yıkımı (Vahiy 17:3, 15-18; 18:9, 10)","Büyük Babil'in yıkılması (Vahiy 17:3, 15-18; 18:9, 10)", ,False
-peace_security,"“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","one possibility, see Questions from Readers",text,False, , , ,"“Barış ve güvenlik!” (1 Selanikliler 5:3, bu bir olasılıktır, QfR 26/2, 25/11)","“Barış ve güvenlik!” (1. Selanikliler 5:3, bu bir olasılıktır, QfR 26/2, 25/11)","“Esenlik ve güvenlik!” (1. Selanikliler 5:3, bu bir ihtimaldir, QfR 26/2, 25/11)","""Esenlik ve güvenlik!"" (1. Selanikliler 5:3, bu bir olasılıktır, Okuyuculardan Sorular 26/2, 25/11)", ,False
-gog_of_magog,"Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)","Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",end of GT,text,False, , , ,"Magog'un Gog'unun Saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Gog'un Magog'dan saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Magog'lu Gog'un saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Yecüc ve Mecüc'ün saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)", ,False
-sheep_goat,"Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)","Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",end of GT,text,False, , , ,Koyunlarla keçiler ayrılarak yeryüzünde yaşayanlar yargılanır (Matta 25:31-33),"Yeryüzü sakinleri yargılanır, koyunlar ve keçiler ayrılır (Matta 25:31-33)","Yeryüzünde yaşayanlar yargılanır, koyunlar ve keçiler ayrılır (Matta 25:31-33)","Yeryüzü sakinlerinin yargılanması, koyunların ve keçilerin ayrılması (Matta 25:31-33)", ,False
-anointed,Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),end of GT,text,False, , , ,Krallık yöneticilerinin toplanması (Matta 24:31; 1 Korintliler 15:50-53; 1 Selanikliler 4:15-17),Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17),Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17),Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17), ,False
-armageddon,"Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)","Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",end of system of things,text,False, , , ,"Armagedon Savaşı (Vahiy 16:14, 16; İşaya 13:9; 2 Petrus 3:12)","Armageddon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)","Armagedon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)","Armageddon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)", ,False
-millennium,"God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)","God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)", ,text,False, , , ,"Tanrı’nın Krallığı 1000 yıllık hükümdarlığına başlıyor (Vahiy 5:9, 10; 20:4, 6)","Tanrı'nın Krallığı 1000 yıllık hükümdarlığına başlar (Vahiy 5:9, 10; 20:4, 6)","Tanrı'nın Krallığı 1000 yıllık yönetimine başlar (Vahiy 5:9, 10; 20:4, 6)","Tanrı'nın Krallığı 1.000 yıllık hükümdarlığına başlar (Vahiy 5:9, 10; 20:4, 6)", ,False
-great_crowd,"A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)","A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)", ,text,False, , , ,"Armagedon'da büyük bir kalabalık hayatta kaldı (Vahiy 7:9, 14; Mezmur 37:9-11)","Büyük bir kalabalık Armageddon'dan sağ kurtulur (Vahiy 7:9, 14; Mezmur 37:9-11)","Büyük bir kalabalık Armagedon'dan sağ çıkar (Vahiy 7:9, 14; Mezmur 37:9-11)","Büyük bir kalabalık Armageddon'dan kurtulur (Vahiy 7:9, 14; Mezmur 37:9-11)", ,False
-world_population,World population in billions in the last 2000 years,World population in billions in the last 2000 years, ,text,False, , , ,Son 2000 yılda milyarlarca dünya nüfusu,Son 2000 yılda milyarlarca dünya nüfusu,Son 2000 yılda dünya nüfusu (milyar olarak),Son 2000 yılda milyar cinsinden dünya nüfusu, ,False
-khmer_empire_c,Khmer Empire - Angkor period,Khmer Empire - Angkor period, ,text,False, , , ,Khmer İmparatorluğu - Angkor dönemi,Khmer İmparatorluğu - Angkor dönemi,Khmer İmparatorluğu - Angkor dönemi,Khmer İmparatorluğu – Angkor dönemi, ,False
-holy_roman_empire_c,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512, ,text,False, , , ,Kutsal Roma İmparatorluğu - 1512'den sonra Alman Ulusunun Kutsal Roma İmparatorluğu olarak bilinir,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Ulusunun Kutsal Roma İmparatorluğu olarak bilinir,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir, ,False
-mongol_empire,Mongol Empire 1206 – 1294,Mongol Empire 1206 – 1294, ,text,False, , , ,Moğol İmparatorluğu 1206 – 1294,Moğol İmparatorluğu 1206 – 1294,Moğol İmparatorluğu 1206 – 1294,Moğol İmparatorluğu 1206 – 1294, ,False
-maya_classic_c,Maya civilization – Classic period,Maya civilization – Classic period, ,text,False, , , ,Maya uygarlığı – Klasik dönem,Maya uygarlığı – Klasik dönem,Maya medeniyeti – Klasik dönem,Maya medeniyeti – Klasik dönem, ,False
-maya_postclassic_c,Maya civilization – Postclassic period,Maya civilization – Postclassic period, ,text,False, , , ,Maya uygarlığı – Klasik sonrası dönem,Maya uygarlığı – Klasik Sonrası dönem,Maya medeniyeti – Klasik sonrası dönem,Maya medeniyeti – Klasik Sonrası dönem, ,False
-Teotihuacan,"Largest city in the Americas, pyramids build c. 200 C.E.","Largest city in the Americas, pyramids built c. 200 C.E.", ,text,False, , , ,"Amerika'nın en büyük şehri, piramitler c. MS 200","Amerika'daki en büyük şehir, piramitler yaklaşık MS 200'de inşa edilmiştir","Amerika'daki en büyük şehir, piramitlerin inşası yaklaşık 200 MS","Amerika'nın en büyük şehri, piramitler yaklaşık M.S. 200'de inşa edildi", ,False
-Dionysius_Exiguus,"Dionysius Exiguus, inventor of Anno Domini","Dionysius Exiguus, inventor of Anno Domini", ,text,False, , , ,"Dionysius Exiguus, Anno Domini'nin mucidi","Dionysius Exiguus, Anno Domini'nin mucidi","Dionysius Exiguus, Anno Domini'nin mucidi",Anno Domini'nin mucidi Dionysius Exiguus, ,False
-Umayyad_c,Umayyad,Umayyad, ,text,False, , , ,Emevi,Emevîler,Emeviler,Emeviler, ,False
-ur3,Ur III Dynasty 𒋀𒀕𒆠,Ur III Dynasty 𒋀𒀕𒆠, ,text,False, , , ,Ur III Hanedanı 𒋀𒀕𒆠,Ur III Hanedanı 𒋀𒀕𒆠,Ur III Hanedanı 𒋀𒀕𒆠,III. Ur Hanedanı 𒋀𒀕𒆠, ,False
+gonghe,Gonghe Naipliği MÖ 841-828,Gonghe Regency 841-828 B.C.E., ,text,False, , , ,Gonghe Naipliği MÖ 841-828,Gonghe Rejensi MÖ 841-828,Gonghe Dönemi 841-828 MÖ,Gonghe Naipliği M.Ö. 841-828, ,False
+Ashoka,Aşoka (yak. MÖ 304-232) Budizmi yaydı,Ashoka (c. 304-232 B.C.E.) promotes Buddhism, ,text,False, , , ,Ashoka (M.Ö. 304-232) Budizm'i teşvik ediyor,Ashoka (yaklaşık MÖ 304-232) Budizmi destekler,Ashoka (yaklaşık 304-232 MÖ) Budizmi teşvik eder,Aşoka (yaklaşık M.Ö. 304-232) Budizmi yaydı, ,False
+siloam-tunnel,"Hizkiya, Şiloah tünelini genişletti",Hezekiah extends Siloam tunnel,c. 742-732 BC,text,False, , , ,Hizkiya Siloam tünelini genişletiyor,Hezekiya Siloam tünelini genişletir,"Hizkiya, Siloam tünelini genişletir","Hizkiya, Şiloah tünelini genişletti", ,False
+Angloamerica2,"Anglo-Amerika, Daniel 2:33, 41-43'teki kehanette demir ile kilden yapılmış ayaklar simgesiyle temsil edilir","The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43", ,text,False, , , ,"Daniel 2:33, 41-43'teki peygamberlik sözünde Anglo-Amerikan, kil ile karıştırılmış demirden yapılmış ayaklarla simgelenmiştir.","Anglo-Amerikan, Daniel 2:33, 41-43'teki peygamberlikteki demir ve kil karışımı ayaklarla sembolize edilir","Anglo-Amerikan, Daniel 2:33, 41-43'teki peygamberlikte demirle karışık kille sembolize edilir","Anglo-Amerika, Daniel 2:33, 41-43'teki kehanette demir ile kilden yapılmış ayaklar simgesiyle temsil edilir", ,False
+Manetho,Manetho Aegyptiaca'yı yazdı,Manetho writes Aegyptiaca, ,text,False, , , ,Manetho Aegyptiaca'yı yazıyor,Manetho Aegyptiaca'yı yazar,"Manetho, Aegyptiaca eserini yazar",Manetho Aegyptiaca'yı yazdı, ,False
+destruction_babylon,"Büyük Babil'in yıkılması (Vahiy 17:3, 15-18; 18:9, 10)","Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",beginning of great tribulation (GT),text,False, , , ,"Büyük Babil'in Yıkılışı (Vahiy 17:3, 15-18; 18:9, 10)","Büyük Babil'in Yıkılışı (Vahiy 17:3, 15-18; 18:9, 10)","Büyük Babil'in yıkımı (Vahiy 17:3, 15-18; 18:9, 10)","Büyük Babil'in yıkılması (Vahiy 17:3, 15-18; 18:9, 10)", ,False
+peace_security,"“Barış ve güvenlik!” (1. Selanikliler 5:3, bu bir olasılıktır, Okuyucuların Soruları 26/2, 25/11)","“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","one possibility, see Questions from Readers",text,False, , , ,"“Barış ve güvenlik!” (1 Selanikliler 5:3, bu bir olasılıktır, QfR 26/2, 25/11)","“Barış ve güvenlik!” (1. Selanikliler 5:3, bu bir olasılıktır, QfR 26/2, 25/11)","“Esenlik ve güvenlik!” (1. Selanikliler 5:3, bu bir ihtimaldir, QfR 26/2, 25/11)","""Esenlik ve güvenlik!"" (1. Selanikliler 5:3, bu bir olasılıktır, Okuyuculardan Sorular 26/2, 25/11)", ,False
+gog_of_magog,"Magog diyarından Gog'un saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",end of GT,text,False, , , ,"Magog'un Gog'unun Saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Gog'un Magog'dan saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Magog'lu Gog'un saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)","Yecüc ve Mecüc'ün saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)", ,False
+sheep_goat,"Yeryüzü sakinlerinin yargılanması, koyunların ve keçilerin ayrılması (Matta 25:31-33)","Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",end of GT,text,False, , , ,Koyunlarla keçiler ayrılarak yeryüzünde yaşayanlar yargılanır (Matta 25:31-33),"Yeryüzü sakinleri yargılanır, koyunlar ve keçiler ayrılır (Matta 25:31-33)","Yeryüzünde yaşayanlar yargılanır, koyunlar ve keçiler ayrılır (Matta 25:31-33)","Yeryüzü sakinlerinin yargılanması, koyunların ve keçilerin ayrılması (Matta 25:31-33)", ,False
+anointed,Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17),Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),end of GT,text,False, , , ,Krallık yöneticilerinin toplanması (Matta 24:31; 1 Korintliler 15:50-53; 1 Selanikliler 4:15-17),Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17),Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17),Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17), ,False
+armageddon,"Armagedon Savaşı (Vahiy 16:14, 16; İşaya 13:9; 2. Petrus 3:12)","Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",end of system of things,text,False, , , ,"Armagedon Savaşı (Vahiy 16:14, 16; İşaya 13:9; 2 Petrus 3:12)","Armageddon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)","Armagedon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)","Armageddon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)", ,False
+millennium,"Tanrı'nın Krallığı 1.000 yıllık hükümdarlığına başlar (Vahiy 5:9, 10; 20:4, 6)","God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)", ,text,False, , , ,"Tanrı’nın Krallığı 1000 yıllık hükümdarlığına başlıyor (Vahiy 5:9, 10; 20:4, 6)","Tanrı'nın Krallığı 1000 yıllık hükümdarlığına başlar (Vahiy 5:9, 10; 20:4, 6)","Tanrı'nın Krallığı 1000 yıllık yönetimine başlar (Vahiy 5:9, 10; 20:4, 6)","Tanrı'nın Krallığı 1.000 yıllık hükümdarlığına başlar (Vahiy 5:9, 10; 20:4, 6)", ,False
+great_crowd,"Büyük bir kalabalık Armagedon'dan kurtulur (Vahiy 7:9, 14; Mezmur 37:9-11)","A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)", ,text,False, , , ,"Armagedon'da büyük bir kalabalık hayatta kaldı (Vahiy 7:9, 14; Mezmur 37:9-11)","Büyük bir kalabalık Armageddon'dan sağ kurtulur (Vahiy 7:9, 14; Mezmur 37:9-11)","Büyük bir kalabalık Armagedon'dan sağ çıkar (Vahiy 7:9, 14; Mezmur 37:9-11)","Büyük bir kalabalık Armageddon'dan kurtulur (Vahiy 7:9, 14; Mezmur 37:9-11)", ,False
+world_population,Son 2000 yılda milyar cinsinden dünya nüfusu,World population in billions in the last 2000 years, ,text,False, , , ,Son 2000 yılda milyarlarca dünya nüfusu,Son 2000 yılda milyarlarca dünya nüfusu,Son 2000 yılda dünya nüfusu (milyar olarak),Son 2000 yılda milyar cinsinden dünya nüfusu, ,False
+khmer_empire_c,Khmer İmparatorluğu – Angkor dönemi,Khmer Empire - Angkor period, ,text,False, , , ,Khmer İmparatorluğu - Angkor dönemi,Khmer İmparatorluğu - Angkor dönemi,Khmer İmparatorluğu - Angkor dönemi,Khmer İmparatorluğu – Angkor dönemi, ,False
+holy_roman_empire_c,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512, ,text,False, , , ,Kutsal Roma İmparatorluğu - 1512'den sonra Alman Ulusunun Kutsal Roma İmparatorluğu olarak bilinir,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Ulusunun Kutsal Roma İmparatorluğu olarak bilinir,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir,Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir, ,False
+mongol_empire,Moğol İmparatorluğu 1206 – 1294,Mongol Empire 1206 – 1294, ,text,False, , , ,Moğol İmparatorluğu 1206 – 1294,Moğol İmparatorluğu 1206 – 1294,Moğol İmparatorluğu 1206 – 1294,Moğol İmparatorluğu 1206 – 1294, ,False
+maya_classic_c,Maya medeniyeti – Klasik dönem,Maya civilization – Classic period, ,text,False, , , ,Maya uygarlığı – Klasik dönem,Maya uygarlığı – Klasik dönem,Maya medeniyeti – Klasik dönem,Maya medeniyeti – Klasik dönem, ,False
+maya_postclassic_c,Maya medeniyeti – Klasik Sonrası dönem,Maya civilization – Postclassic period, ,text,False, , , ,Maya uygarlığı – Klasik sonrası dönem,Maya uygarlığı – Klasik Sonrası dönem,Maya medeniyeti – Klasik sonrası dönem,Maya medeniyeti – Klasik Sonrası dönem, ,False
+Teotihuacan,"Amerika'nın en büyük şehri, piramitler yak. MS 200'de inşa edildi","Largest city in the Americas, pyramids built c. 200 C.E.", ,text,False, , , ,"Amerika'nın en büyük şehri, piramitler c. MS 200","Amerika'daki en büyük şehir, piramitler yaklaşık MS 200'de inşa edilmiştir","Amerika'daki en büyük şehir, piramitlerin inşası yaklaşık 200 MS","Amerika'nın en büyük şehri, piramitler yaklaşık M.S. 200'de inşa edildi", ,False
+Dionysius_Exiguus,Anno Domini'nin mucidi Dionysius Exiguus,"Dionysius Exiguus, inventor of Anno Domini", ,text,False, , , ,"Dionysius Exiguus, Anno Domini'nin mucidi","Dionysius Exiguus, Anno Domini'nin mucidi","Dionysius Exiguus, Anno Domini'nin mucidi",Anno Domini'nin mucidi Dionysius Exiguus, ,False
+Umayyad_c,Emeviler,Umayyad, ,text,False, , , ,Emevi,Emevîler,Emeviler,Emeviler, ,False
+ur3,III. Ur Hanedanı 𒋀𒀕𒆠,Ur III Dynasty 𒋀𒀕𒆠, ,text,False, , , ,Ur III Hanedanı 𒋀𒀕𒆠,Ur III Hanedanı 𒋀𒀕𒆠,Ur III Hanedanı 𒋀𒀕𒆠,III. Ur Hanedanı 𒋀𒀕𒆠, ,False
 hammurabi,Hammurabi 𒄩𒄠𒈬𒊏𒁉,Hammurabi 𒄩𒄠𒈬𒊏𒁉, ,text,False, , , , , ,Hammurabi 𒄩𒄠𒈬𒊏𒁉,Hammurabi 𒄩𒄠𒈬𒊏𒁉, ,False
-Al-Khwarizmi,al-Khwarizmi writes Al-Jabr (Algebra),al-Khwarizmi writes Al-Jabr (Algebra), ,text,False, , , ,el-Harizmi el-Jabr (Cebir) yazıyor,Harezmi Al-Jabr'ı (Cebir) yazar,"El-Harezmi, Al-Jabr (Cebir) kitabını yazar",el-Harizmi El-Cebr'i (Cebir) yazdı, ,False
-al-azhar,Al-Azhar University is established in Cairo,Al-Azhar University established in Cairo, ,text,False, , , ,Kahire'de El Ezher Üniversitesi kuruldu,El-Ezher Üniversitesi Kahire'de kurulur,Ezher Üniversitesi Kahire'de kurulur,El-Ezher Üniversitesi Kahire'de kuruldu, ,False
-Ibn-Sina,Ibn Sina or Avicenna,Ibn Sina or Avicenna, ,text,False, , , ,İbn Sina veya İbn Sina,İbn Sînâ veya Avicenna,İbn-i Sina veya Avicenna,İbn Sina ya da Avicenna, ,False
-life-expectancy,Life expectancy 75 years,Life expectancy 75 years, ,text,False, , , ,Yaşam beklentisi 75 yıl,Yaşam süresi 75 yıl,Ortalama yaşam süresi 75 yıl,Ortalama yaşam süresi 75 yıl, ,False
-430years_c,"430 years: Exodus 12:41, Galatians 3:17","430 years: Exodus 12:41, Galatians 3:17",2024-12-24,text,False, , , ,"430 yıl: Çıkış 12:41, Galatyalılar 3:17","430 yıl: Mısır'dan Çıkış 12:41, Galatyalılar 3:17","430 yıl: Mısır'dan Çıkış 12:41, Galatyalılar 3:17","430 yıl: Çıkış 12:41, Galatyalılar 3:17", ,False
-maya_calendar,"Calculated beginning of Maya calendar August 11, 3114 B.C.E.","Calculated beginning of Maya calendar August 11, 3114 B.C.E.",2024-12-25,text,False, , , ,"Maya takviminin hesaplanan başlangıcı, MÖ 11 Ağustos 3114.",Maya takviminin hesaplanan başlangıcı 11 Ağustos M.Ö. 3114,Maya takviminin hesaplanan başlangıcı 11 Ağustos 3114 MÖ,Maya takviminin hesaplanan başlangıcı M.Ö. 11 Ağustos 3114, ,False
-xia-dynasty2,c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period,c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period,2025-01-02,text,False, , , ,C. 2070 – c. MÖ 1600; Çağ'dan ilk kez Batı Zhou döneminde bahsedildi,c. M.Ö. 2070 – c. M.Ö. 1600; Batı Zhou döneminde ilk kez bahsedilen çağ,yaklaşık 2070 – yaklaşık 1600 MÖ; Döneme ilk kez Batı Zhou döneminde atıfta bulunulmuştur,yaklaşık M.Ö. 2070 – yaklaşık M.Ö. 1600; Dönem ilk kez Batı Zhou döneminde anılır, ,False
-xia-dynasty2_c,Xia dynasty in China,Xia dynasty in China, ,text,False, , , ,Çin'deki Xia hanedanı,Çin'de Xia hanedanı,Çin'de Xia hanedanı,Çin'de Xia hanedanı, ,False
-tres_zapotes,"September 3rd, 32 B.C.E.","September 3rd, 32 B.C.E.",2024-12-31,text,False, , , ,"3 Eylül, MÖ 32.","3 Eylül, M.Ö. 32",3 Eylül 32 MÖ,M.Ö. 3 Eylül 32, ,False
-joseph_jacob_reunited,Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),2025-01-01,text,False, , , ,Yusuf ve Yakup Mısır'da yeniden bir araya geldi – MÖ 1728. (Yaratılış 45:11; 47:9),Yusuf ve Yakup Mısır'da yeniden bir araya geldi – M.Ö. 1728 (Yaratılış 45:11; 47:9),Yusuf ve Yakup Mısır'da tekrar bir araya gelir – 1728 MÖ (Yaratılış 45:11; 47:9),Yusuf ve Yakup Mısır'da yeniden buluştu – M.Ö. 1728 (Yar 45:11; 47:9), ,False
-king_south_light_c,King of the South from Daniel 11,King of the South from Daniel 11,2025-02-05,text,False, , , ,Daniel 11'den Güney Kralı,Daniel 11'den Güney Kralı,Daniel 11'deki Güney Kralı,Daniel 11'deki Güney Kralı, ,False
-king_north_light_c,King of the North from Daniel 11,King of the North from Daniel 11,2025-02-05,text,False, , , ,Daniel 11'den Kuzeyin Kralı,Daniel 11'den Kuzey Kralı,Daniel 11'deki Kuzey Kralı,Daniel 11'deki Kuzey Kralı, ,False
-daniel2_iron_c,Iron legs from Daniel 2,Iron legs from Daniel 2,2025-02-05,text,False, , , ,Daniel 2'den demir bacaklar,Daniel 2'den demir bacaklar,Daniel 2'deki demir bacaklar,Daniel 2'deki demir bacaklar, ,False
-argenteus,Codex Argenteus c. 505,Codex Argenteus c. 505,written copy of Wulfila Bible,text,False, , , , , ,Codex Argenteus yaklaşık 505,Codex Argenteus yaklaşık M.S. 505, ,False
+Al-Khwarizmi,el-Harizmi El-Cebr'i (Cebir) yazdı,al-Khwarizmi writes Al-Jabr (Algebra), ,text,False, , , ,el-Harizmi el-Jabr (Cebir) yazıyor,Harezmi Al-Jabr'ı (Cebir) yazar,"El-Harezmi, Al-Jabr (Cebir) kitabını yazar",el-Harizmi El-Cebr'i (Cebir) yazdı, ,False
+al-azhar,El-Ezher Üniversitesi Kahire'de kuruldu,Al-Azhar University established in Cairo, ,text,False, , , ,Kahire'de El Ezher Üniversitesi kuruldu,El-Ezher Üniversitesi Kahire'de kurulur,Ezher Üniversitesi Kahire'de kurulur,El-Ezher Üniversitesi Kahire'de kuruldu, ,False
+Ibn-Sina,İbn Sina ya da Avicenna,Ibn Sina or Avicenna, ,text,False, , , ,İbn Sina veya İbn Sina,İbn Sînâ veya Avicenna,İbn-i Sina veya Avicenna,İbn Sina ya da Avicenna, ,False
+life-expectancy,Ortalama yaşam süresi 75 yıl,Life expectancy 75 years, ,text,False, , , ,Yaşam beklentisi 75 yıl,Yaşam süresi 75 yıl,Ortalama yaşam süresi 75 yıl,Ortalama yaşam süresi 75 yıl, ,False
+430years_c,"430 yıl: Çıkış 12:41, Galatyalılar 3:17","430 years: Exodus 12:41, Galatians 3:17",2024-12-24,text,False, , , ,"430 yıl: Çıkış 12:41, Galatyalılar 3:17","430 yıl: Mısır'dan Çıkış 12:41, Galatyalılar 3:17","430 yıl: Mısır'dan Çıkış 12:41, Galatyalılar 3:17","430 yıl: Çıkış 12:41, Galatyalılar 3:17", ,False
+maya_calendar,Maya takviminin hesaplanan başlangıcı 11 Ağustos MÖ 3114,"Calculated beginning of Maya calendar August 11, 3114 B.C.E.",2024-12-25,text,False, , , ,"Maya takviminin hesaplanan başlangıcı, MÖ 11 Ağustos 3114.",Maya takviminin hesaplanan başlangıcı 11 Ağustos M.Ö. 3114,Maya takviminin hesaplanan başlangıcı 11 Ağustos 3114 MÖ,Maya takviminin hesaplanan başlangıcı M.Ö. 11 Ağustos 3114, ,False
+xia-dynasty2,yak. MÖ 2070 – yak. MÖ 1600; Dönem ilk kez Batı Zhou döneminde anılır,c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period,2025-01-02,text,False, , , ,C. 2070 – c. MÖ 1600; Çağ'dan ilk kez Batı Zhou döneminde bahsedildi,c. M.Ö. 2070 – c. M.Ö. 1600; Batı Zhou döneminde ilk kez bahsedilen çağ,yaklaşık 2070 – yaklaşık 1600 MÖ; Döneme ilk kez Batı Zhou döneminde atıfta bulunulmuştur,yaklaşık M.Ö. 2070 – yaklaşık M.Ö. 1600; Dönem ilk kez Batı Zhou döneminde anılır, ,False
+xia-dynasty2_c,Çin'de Xia hanedanı,Xia dynasty in China, ,text,False, , , ,Çin'deki Xia hanedanı,Çin'de Xia hanedanı,Çin'de Xia hanedanı,Çin'de Xia hanedanı, ,False
+tres_zapotes,3 Eylül MÖ 32,"September 3rd, 32 B.C.E.",2024-12-31,text,False, , , ,"3 Eylül, MÖ 32.","3 Eylül, M.Ö. 32",3 Eylül 32 MÖ,M.Ö. 3 Eylül 32, ,False
+joseph_jacob_reunited,Yusuf ve Yakup Mısır'da yeniden buluştu – MÖ 1728 (Başlangıç 45:11; 47:9),Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),2025-01-01,text,False, , , ,Yusuf ve Yakup Mısır'da yeniden bir araya geldi – MÖ 1728. (Yaratılış 45:11; 47:9),Yusuf ve Yakup Mısır'da yeniden bir araya geldi – M.Ö. 1728 (Yaratılış 45:11; 47:9),Yusuf ve Yakup Mısır'da tekrar bir araya gelir – 1728 MÖ (Yaratılış 45:11; 47:9),Yusuf ve Yakup Mısır'da yeniden buluştu – M.Ö. 1728 (Yar 45:11; 47:9), ,False
+king_south_light_c,Daniel 11'deki Güney Kralı,King of the South from Daniel 11,2025-02-05,text,False, , , ,Daniel 11'den Güney Kralı,Daniel 11'den Güney Kralı,Daniel 11'deki Güney Kralı,Daniel 11'deki Güney Kralı, ,False
+king_north_light_c,Daniel 11'deki Kuzey Kralı,King of the North from Daniel 11,2025-02-05,text,False, , , ,Daniel 11'den Kuzeyin Kralı,Daniel 11'den Kuzey Kralı,Daniel 11'deki Kuzey Kralı,Daniel 11'deki Kuzey Kralı, ,False
+daniel2_iron_c,Daniel 2'deki demir bacaklar,Iron legs from Daniel 2,2025-02-05,text,False, , , ,Daniel 2'den demir bacaklar,Daniel 2'den demir bacaklar,Daniel 2'deki demir bacaklar,Daniel 2'deki demir bacaklar, ,False
+argenteus,Codex Argenteus yak. 505,Codex Argenteus c. 505,written copy of Wulfila Bible,text,False, , , , , ,Codex Argenteus yaklaşık 505,Codex Argenteus yaklaşık M.S. 505, ,False
 nguyen_dynasty_c,Nguyễn,Nguyễn,2025-09-20,text,False, , , ,Nguyenễn, ,Nguyễn,Nguyễn, ,False
-edo_c,Edo period in Japan,Edo period in Japan,Edo period (Tokugawa shogunate),text,False, , , ,Japonya'da Edo dönemi,Japonya'da Edo dönemi,Japonya'da Edo dönemi,Japonya'da Edo dönemi, ,False
+edo_c,Japonya'da Edo dönemi,Edo period in Japan,Edo period (Tokugawa shogunate),text,False, , , ,Japonya'da Edo dönemi,Japonya'da Edo dönemi,Japonya'da Edo dönemi,Japonya'da Edo dönemi, ,False
 meiji_c,Meiji,Meiji,2025-09-20,text,False, , , , , ,Meiji,Meiji, ,False
-american_civil_war,American Civil War 1861-1865,American Civil War 1861-1865,"April 12, 1861 to May 26, 1865",text,False, , , ,Amerikan İç Savaşı 1861-1865,Amerikan İç Savaşı 1861-1865,Amerikan İç Savaşı 1861-1865,Amerikan İç Savaşı 1861-1865, ,False
-aleppo_codex,Aleppo Codex c. 920,Aleppo Codex c. 920,2025-10-03,text,False, , , ,Halep Kodeksi c. 920,Aleppo Kodeksi c. 920,Halep Kodeksi yaklaşık 920,Halep Kodeksi yaklaşık M.S. 920, ,False
-vandals,Kingdom of the Vandals and Alans 435 – 534,Kingdom of the Vandals and Alans 435 – 534,Vandals 435-534 C.E.,text,False, , , ,Vandallar ve Alanlar Krallığı 435 – 534,Vandallar ve Alanlar Krallığı 435 – 534,Vandallar ve Alanlar Krallığı 435 – 534,Vandal ve Alan Krallığı 435 – 534, ,False
-francia,"c. 481/509 – 843, Merovingian till 751, then Carolingian","c. 481/509 – 843, Merovingian until 751, then Carolingian",Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun,text,False, , , ,"C. 481/509 - 843, 751'e kadar Merovenj, ardından Karolenj","c. 481/509 – 843, 751'e kadar Meroveng, sonra Karolenj","Yaklaşık 481/509 – 843, 751'e kadar Merovenj, sonra Karolenj","yaklaşık 481/509 – 843, 751'e kadar Merovenj, ardından Karolenj", ,False
-francia_c,Kingdom of the Franks,Kingdom of the Franks, ,text,False, , , ,Frank Krallığı,Franklar Krallığı,Frank Krallığı,Frank Krallığı, ,False
-100_years_war,Hundred Years’ War 1337 – 1453,Hundred Years’ War 1337 – 1453,1337–1453,text,False, , , ,Yüz Yıl Savaşları 1337 – 1453,Yüz Yıl Savaşı 1337 – 1453,Yüzyıl Savaşları 1337 – 1453,Yüz Yıl Savaşları 1337 – 1453, ,False
-black_death,Black death 1346-1353,Black Death 1346-1353,1346-1353,text,False, , , ,Kara ölüm 1346-1353,Kara veba 1346-1353,Kara Ölüm 1346-1353,Veba salgını 1346-1353, ,False
-sui_dynasty,581-618 Sui dynasty,581-618 Sui dynasty,2025-11-09,text,False, , , ,581-618 Sui hanedanı,581-618 Sui hanedanı,581-618 Sui hanedanı,581-618 Sui hanedanı, ,False
+american_civil_war,Amerikan İç Savaşı 1861-1865,American Civil War 1861-1865,"April 12, 1861 to May 26, 1865",text,False, , , ,Amerikan İç Savaşı 1861-1865,Amerikan İç Savaşı 1861-1865,Amerikan İç Savaşı 1861-1865,Amerikan İç Savaşı 1861-1865, ,False
+aleppo_codex,Halep Kodeksi yak. 920,Aleppo Codex c. 920,2025-10-03,text,False, , , ,Halep Kodeksi c. 920,Aleppo Kodeksi c. 920,Halep Kodeksi yaklaşık 920,Halep Kodeksi yaklaşık M.S. 920, ,False
+vandals,Vandal ve Alan Krallığı 435 – 534,Kingdom of the Vandals and Alans 435 – 534,Vandals 435-534 C.E.,text,False, , , ,Vandallar ve Alanlar Krallığı 435 – 534,Vandallar ve Alanlar Krallığı 435 – 534,Vandallar ve Alanlar Krallığı 435 – 534,Vandal ve Alan Krallığı 435 – 534, ,False
+francia,"yak. 481/509 – 843, 751'e kadar Merovenj, ardından Karolenj","c. 481/509 – 843, Merovingian until 751, then Carolingian",Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun,text,False, , , ,"C. 481/509 - 843, 751'e kadar Merovenj, ardından Karolenj","c. 481/509 – 843, 751'e kadar Meroveng, sonra Karolenj","Yaklaşık 481/509 – 843, 751'e kadar Merovenj, sonra Karolenj","yaklaşık 481/509 – 843, 751'e kadar Merovenj, ardından Karolenj", ,False
+francia_c,Frank Krallığı,Kingdom of the Franks, ,text,False, , , ,Frank Krallığı,Franklar Krallığı,Frank Krallığı,Frank Krallığı, ,False
+100_years_war,Yüz Yıl Savaşları 1337 – 1453,Hundred Years’ War 1337 – 1453,1337–1453,text,False, , , ,Yüz Yıl Savaşları 1337 – 1453,Yüz Yıl Savaşı 1337 – 1453,Yüzyıl Savaşları 1337 – 1453,Yüz Yıl Savaşları 1337 – 1453, ,False
+black_death,Kara Ölüm 1346-1353,Black Death 1346-1353,1346-1353,text,False, , , ,Kara ölüm 1346-1353,Kara veba 1346-1353,Kara Ölüm 1346-1353,Veba salgını 1346-1353, ,False
+sui_dynasty,581-618 Sui hanedanı,581-618 Sui dynasty,2025-11-09,text,False, , , ,581-618 Sui hanedanı,581-618 Sui hanedanı,581-618 Sui hanedanı,581-618 Sui hanedanı, ,False
 sui_dynasty_c,Sui,Sui,2025-11-09,text,False, , , , , ,Sui,Sui, ,False
-tribulation,"The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)","The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)", ,text,False, , , ,"Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)", ,False
-timeline_created,"This timeline is created in 2023, the hottest year in human history and the last 125,000 years","This timeline was created in 2023, the hottest year in human history and the last 125,000 years",2026-06-07,text,False, , , ,"Bu zaman çizelgesi, insanlık tarihinin en sıcak yılı olan ve son 125.000 yıl olan 2023 yılında oluşturulmuştur.","Bu zaman çizelgesi 2023'te, insanlık tarihinin ve son 125.000 yılın en sıcak yılında oluşturulmuştur","Bu zaman çizelgesi, insanlık tarihinin ve son 125.000 yılın en sıcak yılı olan 2023'te oluşturulmuştur","Bu zaman çizelgesi 2023'te, insanlık tarihinin ve son 125.000 yılın en sıcak yılında oluşturuldu", ,False
-Adam,Adam,Adam,Luke 3:38,bible,False, , , , , ,Adem,Âdem, ,False
-Seth,Seth,Seth,Luke 3:38,bible,False, , , , , ,Şit,Şet, ,False
-Enosh,Enosh,Enosh,Luke 3:38,bible,False, , , , , ,Enoş,Enoş, ,False
-Kenan,Kenan (Cainan),Kenan (Cainan),"Genesis 5:12, Luke 3:37",bible,False, , , , , ,Kenan,Kenan (Kaynan), ,False
+tribulation,"Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)", ,text,False, , , ,"Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)","Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)", ,False
+timeline_created,"Bu zaman çizelgesi 2023'te, insanlık tarihinin ve son 125.000 yılın en sıcak yılında oluşturuldu","This timeline was created in 2023, the hottest year in human history and the last 125,000 years",2026-06-07,text,False, , , ,"Bu zaman çizelgesi, insanlık tarihinin en sıcak yılı olan ve son 125.000 yıl olan 2023 yılında oluşturulmuştur.","Bu zaman çizelgesi 2023'te, insanlık tarihinin ve son 125.000 yılın en sıcak yılında oluşturulmuştur","Bu zaman çizelgesi, insanlık tarihinin ve son 125.000 yılın en sıcak yılı olan 2023'te oluşturulmuştur","Bu zaman çizelgesi 2023'te, insanlık tarihinin ve son 125.000 yılın en sıcak yılında oluşturuldu", ,False
+Adam,Âdem,Adam,Luke 3:38,bible,False, , , , , ,Adem,Âdem, ,False
+Seth,Şit,Seth,Luke 3:38,bible,False, , , , , ,Şit,Şet, ,False
+Enosh,Enoş,Enosh,Luke 3:38,bible,False, , , , , ,Enoş,Enoş, ,False
+Kenan,Kenan (Kaynan),Kenan (Cainan),"Genesis 5:12, Luke 3:37",bible,False, , , , , ,Kenan,Kenan (Kaynan), ,False
 Mahalalel,Mahalalel (Mahalaleel),Mahalalel (Mahalaleel),"Genesis 5:15, Luke 3:37",bible,False, , , , , ,Mahalalel,Mahalalel (Mahalaleel), ,False
-Jared,Jared,Jared,Luke 3:37,bible,False, , , , , ,Yeret,Yared, ,False
-Enoch,Enoch,Enoch,Luke 3:37,bible,False, , , , , ,Hanok,Hanok, ,False
-Methuselah,Methuselah,Methuselah,Luke 3:37,bible,False, , , , , ,Metuşelah,Metüşelah, ,False
-Lamech,Lamech,Lamech,Luke 3:36,bible,False, , , , , ,Lemek,Lemek, ,False
-Noah,Noah,Noah,Luke 3:36,bible,False, , , , , ,Nuh,Nuh, ,False
-Shem,Shem,Shem,Luke 3:36,bible,False, , , , , ,Sam,Sam, ,False
-Arpachshad,Arpachshad,Arpachshad,Luke 3:36,bible,False, , , , , ,Erpakşat,Arpakşad, ,False
-Shelah,Shelah,Shelah,Luke 3:35,bible,False, , , , , ,Şelah,Şelah, ,False
+Jared,Yared,Jared,Luke 3:37,bible,False, , , , , ,Yeret,Yared, ,False
+Enoch,Hanok,Enoch,Luke 3:37,bible,False, , , , , ,Hanok,Hanok, ,False
+Methuselah,Metüşelah,Methuselah,Luke 3:37,bible,False, , , , , ,Metuşelah,Metüşelah, ,False
+Lamech,Lemek,Lamech,Luke 3:36,bible,False, , , , , ,Lemek,Lemek, ,False
+Noah,Nuh,Noah,Luke 3:36,bible,False, , , , , ,Nuh,Nuh, ,False
+Shem,Sam,Shem,Luke 3:36,bible,False, , , , , ,Sam,Sam, ,False
+Arpachshad,Arpakşad,Arpachshad,Luke 3:36,bible,False, , , , , ,Erpakşat,Arpakşad, ,False
+Shelah,Şelah,Shelah,Luke 3:35,bible,False, , , , , ,Şelah,Şelah, ,False
 Eber,Eber,Eber,Luke 3:35,bible,False, , , , , ,Eber,Eber, ,False
 Peleg,Peleg,Peleg,Luke 3:35,bible,False, , , , , ,Pelek,Peleg, ,False
 Reu,Reu,Reu,Luke 3:35,bible,False, , , , , ,Reu,Regu, ,False
 Serug,Serug,Serug,Luke 3:35,bible,False, , , , , ,Seruk,Serug, ,False
 Nahor,Nahor,Nahor,"Luke 3:34, Genesis 11:24",bible,False, , , , , ,Nahor,Nahor, ,False
 Terah,Terah,Terah,Luke 3:34,bible,False, , , , , ,Terah,Tera, ,False
-Abraham,Abraham,Abraham,Luke 3:34,bible,False, , , , , ,İbrahim,İbrahim, ,False
-Isaac,Isaac,Isaac,Luke 3:34,bible,False, , , , , ,İshak,İshak, ,False
-Jacob,Jacob,Jacob,Luke 3:34,bible,False, , , , , ,Yakup,Yakup, ,False
-Joseph,Joseph,Joseph,Genesis 37,bible,False, , , , , ,Yusuf,Yusuf, ,False
-Moses,Moses,Moses,Exodus 2:10,bible,False, , , , , ,Musa,Musa, ,False
-Othniel,Othniel,Othniel,Judges 3:9-11,bible,False, , , , , ,Otniel,Otniel, ,False
+Abraham,İbrahim,Abraham,Luke 3:34,bible,False, , , , , ,İbrahim,İbrahim, ,False
+Isaac,İshak,Isaac,Luke 3:34,bible,False, , , , , ,İshak,İshak, ,False
+Jacob,Yakup,Jacob,Luke 3:34,bible,False, , , , , ,Yakup,Yakup, ,False
+Joseph,Yusuf,Joseph,Genesis 37,bible,False, , , , , ,Yusuf,Yusuf, ,False
+Moses,Musa,Moses,Exodus 2:10,bible,False, , , , , ,Musa,Musa, ,False
+Othniel,Otniel,Othniel,Judges 3:9-11,bible,False, , , , , ,Otniel,Otniel, ,False
 Ehud,Ehud,Ehud,Judges 3:15-18,bible,False, , , , , ,Ehud,Ehud, ,False
-Shamgar,Shamgar,Shamgar,Judges 3:31,bible,False, , , , , ,Şamgar,Şamgar, ,False
-Barak,"Barak, Deborah, Jael","Barak, Deborah, Jael",Judges 4:6,bible,False, , , , , ,"Barak, Debora, Yael","Barak, Debora, Yael", ,False
+Shamgar,Şamgar,Shamgar,Judges 3:31,bible,False, , , , , ,Şamgar,Şamgar, ,False
+Barak,"Barak, Debora, Yael","Barak, Deborah, Jael",Judges 4:6,bible,False, , , , , ,"Barak, Debora, Yael","Barak, Debora, Yael", ,False
 Gideon,Gideon,Gideon,Judges 7:1,bible,False, , , , , ,Gidyon,Gideon, ,False
 Tola,Tola,Tola,Judges 10:1,bible,False, , , , , ,Tola,Tola, ,False
-Jair,Jair,Jair,Judges 10:3,bible,False, , , , , ,Yair,Yair, ,False
-Jephthah,Jephthah,Jephthah,Judges 11:1,bible,False, , , , , ,Yiftah,Yiftah, ,False
-Ibzan,Ibzan,Ibzan,Judges 12:8,bible,False, , , , , ,İbzan,İbsan, ,False
+Jair,Yair,Jair,Judges 10:3,bible,False, , , , , ,Yair,Yair, ,False
+Jephthah,Yiftah,Jephthah,Judges 11:1,bible,False, , , , , ,Yiftah,Yiftah, ,False
+Ibzan,İbsan,Ibzan,Judges 12:8,bible,False, , , , , ,İbzan,İbsan, ,False
 Elon,Elon,Elon,Judges 12:11,bible,False, , , , , ,Elon,Elon, ,False
 Abdon,Abdon,Abdon,Judges 12:13,bible,False, , , , , ,Abdon,Abdon, ,False
-Samson,Samson,Samson,Judges 13:24,bible,False, , , , , ,Şimşon,Şimşon, ,False
+Samson,Şimşon,Samson,Judges 13:24,bible,False, , , , , ,Şimşon,Şimşon, ,False
 Samuel,Samuel,Samuel,1 Samuel 1:20,bible,False, , , , , ,Samuel,Samuel, ,False
 Saul,Saul,Saul,1 Samuel 9:2,bible,False, , , , , ,Saul,Saul, ,False
-David,David,David,1 Samuel 16:13,bible,False, , , , , ,Davut,Davut, ,False
-Solomon,Solomon,Solomon,1 Kings 2:1,bible,False, , , , , ,Süleyman,Süleyman, ,False
-Malachi,Malachi,Malachi,bible book,bible,False, , , , , ,Malaki,Malaki, ,False
-Ruth,Ruth,Ruth,bible book,bible,False, , , , , ,Rut,Rut, ,False
+David,Davut,David,1 Samuel 16:13,bible,False, , , , , ,Davut,Davut, ,False
+Solomon,Süleyman,Solomon,1 Kings 2:1,bible,False, , , , , ,Süleyman,Süleyman, ,False
+Malachi,Malaki,Malachi,bible book,bible,False, , , , , ,Malaki,Malaki, ,False
+Ruth,Rut,Ruth,bible book,bible,False, , , , , ,Rut,Rut, ,False
 Ezra,Ezra,Ezra,bible book,bible,False, , , , , ,Ezra,Ezra, ,False
-Nehemiah,Nehemiah,Nehemiah,bible book,bible,False, , , , , ,Nehemya,Nehemya, ,False
-Esther,Esther,Esther,bible book,bible,False, , , , , ,Ester,Ester, ,False
-Job,Job,Job,bible book,bible,False, , , , , ,Eyüp,Eyüp, ,False
-moses3,Moses,Moses,Exodus 2:10,bible,False, , , , , ,Musa,Musa, ,False
-joshua2,Joshua,Joshua,Exodus 17:14,bible,False, , , , , ,Yeşu,Yeşu, ,False
-caleb2,Caleb,Caleb,Numbers 13:30,bible,False, , , , , ,Kaleb,Kalev, ,False
+Nehemiah,Nehemya,Nehemiah,bible book,bible,False, , , , , ,Nehemya,Nehemya, ,False
+Esther,Ester,Esther,bible book,bible,False, , , , , ,Ester,Ester, ,False
+Job,Eyüp,Job,bible book,bible,False, , , , , ,Eyüp,Eyüp, ,False
+moses3,Musa,Moses,Exodus 2:10,bible,False, , , , , ,Musa,Musa, ,False
+joshua2,Yeşu,Joshua,Exodus 17:14,bible,False, , , , , ,Yeşu,Yeşu, ,False
+caleb2,Kaleb,Caleb,Numbers 13:30,bible,False, , , , , ,Kaleb,Kalev, ,False
 Augustus,Augustus,Augustus,Luke 2:1,bible,False, , , , , ,Avgustus,Augustus, ,False
 Tiberius,Tiberius,Tiberius,Luke 3:1,bible,False, , , , , ,Tiberius,Tiberius, ,False
-Claudius,Claudius,Claudius,Acts 11:28,bible,False, , , , , ,Klavdiyus,Klaudyus, ,False
-persia2,Persia,Persia,Esther 1:3,bible,False, , , , , ,Pers,Pers, ,False
-jehoiada,Jehoiada,Jehoiada,2 Kings 11:4,bible,False, , , , , ,Yehoyada,Yehoyada, ,False
-Haggai,Haggai,Haggai,bible book,bible,False, , , , , ,Hagay,Hagay, ,False
-Zerubbabel,Zerubbabel (Luke 3:27),Zerubbabel (Luke 3:27),Luke 3:27,bible,False, , , , , ,Zerubbabil (Luka 3:27),Zerubbabel (Luka 3:27), ,False
-Jacob2,Jacob/,Jacob/,Jacob/Israel 1858-1711 – 147 years,bible,False, , , , , ,Yakup,Yakup/, ,False
-Israel,Israel,Israel,Genesis 35:10,bible,False, , , , , ,İsrail,İsrail, ,False
-Sarah,Sarah,Sarah,"2008-1881 BCE – 127 years, Isaiah 51:2",bible,False, , , , , ,Sara,Sara, ,False
-Hagar,Hagar,Hagar,Genesis 21:14,bible,False, , , , , ,Hacer,Hacer, ,False
+Claudius,Klaudyus,Claudius,Acts 11:28,bible,False, , , , , ,Klavdiyus,Klaudyus, ,False
+persia2,Pers,Persia,Esther 1:3,bible,False, , , , , ,Pers,Pers, ,False
+jehoiada,Yehoyada,Jehoiada,2 Kings 11:4,bible,False, , , , , ,Yehoyada,Yehoyada, ,False
+Haggai,Hagay,Haggai,bible book,bible,False, , , , , ,Hagay,Hagay, ,False
+Zerubbabel,Zerubbabel (Luka 3:27),Zerubbabel (Luke 3:27),Luke 3:27,bible,False, , , , , ,Zerubbabil (Luka 3:27),Zerubbabel (Luka 3:27), ,False
+Jacob2,Yakup/,Jacob/,Jacob/Israel 1858-1711 – 147 years,bible,False, , , , , ,Yakup,Yakup/, ,False
+Israel,İsrail,Israel,Genesis 35:10,bible,False, , , , , ,İsrail,İsrail, ,False
+Sarah,Sara,Sarah,"2008-1881 BCE – 127 years, Isaiah 51:2",bible,False, , , , , ,Sara,Sara, ,False
+Hagar,Hacer,Hagar,Genesis 21:14,bible,False, , , , , ,Hacer,Hacer, ,False
 Haran,Haran,Haran,Genesis 11:26,bible,False, , , , , ,Haran,Haran, ,False
-Reumah,Reumah,Reumah,Genesis 22:24 Concubine – 4 sons,bible,False, , , , , ,Reuma,Reuma, ,False
-Milcah,Milcah,Milcah,Genesis 22:20 - 8 sons (Bethuel and 7 more),bible,False, , , , , ,Milka,Milka, ,False
-Lot,Lot,Lot,Genesis 11:27,bible,False, , , , , ,Lut,Lut, ,False
+Reumah,Reuma,Reumah,Genesis 22:24 Concubine – 4 sons,bible,False, , , , , ,Reuma,Reuma, ,False
+Milcah,Milka,Milcah,Genesis 22:20 - 8 sons (Bethuel and 7 more),bible,False, , , , , ,Milka,Milka, ,False
+Lot,Lut,Lot,Genesis 11:27,bible,False, , , , , ,Lut,Lut, ,False
 Ammon,Ben-ammi (Ammon),Ben-ammi (Ammon),Genesis 19:38,bible,False, , , , , ,Ben-Ammi (Ammon),Ben-ammi (Ammon), ,False
-Bethuel,Bethuel,Bethuel,Genesis 22:23,bible,False, , , , , ,Betuel,Betuel, ,False
-Rebekah,Rebekah,Rebekah,Genesis 22:23,bible,False, , , , , ,Rebeka,Rebekka, ,False
+Bethuel,Betuel,Bethuel,Genesis 22:23,bible,False, , , , , ,Betuel,Betuel, ,False
+Rebekah,Rebeka,Rebekah,Genesis 22:23,bible,False, , , , , ,Rebeka,Rebekka, ,False
 Laban,Laban,Laban,Genesis 24:29,bible,False, , , , , ,Lavan,Laban, ,False
-Leah,Leah,Leah,Genesis 35:23,bible,False, , , , , ,Lea,Lea, ,False
-Rachel,Rachel,Rachel,Genesis 35:24,bible,False, , , , , ,Rahel,Rahel, ,False
-Bilhah,Bilhah,Bilhah,Genesis 35:25,bible,False, , , , , ,Bilha,Bilha, ,False
-Zilpah,Zilpah,Zilpah,Genesis 35:26,bible,False, , , , , ,Zilpa,Zilpa, ,False
-Reuben,Reuben,Reuben,Genesis 35:23,bible,False, , , , , ,Ruben,Ruben, ,False
-Simeon,Simeon,Simeon,Genesis 35:23,bible,False, , , , , ,Şimon,Şimeon, ,False
+Leah,Lea,Leah,Genesis 35:23,bible,False, , , , , ,Lea,Lea, ,False
+Rachel,Rahel,Rachel,Genesis 35:24,bible,False, , , , , ,Rahel,Rahel, ,False
+Bilhah,Bilha,Bilhah,Genesis 35:25,bible,False, , , , , ,Bilha,Bilha, ,False
+Zilpah,Zilpa,Zilpah,Genesis 35:26,bible,False, , , , , ,Zilpa,Zilpa, ,False
+Reuben,Ruben,Reuben,Genesis 35:23,bible,False, , , , , ,Ruben,Ruben, ,False
+Simeon,Şimeon,Simeon,Genesis 35:23,bible,False, , , , , ,Şimon,Şimeon, ,False
 Levi,Levi,Levi,Genesis 35:23,bible,False, , , , , ,Levi,Levi, ,False
-Judah,Judah,Judah,Genesis 35:23,bible,False, , , , , ,Yahuda,Yahuda, ,False
-Issachar,Issachar,Issachar,Genesis 35:23,bible,False, , , , , ,İssakar,İssakar, ,False
+Judah,Yahuda,Judah,Genesis 35:23,bible,False, , , , , ,Yahuda,Yahuda, ,False
+Issachar,İssakar,Issachar,Genesis 35:23,bible,False, , , , , ,İssakar,İssakar, ,False
 Zebulun,Zebulun,Zebulun,Genesis 35:23,bible,False, , , , , ,Zevulun,Zebulun, ,False
-Dinah,Dinah,Dinah,Genesis 34:1,bible,False, , , , , ,Dina,Dina, ,False
-Esau,Esau/,Esau/,Genesis 36:1,bible,False, , , , , ,Esav,Esav/, ,False
+Dinah,Dina,Dinah,Genesis 34:1,bible,False, , , , , ,Dina,Dina, ,False
+Esau,Esav/,Esau/,Genesis 36:1,bible,False, , , , , ,Esav,Esav/, ,False
 Edom,Edom,Edom,Genesis 36:1,bible,False, , , , , ,Edom,Edom, ,False
-Ishmael,Ishmael,Ishmael,Genesis 16:16,bible,False, , , , , ,İsmail,İsmail, ,False
-Manasseh2,(Manasseh,(Manasseh,Genesis 41:51,bible,False, , , , , ,Manaşşe,(Manaşe, ,False
-Ephraim,and Ephraim),and Ephraim),Genesis 41:52,bible,False, , , , , ,ve Efrayim,ve Efrayim), ,False
-Benjamin,Benjamin,Benjamin,Genesis 35:24,bible,False, , , , , ,Benyamin,Benyamin, ,False
+Ishmael,İsmail,Ishmael,Genesis 16:16,bible,False, , , , , ,İsmail,İsmail, ,False
+Manasseh2,(Manasse,(Manasseh,Genesis 41:51,bible,False, , , , , ,Manaşşe,(Manaşe, ,False
+Ephraim,ve Efrayim),and Ephraim),Genesis 41:52,bible,False, , , , , ,ve Efrayim,ve Efrayim), ,False
+Benjamin,Benyamin,Benjamin,Genesis 35:24,bible,False, , , , , ,Benyamin,Benyamin, ,False
 Dan,Dan,Dan,Genesis 35:25,bible,False, , , , , ,Dan,Dan, ,False
-Naphtali,Naphtali,Naphtali,Genesis 35:25,bible,False, , , , , ,Naftali,Naftali, ,False
+Naphtali,Naftali,Naphtali,Genesis 35:25,bible,False, , , , , ,Naftali,Naftali, ,False
 Gad,Gad,Gad,Genesis 35:26,bible,False, , , , , ,Gad,Gad, ,False
-Asher,Asher,Asher,Genesis 35:26,bible,False, , , , , ,Aşer,Aşer, ,False
+Asher,Aşer,Asher,Genesis 35:26,bible,False, , , , , ,Aşer,Aşer, ,False
 Milcah1,"Uz, Buz, Kemuel,","Uz, Buz, Kemuel,",Genesis 22:21,bible,False, , , , , ,"Uz, Buz, Kemuel","Uz, Buz, Kemuel,", ,False
-Milcah2,"Chesed, Hazo,","Chesed, Hazo,",Genesis 22:22,bible,False, , , , , ,"Kesed, Hazo","Kesed, Hazo,", ,False
-Milcah3,"Pildash, Jidlaph","Pildash, Jidlaph",Genesis 22:22,bible,False, , , , , ,"Pildaş, Yidlaf","Pildaş, Yidlaf", ,False
-Tebah,Tebah,Tebah,Genesis 22:24,bible,False, , , , , ,Teba,Tevah, ,False
+Milcah2,"Kesed, Hazo,","Chesed, Hazo,",Genesis 22:22,bible,False, , , , , ,"Kesed, Hazo","Kesed, Hazo,", ,False
+Milcah3,"Pildaş, Yidlaf","Pildash, Jidlaph",Genesis 22:22,bible,False, , , , , ,"Pildaş, Yidlaf","Pildaş, Yidlaf", ,False
+Tebah,Tevah,Tebah,Genesis 22:24,bible,False, , , , , ,Teba,Tevah, ,False
 Gaham,Gaham,Gaham,Genesis 22:24,bible,False, , , , , ,Gaham,Gaham, ,False
-Tahash,Tahash,Tahash,Genesis 22:24,bible,False, , , , , ,Tahaş,Tahaş, ,False
-Maacah,Maacah,Maacah,Genesis 22:24,bible,False, , , , , ,Maaka,Maaka, ,False
-Mahalath,Mahalath/,Mahalath/,"Genesis 28:8, 9",bible,False, , , , , ,Mahalat,Mahalat/, ,False
-Basemath,Basemath,Basemath,"Genesis 36:3, 4",bible,False, , , , , ,Basemat,Basemat, ,False
+Tahash,Tahaş,Tahash,Genesis 22:24,bible,False, , , , , ,Tahaş,Tahaş, ,False
+Maacah,Maaka,Maacah,Genesis 22:24,bible,False, , , , , ,Maaka,Maaka, ,False
+Mahalath,Mahalat/,Mahalath/,"Genesis 28:8, 9",bible,False, , , , , ,Mahalat,Mahalat/, ,False
+Basemath,Basemat,Basemath,"Genesis 36:3, 4",bible,False, , , , , ,Basemat,Basemat, ,False
 Reuel,Reuel,Reuel,"Genesis 36:13, 17",bible,False, , , , , ,Reuel,Reuel, ,False
-Nahath,Nahath,Nahath,Genesis 36:13,bible,False, , , , , ,Nahat,Nahat, ,False
+Nahath,Nahat,Nahath,Genesis 36:13,bible,False, , , , , ,Nahat,Nahat, ,False
 Zerah,Zerah,Zerah,Genesis 36:13,bible,False, , , , , ,Zerah,Zerah, ,False
-Shammah,Schammah,Shammah,Genesis 36:13,bible,False, , , , , ,Şamma,Şamma, ,False
-Mizzah,Mizzah,Mizzah,Genesis 36:13,bible,False, , , , , ,Mizza,Mizza, ,False
-Adah,Adah,Adah,"Genesis 36:11, 12, 15, 16",bible,False, , , , , ,Ada,Ada, ,False
-Eliphaz,Eliphaz,Eliphaz,Genesis 36:11,bible,False, , , , , ,Elifaz,Elifaz, ,False
+Shammah,Şamma,Shammah,Genesis 36:13,bible,False, , , , , ,Şamma,Şamma, ,False
+Mizzah,Mizza,Mizzah,Genesis 36:13,bible,False, , , , , ,Mizza,Mizza, ,False
+Adah,Ada,Adah,"Genesis 36:11, 12, 15, 16",bible,False, , , , , ,Ada,Ada, ,False
+Eliphaz,Elifaz,Eliphaz,Genesis 36:11,bible,False, , , , , ,Elifaz,Elifaz, ,False
 Teman,Teman,Teman,Genesis 36:11,bible,False, , , , , ,Teman,Teman, ,False
 Omar,Omar,Omar,Genesis 36:11,bible,False, , , , , ,Omar,Omar, ,False
-Zepho,Zepho,Zepho,Genesis 36:11,bible,False, , , , , ,Sefo,Zefо, ,False
+Zepho,Tsefo,Zepho,Genesis 36:11,bible,False, , , , , ,Sefo,Zefо, ,False
 Kenaz,Kenaz,Kenaz,Genesis 36:11,bible,False, , , , , ,Kenaz,Kenaz, ,False
 Korah,Korah,Korah,Genesis 36:16,bible,False, , , , , ,Korah,Korah, ,False
 Korah_Gatam,"Korah, Gatam","Korah, Gatam","Genesis 36:11, 16",bible,False, , , , , ,"Korah, Gatam","Korah, Gatam", ,False
 Amalek,Amalek,Amalek,Genesis 36:12,bible,False, , , , , ,Amalek,Amalek, ,False
-Oholibamah,Oholibamah,Oholibamah,"Genesis 36:14, 18",bible,False, , , , , ,Oholibama,Oholibama, ,False
-Jeush,Jeush,Jeush,Genesis 36:14,bible,False, , , , , ,Yeuş,Yeuş, ,False
-Jalam,Jalam,Jalam,Genesis 36:14,bible,False, , , , , ,Yalam,Yalam, ,False
-Nebaioth,Nebaioth,Nebaioth,Genesis 25:13,bible,False, , , , , ,Nevayot,Nevayot, ,False
+Oholibamah,Oholibama,Oholibamah,"Genesis 36:14, 18",bible,False, , , , , ,Oholibama,Oholibama, ,False
+Jeush,Yeuş,Jeush,Genesis 36:14,bible,False, , , , , ,Yeuş,Yeuş, ,False
+Jalam,Yalam,Jalam,Genesis 36:14,bible,False, , , , , ,Yalam,Yalam, ,False
+Nebaioth,Nevayot,Nebaioth,Genesis 25:13,bible,False, , , , , ,Nevayot,Nevayot, ,False
 Kedar,Kedar,Kedar,Genesis 25:13,bible,False, , , , , ,Kedar,Kedar, ,False
-Mishma,Mishma,Mishma,Genesis 25:14,bible,False, , , , , ,Mişma,Mişma, ,False
+Mishma,Mişma,Mishma,Genesis 25:14,bible,False, , , , , ,Mişma,Mişma, ,False
 Adbeel_Mibsam,"Adbeel, Mibsam","Adbeel, Mibsam",Genesis 25:13,bible,False, , , , , ,"Adbeel, Mibsam","Adbeel, Mibsam", ,False
-Dumah_Massa,"Dumah, Massa","Dumah, Massa",Genesis 25:14,bible,False, , , , , ,"Duma, Massa","Duma, Massa", ,False
+Dumah_Massa,"Duma, Massa","Dumah, Massa",Genesis 25:14,bible,False, , , , , ,"Duma, Massa","Duma, Massa", ,False
 Hadad,Hadad,Hadad,Genesis 25:15,bible,False, , , , , ,Hadad,Hadad, ,False
 Tema,Tema,Tema,Genesis 25:15,bible,False, , , , , ,Tema,Tema, ,False
-Jetur,Jetur,Jetur,Genesis 25:15,bible,False, , , , , ,Yetur,Yetur, ,False
-Naphish,Naphish,Naphish,Genesis 25:15,bible,False, , , , , ,Nafiş,Nafiş, ,False
+Jetur,Yetur,Jetur,Genesis 25:15,bible,False, , , , , ,Yetur,Yetur, ,False
+Naphish,Nafiş,Naphish,Genesis 25:15,bible,False, , , , , ,Nafiş,Nafiş, ,False
 Kedemah,Kedemah,Kedemah,Genesis 25:15,bible,False, , , , , ,Kedema,Kedemah, ,False
-Keturah,Keturah,Keturah,Genesis 25:1,bible,False, , , , , ,Ketura,Ketura, ,False
+Keturah,Ketura,Keturah,Genesis 25:1,bible,False, , , , , ,Ketura,Ketura, ,False
 Zimran,Zimran,Zimran,Genesis 25:1,bible,False, , , , , ,Zimran,Zimran, ,False
-Jokshan,Jokshan,Jokshan,Genesis 25:1,bible,False, , , , , ,Yokşan,Yokşan, ,False
+Jokshan,Yokşan,Jokshan,Genesis 25:1,bible,False, , , , , ,Yokşan,Yokşan, ,False
 Medan,Medan,Medan,Genesis 25:1,bible,False, , , , , ,Medan,Medan, ,False
-Midian,Midian,Midian,Genesis 25:1,bible,False, , , , , ,Midyan,Midyan, ,False
-Ishbak,Ishbak,Ishbak,Genesis 25:1,bible,False, , , , , ,İşbak,Yişbak, ,False
-Shuah,Shuah,Shuah,Genesis 25:1,bible,False, , , , , ,Şuah,Şuah, ,False
+Midian,Midyan,Midian,Genesis 25:1,bible,False, , , , , ,Midyan,Midyan, ,False
+Ishbak,Yişbak,Ishbak,Genesis 25:1,bible,False, , , , , ,İşbak,Yişbak, ,False
+Shuah,Şuah,Shuah,Genesis 25:1,bible,False, , , , , ,Şuah,Şuah, ,False
 Timna,Timna,Timna,"Genesis 36:12, 1 Chr 1:36",bible,False, , , , , ,Timna,Timna, ,False
-life-expectancy2,(Psalm 90:10),(Psalm 90:10),2024-11-29,bible,False, , , , , ,(Mezmur 90:10),(Mezmur 90:10), ,False
+life-expectancy2,(Mezmur 90:10),(Psalm 90:10),2024-11-29,bible,False, , , , , ,(Mezmur 90:10),(Mezmur 90:10), ,False
 Ham,Ham,Ham,Gen 10:1,bible,False, , , , , ,Ham,Ham, ,False
-Canaan,Canaan,Canaan,Gen 10:6,bible,False, , , , , ,Kenan,Kenan, ,False
-Sidon,Sidon,Sidon,Gen 10:15,bible,False, , , , , ,Sayda,Sidon, ,False
-Heth,Heth,Heth,Gen 10:15,bible,False, , , , , ,Het,Het, ,False
-Jebusite,Jebusite,Jebusite,Gen 10:16,bible,False, , , , , ,Yevuslu,Yebusiler, ,False
-Amorite,Amorite,Amorite,Gen 10:16,bible,False, , , , , ,Amorlu,Amoriler, ,False
-Girgashite,Girgashite,Girgashite,Gen 10:16,bible,False, , , , , ,Girgaşlı,Girgaşiler, ,False
-Hivite,Hivite,Hivite,Gen 10:17,bible,False, , , , , ,Hivli,Hiviler, ,False
-Arkite,Arkite,Arkite,Gen 10:17,bible,False, , , , , ,Arklılar,Arkiler, ,False
-Sinite,Sinite,Sinite,Gen 10:17,bible,False, , , , , ,Sinitler,Siniler, ,False
-Arvadite,Arvadite,Arvadite,Gen 10:18,bible,False, , , , , ,Arvatlılar,Arvadiler, ,False
-Zemarite,Zemarite,Zemarite,Gen 10:18,bible,False, , , , , ,Semarlılar,Zemariler, ,False
-Hamathite,Hamathite,Hamathite,Gen 10:18,bible,False, , , , , ,Hamatlılar,Hamatlılar, ,False
-Cush,Cush,Cush,Gen 10:6,bible,False, , , , , ,Kûş,Kuş, ,False
+Canaan,Kenan,Canaan,Gen 10:6,bible,False, , , , , ,Kenan,Kenan, ,False
+Sidon,Tsidon,Sidon,Gen 10:15,bible,False, , , , , ,Sayda,Sidon, ,False
+Heth,Het,Heth,Gen 10:15,bible,False, , , , , ,Het,Het, ,False
+Jebusite,Yebusiler,Jebusite,Gen 10:16,bible,False, , , , , ,Yevuslu,Yebusiler, ,False
+Amorite,Amoriler,Amorite,Gen 10:16,bible,False, , , , , ,Amorlu,Amoriler, ,False
+Girgashite,Girgaşiler,Girgashite,Gen 10:16,bible,False, , , , , ,Girgaşlı,Girgaşiler, ,False
+Hivite,Hiviler,Hivite,Gen 10:17,bible,False, , , , , ,Hivli,Hiviler, ,False
+Arkite,Arkiler,Arkite,Gen 10:17,bible,False, , , , , ,Arklılar,Arkiler, ,False
+Sinite,Siniler,Sinite,Gen 10:17,bible,False, , , , , ,Sinitler,Siniler, ,False
+Arvadite,Arvadlılar,Arvadite,Gen 10:18,bible,False, , , , , ,Arvatlılar,Arvadiler, ,False
+Zemarite,Tsemariler,Zemarite,Gen 10:18,bible,False, , , , , ,Semarlılar,Zemariler, ,False
+Hamathite,Hamatiler,Hamathite,Gen 10:18,bible,False, , , , , ,Hamatlılar,Hamatlılar, ,False
+Cush,Kuş,Cush,Gen 10:6,bible,False, , , , , ,Kûş,Kuş, ,False
 Nimrod,Nimrod,Nimrod,Gen 10:8,bible,False, , , , , ,Nimrot,Nemrut, ,False
-Mizraim,Mizraim,Mizraim,Gen 10:14,bible,False, , , , , ,Misrayim,Mısrayim, ,False
-Casluh,Casluh,Casluh,1 Chronicles 1:12 (Philistines),bible,False, , , , , ,Kasluh,Kasluhlular, ,False
-Japheth,Japheth,Japheth,Gen 10:1,bible,False, , , , , ,Yafet,Yafet, ,False
-Asshur,Asshur,Asshur,Gen 10:22,bible,False, , , , , ,Asur,Aşur, ,False
+Mizraim,Mitsraim,Mizraim,Gen 10:14,bible,False, , , , , ,Misrayim,Mısrayim, ,False
+Casluh,Kasluhlular,Casluh,1 Chronicles 1:12 (Philistines),bible,False, , , , , ,Kasluh,Kasluhlular, ,False
+Japheth,Yafet,Japheth,Gen 10:1,bible,False, , , , , ,Yafet,Yafet, ,False
+Asshur,Aşur,Asshur,Gen 10:22,bible,False, , , , , ,Asur,Aşur, ,False
 Lud,Lud,Lud,Gen 10:22,bible,False, , , , , ,Lud,Lud, ,False
 Aram,Aram,Aram,Gen 10:22,bible,False, , , , , ,Aram,Aram, ,False
 Elam,Elam,Elam,Gen 10:22,bible,False, , , , , ,Elam,Elam, ,False
-Joktan,Joktan,Joktan,Gen 10:26,bible,False, , , , , ,Yoktan,Yoktan, ,False
+Joktan,Yoktan,Joktan,Gen 10:26,bible,False, , , , , ,Yoktan,Yoktan, ,False
 Almodad,Almodad,Almodad,Gen 10:26,bible,False, , , , , ,Almodat,Almodad, ,False
-Sheleph,Sheleph,Sheleph,Gen 10:26,bible,False, , , , , ,Şelef,Şelef, ,False
-Hazarmaveth,Hazarmaveth,Hazarmaveth,Gen 10:26,bible,False, , , , , ,Hasarmavet,Hatsarmavet, ,False
-Jerah,Jerah,Jerah,Gen 10:26,bible,False, , , , , ,Yerah,Yerah, ,False
+Sheleph,Şelef,Sheleph,Gen 10:26,bible,False, , , , , ,Şelef,Şelef, ,False
+Hazarmaveth,Hatsarmavet,Hazarmaveth,Gen 10:26,bible,False, , , , , ,Hasarmavet,Hatsarmavet, ,False
+Jerah,Yerah,Jerah,Gen 10:26,bible,False, , , , , ,Yerah,Yerah, ,False
 Hadoram,Hadoram,Hadoram,Gen 10:27,bible,False, , , , , ,Hadoram,Hadoram, ,False
 Uzal,Uzal,Uzal,Gen 10:27,bible,False, , , , , ,Uzal,Uzal, ,False
-Diklah_Obal,"Diklah, Obal","Diklah, Obal",Gen 10:27,bible,False, , , , , ,"Dikla, Oval","Dikla, Obal", ,False
+Diklah_Obal,"Dikla, Obal","Diklah, Obal",Gen 10:27,bible,False, , , , , ,"Dikla, Oval","Dikla, Obal", ,False
 Abimael,Abimael,Abimael,Gen 10:28,bible,False, , , , , ,Avimael,Abimael, ,False
-Sheba_Ophir,"Sheba, Ophir","Sheba, Ophir","Gen 10:28, 29",bible,False, , , , , ,"Seva, Ofir","Şeba, Ofir", ,False
-Havilah,Havilah,Havilah,Gen 10:29,bible,False, , , , , ,Havila,Havila, ,False
-Jobab,Jobab,Jobab,Gen 10:29,bible,False, , , , , ,Yovav,Yobab, ,False
-Ham_fn,1) Egyptians: Psalms 105:23,1) Egyptians: Psalm 105:23,2025-09-22,bible,False, , , , , ,1) Mısırlılar: Mezmurlar 105:23,1) Mısırlılar: Mezmur 105:23, ,False
-Canaan_fn,2) Canaanites: Joshua 13:3,2) Canaanites: Joshua 13:3,2025-09-22,bible,False, , , , , ,2) Kenanlılar: Yeşu 13:3,2) Kenanlılar: Yeşu 13:3, ,False
-Aram_fn,3) Arameans: Hosea 12:12,3) Arameans: Hosea 12:12,2025-09-22,bible,False, , , , , ,3) Aramlılar: Hoşea 12:12,3) Aramlılar: Hoşea 12:12, ,False
-Elam_fn,4) Elamites: Ezra 4:9,4) Elamites: Ezra 4:9,2025-09-22,bible,False, , , , , ,4) Elamlılar: Ezra 4:9,4) Elamlılar: Ezra 4:9, ,False
-Asshur_fn,5) Assyrians: Ezekiel 27:23,5) Assyrians: Ezekiel 27:23,2025-09-22,bible,False, , , , , ,5) Asurlular: Hezekiel 27:23,5) Asurlular: Hezekiel 27:23, ,False
-Casluh_fn,6) Philistines: 1 Chronicles 1:12,6) Philistines: 1 Chronicles 1:12,2025-09-22,bible,False, , , , , ,6) Filistliler: 1. Tarihler 1:12,6) Filistliler: 1. Tarihler 1:12, ,False
-Cush_fn,7) Ethiopian [Cushite]: 2 Kings 19:9,7) Ethiopians [Cushites]: 2 Kings 19:9,2025-09-22,bible,False, , , , , ,7) Etiyopyalılar [Kûşlular]: 2. Krallar 19:9,7) Etiyopyalılar [Kuşlular]: 2. Krallar 19:9, ,False
-Edom_fn,8) Edomites: Numbers 20:14-17,8) Edomites: Numbers 20:14-17,2025-09-22,bible,False, , , , , ,8) Edomlular: Sayılar 20:14-17,8) Edomlular: Çölde Sayım 20:14-17, ,False
-Moab_fn,"9) Moabites: Deuteronomy 23:3, 4","9) Moabites: Deuteronomy 23:3, 4",2025-09-22,bible,False, , , , , ,"9) Moavlılar: Yasanın Tekrarı 23:3, 4","9) Moablılar: Yasa'nın Tekrarı 23:3, 4", ,False
-Ammon_fn,10) Ammonites: Joshua 12:2,10) Ammonites: Joshua 12:2,2025-09-22,bible,False, , , , , ,10) Ammonlular: Yeşu 12:2,10) Ammonlular: Yeşu 12:2, ,False
-Midian_fn,"11) Midianites: Numbers 31:2, 3","11) Midianites: Numbers 31:2, 3",2025-09-22,bible,False, , , , , ,"11) Midyanlılar: Sayılar 31:2, 3","11) Midyanlılar: Çölde Sayım 31:2, 3", ,False
-Amalek_fn,12) Amalekites: 1 Samuel 15:2,12) Amalekites: 1 Samuel 15:2,2025-09-22,bible,False, , , , , ,12) Amalekliler: 1. Samuel 15:2,12) Amalekliler: 1. Samuel 15:2, ,False
-Teman_fn,13) Temanites: Job 42:7,13) Temanites: Job 42:7,2025-09-22,bible,False, , , , , ,13) Temanlılar: Eyüp 42:7,13) Temanlılar: Eyüp 42:7, ,False
-Sidon_fn,14) Sidonians: Zechariah 9:2,14) Sidonians: Zechariah 9:2,2025-09-22,bible,False, , , , , ,14) Saydalılar: Zekeriya 9:2,14) Sidonlular: Zekeriya 9:2, ,False
-Heth_fn,15) Hittites: Genesis 15:20,15) Hittites: Genesis 15:20,2025-09-22,bible,False, , , , , ,15) Hititliler: Yaratılış 15:20,15) Hititler: Yaratılış 15:20, ,False
-Jebusite_fn,16) Jebusites: Joshua 15:63,16) Jebusites: Joshua 15:63,2025-09-22,bible,False, , , , , ,16) Yebusiler: Yeşu 15:63,16) Yebusiler: Yeşu 15:63, ,False
-Judith,Judith?,Judith?,"Genesis 26:34, 35",bible,False, , , , , ,Yudit?,Yudit?, ,False
-Lud_fn,17) Lydians: 1 Chronicles 1:17,17) Lydians: 1 Chronicles 1:17,"Jewish Antiquities, I, 143, 144 [vi, 4]",bible,False, , , , , ,17) Ludlular: 1. Tarihler 1:17,17) Lidyalılar: 1. Tarihler 1:17, ,False
-Ishmael_fn,18) Ishmaelites: Genesis 37:27,18) Ishmaelites: Genesis 37:27,2025-09-22,bible,False, , , , , ,18) İsmailoğulları: Yaratılış 37:27,18) İsmaililer: Yaratılış 37:27, ,False
-Amorite_fn,19) Amorites: Judges 6:10,19) Amorites: Judges 6:10,2025-09-22,bible,False, , , , , ,19) Amorlular: Hakimler 6:10,19) Amoriler: Hâkimler 6:10, ,False
-Hivite_fn,"20) Hivites [Gibeon]: Joshua 9:3, 7","20) Hivites [Gibeon]: Joshua 9:3, 7",Gibeonites,bible,False, , , , , ,"20) Hivliler [Givon]: Yeşu 9:3, 7","20) Hiviler [Givon]: Yeşu 9:3, 7", ,False
-Cain,Cain,Cain,"Genesis 4:1, son Enoch same name as other",bible,False, , , , , ,Kain,Kain, ,False
-Abel,Abel,Abel,Genesis 4:2,bible,False, , , , , ,Habil,Habil, ,False
-Irad,Irad,Irad,Genesis 4:18,bible,False, , , , , ,Irad,İrad, ,False
-Mehujael,Mehujael,Mehujael,Genesis 4:18,bible,False, , , , , ,Mehuyael,Mehuyael, ,False
-Methushael,Methushael,Methushael,"Genesis 4:18, son Lamech same as other",bible,False, , , , , ,Metuşael,Metuşael, ,False
-Jabal,Jabal,Jabal,"Genesis 4:20 living in tents, have livestock",bible,False, , , , , ,Yaval,Yabal, ,False
-Jubal,Jubal,Jubal,Genesis 4:21 play harp and pipe,bible,False, , , , , ,Yuval,Yubal, ,False
-Zillah,Zillah,Zillah,"Genesis 4:19, Adah is also a wife of Esau",bible,False, , , , , ,Silla,Zilla, ,False
-Tubal-cain,Tubal-cain,Tubal-cain,Genesis 4:22 tool of copper and iron,bible,False, , , , , ,Tubal-Kain,Tubal-kain, ,False
-Naamah,Naamah,Naamah,Genesis 4:22 his sister,bible,False, , , , , ,Naama,Naama, ,False
-Rehoboam,Rehoboam,Rehoboam,first king of southern kingdom of Juda,A6-A,False, , , , , ,Rehavam,Rehavam, ,False
-Abijah,Abijah (Abijam),Abijah (Abijam),"3 years, also Abijam",A6-A,False, , , , , ,Aviya (Abiyam),Aviya (Aviyam), ,False
+Sheba_Ophir,"Şeba, Ofir","Sheba, Ophir","Gen 10:28, 29",bible,False, , , , , ,"Seva, Ofir","Şeba, Ofir", ,False
+Havilah,Havila,Havilah,Gen 10:29,bible,False, , , , , ,Havila,Havila, ,False
+Jobab,Yobab,Jobab,Gen 10:29,bible,False, , , , , ,Yovav,Yobab, ,False
+Ham_fn,1) Mısırlılar: Mezmur 105:23,1) Egyptians: Psalm 105:23,2025-09-22,bible,False, , , , , ,1) Mısırlılar: Mezmurlar 105:23,1) Mısırlılar: Mezmur 105:23, ,False
+Canaan_fn,2) Kenanlılar: Yeşu 13:3,2) Canaanites: Joshua 13:3,2025-09-22,bible,False, , , , , ,2) Kenanlılar: Yeşu 13:3,2) Kenanlılar: Yeşu 13:3, ,False
+Aram_fn,3) Aramlılar: Hoşea 12:12,3) Arameans: Hosea 12:12,2025-09-22,bible,False, , , , , ,3) Aramlılar: Hoşea 12:12,3) Aramlılar: Hoşea 12:12, ,False
+Elam_fn,4) Elamlılar: Ezra 4:9,4) Elamites: Ezra 4:9,2025-09-22,bible,False, , , , , ,4) Elamlılar: Ezra 4:9,4) Elamlılar: Ezra 4:9, ,False
+Asshur_fn,5) Asurlular: Hezekiel 27:23,5) Assyrians: Ezekiel 27:23,2025-09-22,bible,False, , , , , ,5) Asurlular: Hezekiel 27:23,5) Asurlular: Hezekiel 27:23, ,False
+Casluh_fn,6) Filistiler: 1. Tarihler 1:12,6) Philistines: 1 Chronicles 1:12,2025-09-22,bible,False, , , , , ,6) Filistliler: 1. Tarihler 1:12,6) Filistliler: 1. Tarihler 1:12, ,False
+Cush_fn,7) Etiyopyalılar [Kuşlular]: 2. Krallar 19:9,7) Ethiopians [Cushites]: 2 Kings 19:9,2025-09-22,bible,False, , , , , ,7) Etiyopyalılar [Kûşlular]: 2. Krallar 19:9,7) Etiyopyalılar [Kuşlular]: 2. Krallar 19:9, ,False
+Edom_fn,8) Edomlular: Sayılar 20:14-17,8) Edomites: Numbers 20:14-17,2025-09-22,bible,False, , , , , ,8) Edomlular: Sayılar 20:14-17,8) Edomlular: Çölde Sayım 20:14-17, ,False
+Moab_fn,"9) Moablılar: Kanunun Tekrarı 23:3, 4","9) Moabites: Deuteronomy 23:3, 4",2025-09-22,bible,False, , , , , ,"9) Moavlılar: Yasanın Tekrarı 23:3, 4","9) Moablılar: Yasa'nın Tekrarı 23:3, 4", ,False
+Ammon_fn,10) Ammonlular: Yeşu 12:2,10) Ammonites: Joshua 12:2,2025-09-22,bible,False, , , , , ,10) Ammonlular: Yeşu 12:2,10) Ammonlular: Yeşu 12:2, ,False
+Midian_fn,"11) Midyanlılar: Sayılar 31:2, 3","11) Midianites: Numbers 31:2, 3",2025-09-22,bible,False, , , , , ,"11) Midyanlılar: Sayılar 31:2, 3","11) Midyanlılar: Çölde Sayım 31:2, 3", ,False
+Amalek_fn,12) Amalekliler: 1. Samuel 15:2,12) Amalekites: 1 Samuel 15:2,2025-09-22,bible,False, , , , , ,12) Amalekliler: 1. Samuel 15:2,12) Amalekliler: 1. Samuel 15:2, ,False
+Teman_fn,13) Temanlılar: Eyüp 42:7,13) Temanites: Job 42:7,2025-09-22,bible,False, , , , , ,13) Temanlılar: Eyüp 42:7,13) Temanlılar: Eyüp 42:7, ,False
+Sidon_fn,14) Saydalılar: Zekeriya 9:2,14) Sidonians: Zechariah 9:2,2025-09-22,bible,False, , , , , ,14) Saydalılar: Zekeriya 9:2,14) Sidonlular: Zekeriya 9:2, ,False
+Heth_fn,15) Hititler: Başlangıç 15:20,15) Hittites: Genesis 15:20,2025-09-22,bible,False, , , , , ,15) Hititliler: Yaratılış 15:20,15) Hititler: Yaratılış 15:20, ,False
+Jebusite_fn,16) Yebusiler: Yeşu 15:63,16) Jebusites: Joshua 15:63,2025-09-22,bible,False, , , , , ,16) Yebusiler: Yeşu 15:63,16) Yebusiler: Yeşu 15:63, ,False
+Judith,Yudit?,Judith?,"Genesis 26:34, 35",bible,False, , , , , ,Yudit?,Yudit?, ,False
+Lud_fn,17) Ludlular: 1. Tarihler 1:17,17) Lydians: 1 Chronicles 1:17,"Jewish Antiquities, I, 143, 144 [vi, 4]",bible,False, , , , , ,17) Ludlular: 1. Tarihler 1:17,17) Lidyalılar: 1. Tarihler 1:17, ,False
+Ishmael_fn,18) İsmailoğulları: Başlangıç 37:27,18) Ishmaelites: Genesis 37:27,2025-09-22,bible,False, , , , , ,18) İsmailoğulları: Yaratılış 37:27,18) İsmaililer: Yaratılış 37:27, ,False
+Amorite_fn,19) Amoriler: Hâkimler 6:10,19) Amorites: Judges 6:10,2025-09-22,bible,False, , , , , ,19) Amorlular: Hakimler 6:10,19) Amoriler: Hâkimler 6:10, ,False
+Hivite_fn,"20) Hiviler [Gibeon]: Yeşu 9:3, 7","20) Hivites [Gibeon]: Joshua 9:3, 7",Gibeonites,bible,False, , , , , ,"20) Hivliler [Givon]: Yeşu 9:3, 7","20) Hiviler [Givon]: Yeşu 9:3, 7", ,False
+Cain,Kain,Cain,"Genesis 4:1, son Enoch same name as other",bible,False, , , , , ,Kain,Kain, ,False
+Abel,Habil,Abel,Genesis 4:2,bible,False, , , , , ,Habil,Habil, ,False
+Irad,İrad,Irad,Genesis 4:18,bible,False, , , , , ,Irad,İrad, ,False
+Mehujael,Mehuyael,Mehujael,Genesis 4:18,bible,False, , , , , ,Mehuyael,Mehuyael, ,False
+Methushael,Metuşael,Methushael,"Genesis 4:18, son Lamech same as other",bible,False, , , , , ,Metuşael,Metuşael, ,False
+Jabal,Yabal,Jabal,"Genesis 4:20 living in tents, have livestock",bible,False, , , , , ,Yaval,Yabal, ,False
+Jubal,Yubal,Jubal,Genesis 4:21 play harp and pipe,bible,False, , , , , ,Yuval,Yubal, ,False
+Zillah,Zilla,Zillah,"Genesis 4:19, Adah is also a wife of Esau",bible,False, , , , , ,Silla,Zilla, ,False
+Tubal-cain,Tubal-kain,Tubal-cain,Genesis 4:22 tool of copper and iron,bible,False, , , , , ,Tubal-Kain,Tubal-kain, ,False
+Naamah,Naama,Naamah,Genesis 4:22 his sister,bible,False, , , , , ,Naama,Naama, ,False
+Rehoboam,Rehavam,Rehoboam,first king of southern kingdom of Juda,A6-A,False, , , , , ,Rehavam,Rehavam, ,False
+Abijah,Aviya (Aviyam),Abijah (Abijam),"3 years, also Abijam",A6-A,False, , , , , ,Aviya (Abiyam),Aviya (Aviyam), ,False
 Asa,Asa,Asa,A6-A,A6-A,False, , , , , ,Asa,Asa, ,False
-Jehoshaphat,Jehoshaphat,Jehoshaphat, ,A6-A,False, , , , , ,Yehoşafat,Yehoşafat, ,False
-Jehoram2,Jehoram,Jehoram, ,A6-A,False, , , , , ,Yehoram,Yehoram, ,False
-Ahaziah,Ahaziah,Ahaziah, ,A6-A,False, , , , , ,Ahazya,Ahazya, ,False
-Athaliah,Queen Athaliah,Queen Athaliah,Queen Athaliah,A6-A,False, , , , , ,Kraliçe Atalya,Kraliçe Atalya, ,False
-Jehoash,Jehoash,Jehoash, ,A6-A,False, , , , , ,Yehoaş,Yehoaş, ,False
-Amaziah,Amaziah,Amaziah, ,A6-A,False, , , , , ,Amasya,Amazya, ,False
-Uzziah,Uzziah (Azariah),Uzziah (Azariah),also Azariah,A6-A,False, , , , , ,Uzziya (Azarya),Uzziya (Azarya), ,False
-Jeroboam,Jeroboam,Jeroboam,first king of northern 10-tribe kingdom,A6-A,False, , , , , ,Yarovam,Yeroboam, ,False
-Nadab,Nadab,Nadab,less than 2,A6-A,False, , , , , ,Nadav,Nadav, ,False
-Baasha,Baasha,Baasha, ,A6-A,False, , , , , ,Baaşa,Baaşa, ,False
-Elah,Elah,Elah, ,A6-A,False, , , , , ,Ela,Ela, ,False
+Jehoshaphat,Yehoşafat,Jehoshaphat, ,A6-A,False, , , , , ,Yehoşafat,Yehoşafat, ,False
+Jehoram2,Yehoram,Jehoram, ,A6-A,False, , , , , ,Yehoram,Yehoram, ,False
+Ahaziah,Ahazya,Ahaziah, ,A6-A,False, , , , , ,Ahazya,Ahazya, ,False
+Athaliah,Kraliçe Atalya,Queen Athaliah,Queen Athaliah,A6-A,False, , , , , ,Kraliçe Atalya,Kraliçe Atalya, ,False
+Jehoash,Yehoaş,Jehoash, ,A6-A,False, , , , , ,Yehoaş,Yehoaş, ,False
+Amaziah,Amatsya,Amaziah, ,A6-A,False, , , , , ,Amasya,Amazya, ,False
+Uzziah,Uzziya (Azarya),Uzziah (Azariah),also Azariah,A6-A,False, , , , , ,Uzziya (Azarya),Uzziya (Azarya), ,False
+Jeroboam,Yeroboam,Jeroboam,first king of northern 10-tribe kingdom,A6-A,False, , , , , ,Yarovam,Yeroboam, ,False
+Nadab,Nadav,Nadab,less than 2,A6-A,False, , , , , ,Nadav,Nadav, ,False
+Baasha,Baaşa,Baasha, ,A6-A,False, , , , , ,Baaşa,Baaşa, ,False
+Elah,Ela,Elah, ,A6-A,False, , , , , ,Ela,Ela, ,False
 Zimri,Zimri,Zimri,Only 7 days in ca. 751 BCE,A6-A,False, , , , , ,Zimri,Zimri, ,False
-OmriTibni,Omri and Tibni together,Omri and Tibni together,4 years Omri and Tibni,A6-A,False, , , , , ,Omri ve Tivni birlikte,Omri ve Tibni birlikte, ,False
-Omri,Omri (alone),Omri (alone),from 947 Omri alone,A6-A,False, , , , , ,Omri (tek başına),Omri (tek başına), ,False
-Ahab,Ahab,Ahab, ,A6-A,False, , , , , ,Ahav,Ahav, ,False
-Jehoram,Jehoram,Jehoram, ,A6-A,False, , , , , ,Yehoram,Yehoram, ,False
-Jehu,Jehu,Jehu, ,A6-A,False, , , , , ,Yehu,Yehu, ,False
-Jehoahaz2,Jeoahaz,Jehoahaz, ,A6-A,False, , , , , ,Yehoahaz,Yehoahaz, ,False
-JehoahazJehoash,Jeoahaz and Jehoash,Jehoahaz and Jehoash,For 3 years Jeoahaz and Jeoash reigned together,A6-A,False, , , , , ,Yehoahaz ve Yehoaş,Yehoahaz ve Yehoaş, ,False
-Jehoash2,Jehoash (alone),Jehoash (alone),Jehoash (alone),A6-A,False, , , , , ,Yehoaş (tek başına),Yehoaş (tek başına), ,False
-Jeroboam2,Jeroboam II,Jeroboam II, ,A6-A,False, , , , , ,Yarovam II,II. Yeroboam, ,False
-Elijah,Elijah,Elijah, ,A6-A,False, , , , , ,İlyas,Eliya, ,False
-Elisha,Elisha,Elisha, ,A6-A,False, , , , , ,Elişa,Elişa, ,False
-Jonah,Jonah,Jonah, ,A6-A,False, , , , , ,Yunus,Yunus, ,False
+OmriTibni,Omri ve Tibni birlikte,Omri and Tibni together,4 years Omri and Tibni,A6-A,False, , , , , ,Omri ve Tivni birlikte,Omri ve Tibni birlikte, ,False
+Omri,Omri (tek başına),Omri (alone),from 947 Omri alone,A6-A,False, , , , , ,Omri (tek başına),Omri (tek başına), ,False
+Ahab,Ahav,Ahab, ,A6-A,False, , , , , ,Ahav,Ahav, ,False
+Jehoram,Yehoram,Jehoram, ,A6-A,False, , , , , ,Yehoram,Yehoram, ,False
+Jehu,Yehu,Jehu, ,A6-A,False, , , , , ,Yehu,Yehu, ,False
+Jehoahaz2,Yehoahaz,Jehoahaz, ,A6-A,False, , , , , ,Yehoahaz,Yehoahaz, ,False
+JehoahazJehoash,Yehoahaz ve Yehoaş,Jehoahaz and Jehoash,For 3 years Jeoahaz and Jeoash reigned together,A6-A,False, , , , , ,Yehoahaz ve Yehoaş,Yehoahaz ve Yehoaş, ,False
+Jehoash2,Yehoaş (tek başına),Jehoash (alone),Jehoash (alone),A6-A,False, , , , , ,Yehoaş (tek başına),Yehoaş (tek başına), ,False
+Jeroboam2,II. Yeroboam,Jeroboam II, ,A6-A,False, , , , , ,Yarovam II,II. Yeroboam, ,False
+Elijah,İlya,Elijah, ,A6-A,False, , , , , ,İlyas,Eliya, ,False
+Elisha,Elişa,Elisha, ,A6-A,False, , , , , ,Elişa,Elişa, ,False
+Jonah,Yunus,Jonah, ,A6-A,False, , , , , ,Yunus,Yunus, ,False
 Amos,Amos,Amos, ,A6-A,False, , , , , ,Amos,Amos, ,False
-Joel,Joel,Joel, ,A6-A,False, , , , , ,Yoel,Yoel, ,False
-Jotham,Jotham,Jotham,A6-B,A6-B,False, , , , , ,Yotam,Yotam, ,False
+Joel,Yoel,Joel, ,A6-A,False, , , , , ,Yoel,Yoel, ,False
+Jotham,Yotam,Jotham,A6-B,A6-B,False, , , , , ,Yotam,Yotam, ,False
 Ahaz,Ahaz,Ahaz, ,A6-B,False, , , , , ,Ahaz,Ahaz, ,False
-Hezekiah,Hezekiah,Hezekiah, ,A6-B,False, , , , , ,Hizkiya,Hizkiya, ,False
-Manasseh,Manasseh,Manasseh, ,A6-B,False, , , , , ,Manaşşe,Manaşe, ,False
+Hezekiah,Hizkiya,Hezekiah, ,A6-B,False, , , , , ,Hizkiya,Hizkiya, ,False
+Manasseh,Manasse,Manasseh, ,A6-B,False, , , , , ,Manaşşe,Manaşe, ,False
 Amon,Amon,Amon, ,A6-B,False, , , , , ,Amon,Amon, ,False
-Josiah,Josiah,Josiah, ,A6-B,False, , , , , ,Yoşiya,Yoşiya, ,False
-Jehoahaz,Jehoahaz,Jehoahaz,Only 3 months,A6-B,False, , , , , ,Yehoahaz,Yehoahaz, ,False
-Jehoiakim,Jehoiakim,Jehoiakim, ,A6-B,False, , , , , ,Yehoyakim,Yehoyakim, ,False
-Jehoiachin,Jehoiachin,Jehoiachin,Only 3 months 10 days,A6-B,False, , , , , ,Yehoyakin,Yehoyakin, ,False
-Zedekiah,Zedekiah,Zedekiah, ,A6-B,False, , , , , ,Sidkiya,Tsidkiya, ,False
-Zechariah,Zechariah,Zechariah,"reign only recorded 6 months, probably only established 792 BCE",A6-B,False, , , , , ,Zekeriya,Zekeriya, ,False
-Shallum,Schallum,Shallum,only one month,A6-B,False, , , , , ,Şallum,Şallum, ,False
+Josiah,Yoşiya,Josiah, ,A6-B,False, , , , , ,Yoşiya,Yoşiya, ,False
+Jehoahaz,Yehoahaz,Jehoahaz,Only 3 months,A6-B,False, , , , , ,Yehoahaz,Yehoahaz, ,False
+Jehoiakim,Yehoyakim,Jehoiakim, ,A6-B,False, , , , , ,Yehoyakim,Yehoyakim, ,False
+Jehoiachin,Yehoyakin,Jehoiachin,Only 3 months 10 days,A6-B,False, , , , , ,Yehoyakin,Yehoyakin, ,False
+Zedekiah,Tsedekiya,Zedekiah, ,A6-B,False, , , , , ,Sidkiya,Tsidkiya, ,False
+Zechariah,Zekeriya,Zechariah,"reign only recorded 6 months, probably only established 792 BCE",A6-B,False, , , , , ,Zekeriya,Zekeriya, ,False
+Shallum,Şallum,Shallum,only one month,A6-B,False, , , , , ,Şallum,Şallum, ,False
 Menahem,Menahem,Menahem, ,A6-B,False, , , , , ,Menahem,Menahem, ,False
-Pekahiah,Pekahiah,Pekahiah, ,A6-B,False, , , , , ,Pekahya,Pekahya, ,False
+Pekahiah,Pekahya,Pekahiah, ,A6-B,False, , , , , ,Pekahya,Pekahya, ,False
 Pekah,Pekah,Pekah, ,A6-B,False, , , , , ,Pekah,Pekah, ,False
-Hoshea,Hoshea,Hoshea,9 years from c. 748,A6-B,False, , , , , ,Hoşea,Hoşea, ,False
-Hosea,Hosea,Hosea, ,A6-B,False, , , , , ,Hoşea,Hoşea, ,False
-Isaiah,Isaiah,Isaiah, ,A6-B,False, , , , , ,Yeşaya,Yeşaya, ,False
-Micah,Micah,Micah, ,A6-B,False, , , , , ,Mika,Mika, ,False
-Zephaniah,Zephaniah,Zephaniah, ,A6-B,False, , , , , ,Sefanya,Tsefanya, ,False
+Hoshea,Hoşea,Hoshea,9 years from c. 748,A6-B,False, , , , , ,Hoşea,Hoşea, ,False
+Hosea,Hoşea,Hosea, ,A6-B,False, , , , , ,Hoşea,Hoşea, ,False
+Isaiah,İşaya,Isaiah, ,A6-B,False, , , , , ,Yeşaya,Yeşaya, ,False
+Micah,Mika,Micah, ,A6-B,False, , , , , ,Mika,Mika, ,False
+Zephaniah,Tsefanya,Zephaniah, ,A6-B,False, , , , , ,Sefanya,Tsefanya, ,False
 Nahum,Nahum,Nahum, ,A6-B,False, , , , , ,Nahum,Nahum, ,False
-Jeremiah,Jeremiah,Jeremiah, ,A6-B,False, , , , , ,Yeremya,Yeremya, ,False
-Habakkuk,Habakuk,Habakkuk, ,A6-B,False, , , , , ,Habakkuk,Habakkuk, ,False
+Jeremiah,Yeremya,Jeremiah, ,A6-B,False, , , , , ,Yeremya,Yeremya, ,False
+Habakkuk,Habakkuk,Habakkuk, ,A6-B,False, , , , , ,Habakkuk,Habakkuk, ,False
 Daniel,Daniel,Daniel, ,A6-B,False, , , , , ,Daniel,Daniel, ,False
-Ezekiel,Ezekiel,Ezekiel, ,A6-B,False, , , , , ,Hezekiel,Hezekiel, ,False
-Obadiah,Obadiah,Obadiah, ,A6-B,False, , , , , ,Ovadya,Ovadya, ,False
+Ezekiel,Hezekiel,Ezekiel, ,A6-B,False, , , , , ,Hezekiel,Hezekiel, ,False
+Obadiah,Obadya,Obadiah, ,A6-B,False, , , , , ,Ovadya,Ovadya, ,False
 Babylon,"Daniel 2:32, 36-38; 7:4","Daniel 2:32, 36-38; 7:4", ,B9,False, , , , , ,"Daniel 2:32, 36-38; 7:4","Daniel 2:32, 36-38; 7:4", ,False
 Medopersia,"Daniel 2:32, 39; 7:5","Daniel 2:32, 39; 7:5", ,B9,False, , , , , ,"Daniel 2:32, 39; 7:5","Daniel 2:32, 39; 7:5", ,False
 Greece,"Daniel 2:32, 39; 7:6","Daniel 2:32, 39; 7:6", ,B9,False, , , , , ,"Daniel 2:32, 39; 7:6","Daniel 2:32, 39; 7:6", ,False
 Rome,"Daniel 2:33, 40; 7:7","Daniel 2:33, 40; 7:7", ,B9,False, , , , , ,"Daniel 2:33, 40; 7:7","Daniel 2:33, 40; 7:7", ,False
 Angloamerica,"Daniel 2:33, 41-43","Daniel 2:33, 41-43", ,B9,False, , , , , ,"Daniel 2:33, 41-43","Daniel 2:33, 41-43", ,False
-Babylon_c,Babylon,Babylon, ,B9,False, , , , , ,Babil,Babil, ,False
-Medopersia_c,Medo-Persia,Medo-Persia, ,B9,False, , , , , ,Med-Pers,Med-Pers, ,False
-Greece_c,Greece,Greece, ,B9,False, , , , , ,Yunan,Yunanistan, ,False
-Rome_c,Rome,Rome, ,B9,False, , , , , ,Roma,Roma, ,False
-Angloamerica_c,Anglo-America,Anglo-America, ,B9,False, , , , , ,Anglo-Amerika,Anglo-Amerika, ,False
-daniel2_1,King Nebuchadnezzar,King Nebuchadnezzar,607 BCE,B9,False, , , , , ,Kral Nebukadnezar,Kral Nebukadnetsar, ,False
-daniel2_2,destroys Jerusalem,destroys Jerusalem,appendix B9,B9,False, , , , , ,Yeruşalim'i yıkar,Yeruşalim'i yıktı, ,False
-daniel2_3,Conquers Babylon,Conquers Babylon,539 BCE,B9,False, , , , , ,Babil'i fetheder,Babil'i fethetti, ,False
-daniel2_4,Cyrus decrees return,Cyrus decrees return,537 BCE,B9,False, , , , , ,Koreş'in fermanıyla Yahudiler,"Kiros, dönüşe izin verdi", ,False
-daniel2_5,of Jews to Jerusalem,of Jews to Jerusalem, ,B9,False, , , , , ,Yeruşalim'e geri döner,Yahudilerin Yeruşalim'e dönmesi için, ,False
-daniel2_6,Alexander the Great,Alexander the Great,331 BCE,B9,False, , , , , ,Büyük İskender,Büyük İskender, ,False
-daniel2_7,conquers Persia,conquers Persia, ,B9,False, , , , , ,Pers İmparatorluğu'nu fetheder,Pers'i fethetti, ,False
-daniel2_8,Rules over Israel,Rules over Israel,63 BCE,B9,False, , , , , ,İsrail üzerinde hüküm sürer,İsrail üzerinde hüküm sürdü, ,False
-daniel2_9,Destroys Jerusalem,Destroys Jerusalem,70 CE,B9,False, , , , , ,Yeruşalim'i yıkar,Yeruşalim'i yıktı, ,False
-daniel2_10,"During World War I,","During World War I,",1914-1918 CE,B9,False, , , , , ,"I. Dünya Savaşı sırasında,","I. Dünya Savaşı sırasında,", ,False
-daniel2_11,Anglo-American World Power,Anglo-American World Power, ,B9,False, , , , , ,Anglo-Amerikan Dünya Gücü,Anglo-Amerikan Dünya Gücü, ,False
-daniel2_12,comes into being,comes into being,End 4.2,B9,False, , , , , ,ortaya çıkar,ortaya çıktı, ,False
-607BCE,607 B.C.E.,607 B.C.E.,accommodate for language,B9,False, , , , , ,M.Ö. 607,M.Ö. 607, ,False
-539BCE,539 B.C.E.,539 B.C.E.,systems in style:,B9,False, , , , , ,M.Ö. 539,M.Ö. 539, ,False
-537BCE,537 B.C.E.,537 B.C.E.,>>year 537 before time<<,B9,False, , , , , ,M.Ö. 537,M.Ö. 537, ,False
-331BCE,331 B.C.E.,331 B.C.E.,so they need a word,B9,False, , , , , ,M.Ö. 331,M.Ö. 331, ,False
-63BCE,63 B.C.E.,63 B.C.E.,prior to the year,B9,False, , , , , ,M.Ö. 63,M.Ö. 63, ,False
-70CE,70 C.E.,70 C.E.,and something,B9,False, , , , , ,M.S. 70,M.S. 70, ,False
-1914CE,1914-1918 C.E.,1914-1918 C.E.,after the year,B9,False, , , , , ,M.S. 1914-1918,M.S. 1914-1918, ,False
-7times,Revelation 12:9,Revelation 12:9, ,scripture,False, , , , , ,Vahiy 12:9,Vahiy 12:9, ,False
-affliction2,Acts 7:6,Acts 7:6, ,scripture,False, , , , , ,Elçilerin İşleri 7:6,Elçilerin İşleri 7:6, ,False
-eastern-zhou,770-256 BC,770-256 B.C.E., ,span_bc,False, , , , , ,M.Ö. 770-256,M.Ö. 770-256, ,False
-430years,1943 – 1513 B.C.E.,1943 – 1513 B.C.E., ,span_bce,False, , , , , ,M.Ö. 1943 – 1513,M.Ö. 1943 – 1513, ,False
-eastern-han,25-220 CE,25-220 C.E., ,span_ce,False, , , , , ,M.S. 25-220,M.S. 25-220, ,False
-northern-dynasties,368-581 CE,368-581 C.E., ,span_ce,False, , , , , ,M.S. 368-581,M.S. 368-581, ,False
-southern-dynasties,420-589 CE,420-589 C.E., ,span_ce,False, , , , , ,M.S. 420-589,M.S. 420-589, ,False
+Babylon_c,Babil,Babylon, ,B9,False, , , , , ,Babil,Babil, ,False
+Medopersia_c,Med-Pers,Medo-Persia, ,B9,False, , , , , ,Med-Pers,Med-Pers, ,False
+Greece_c,Yunan,Greece, ,B9,False, , , , , ,Yunan,Yunanistan, ,False
+Rome_c,Roma,Rome, ,B9,False, , , , , ,Roma,Roma, ,False
+Angloamerica_c,Anglo-Amerika,Anglo-America, ,B9,False, , , , , ,Anglo-Amerika,Anglo-Amerika, ,False
+daniel2_1,Kral Nebukadnetsar,King Nebuchadnezzar,607 BCE,B9,False, , , , , ,Kral Nebukadnezar,Kral Nebukadnetsar, ,False
+daniel2_2,Yeruşalim'i yıktı,destroys Jerusalem,appendix B9,B9,False, , , , , ,Yeruşalim'i yıkar,Yeruşalim'i yıktı, ,False
+daniel2_3,Babil'i fethetti,Conquers Babylon,539 BCE,B9,False, , , , , ,Babil'i fetheder,Babil'i fethetti, ,False
+daniel2_4,"Koreş, dönüş fermanı çıkarır:",Cyrus decrees return,537 BCE,B9,False, , , , , ,Koreş'in fermanıyla Yahudiler,"Kiros, dönüşe izin verdi", ,False
+daniel2_5,Yahudilerin Yeruşalim'e dönmesi,of Jews to Jerusalem, ,B9,False, , , , , ,Yeruşalim'e geri döner,Yahudilerin Yeruşalim'e dönmesi için, ,False
+daniel2_6,Büyük İskender,Alexander the Great,331 BCE,B9,False, , , , , ,Büyük İskender,Büyük İskender, ,False
+daniel2_7,Pers'i fethetti,conquers Persia, ,B9,False, , , , , ,Pers İmparatorluğu'nu fetheder,Pers'i fethetti, ,False
+daniel2_8,İsrail üzerinde hüküm sürdü,Rules over Israel,63 BCE,B9,False, , , , , ,İsrail üzerinde hüküm sürer,İsrail üzerinde hüküm sürdü, ,False
+daniel2_9,Yeruşalim'i yıktı,Destroys Jerusalem,70 CE,B9,False, , , , , ,Yeruşalim'i yıkar,Yeruşalim'i yıktı, ,False
+daniel2_10,"I. Dünya Savaşı sırasında,","During World War I,",1914-1918 CE,B9,False, , , , , ,"I. Dünya Savaşı sırasında,","I. Dünya Savaşı sırasında,", ,False
+daniel2_11,Anglo-Amerikan Dünya Gücü,Anglo-American World Power, ,B9,False, , , , , ,Anglo-Amerikan Dünya Gücü,Anglo-Amerikan Dünya Gücü, ,False
+daniel2_12,ortaya çıktı,comes into being,End 4.2,B9,False, , , , , ,ortaya çıkar,ortaya çıktı, ,False
+607BCE,MÖ 607,607 B.C.E.,accommodate for language,B9,False, , , , , ,M.Ö. 607,M.Ö. 607, ,False
+539BCE,MÖ 539,539 B.C.E.,systems in style:,B9,False, , , , , ,M.Ö. 539,M.Ö. 539, ,False
+537BCE,MÖ 537,537 B.C.E.,>>year 537 before time<<,B9,False, , , , , ,M.Ö. 537,M.Ö. 537, ,False
+331BCE,MÖ 331,331 B.C.E.,so they need a word,B9,False, , , , , ,M.Ö. 331,M.Ö. 331, ,False
+63BCE,MÖ 63,63 B.C.E.,prior to the year,B9,False, , , , , ,M.Ö. 63,M.Ö. 63, ,False
+70CE,MS 70,70 C.E.,and something,B9,False, , , , , ,M.S. 70,M.S. 70, ,False
+1914CE,MS 1914-1918,1914-1918 C.E.,after the year,B9,False, , , , , ,M.S. 1914-1918,M.S. 1914-1918, ,False
+7times,Vahiy 12:9,Revelation 12:9, ,scripture,False, , , , , ,Vahiy 12:9,Vahiy 12:9, ,False
+affliction2,Elçilerin İşleri 7:6,Acts 7:6, ,scripture,False, , , , , ,Elçilerin İşleri 7:6,Elçilerin İşleri 7:6, ,False
+eastern-zhou,MÖ 770-256,770-256 B.C.E., ,span_bc,False, , , , , ,M.Ö. 770-256,M.Ö. 770-256, ,False
+430years,MÖ 1943 – 1513,1943 – 1513 B.C.E., ,span_bce,False, , , , , ,M.Ö. 1943 – 1513,M.Ö. 1943 – 1513, ,False
+eastern-han,MS 25-220,25-220 C.E., ,span_ce,False, , , , , ,M.S. 25-220,M.S. 25-220, ,False
+northern-dynasties,MS 368-581,368-581 C.E., ,span_ce,False, , , , , ,M.S. 368-581,M.S. 368-581, ,False
+southern-dynasties,MS 420-589,420-589 C.E., ,span_ce,False, , , , , ,M.S. 420-589,M.S. 420-589, ,False
 khmer_empire,804 – 1431,804 – 1431, ,timespan,True, , , , , , , , ,False
 byzantine_empire,330 – 1453,330 – 1453, ,timespan,True, , , , , , , , ,False
 ottoman_empire,1299 – 1922,1299 – 1922, ,timespan,True, , , , , , , , ,False
@@ -494,50 +494,50 @@ revival_le_dynasty,1533-1789,1533-1789, ,timespan,True, , , , , , , , ,False
 nguyen_dynasty,1802 – 1883,1802 – 1883, ,timespan,True, , , , , , , , ,False
 edo,1603 – 1868,1603 – 1868, ,timespan,True, , , , , , , , ,False
 meiji,1868 – 1912,1868 – 1912, ,timespan,True, , , , , , , , ,False
-Julius,Julius,Julius, ,wiki,False, , , , , ,Jül Sezar,Julius, ,False
-Caligula,Caligula,Caligula, ,wiki,False, , , , , ,Kaligula,Caligula, ,False
-Nero,Nero,Nero, ,wiki,False, , , , , ,Neron,Nero, ,False
-Galba-Otho-Vitellius,"Galba, Otho and Vitellius (Year of the Four Emperors)","Galba, Otho and Vitellius (Year of the Four Emperors)", ,wiki,False, , , , , ,"Galba, Otho ve Vitellius (Dört İmparator Yılı)","Galba, Otho ve Vitellius (Dört İmparator Yılı)", ,False
-Vespasian,Vespasian,Vespasian, ,wiki,False, , , , , ,Vespasianus,Vespasianus, ,False
+Julius,Jül Sezar,Julius, ,wiki,False, , , , , ,Jül Sezar,Julius, ,False
+Caligula,Kaligula,Caligula, ,wiki,False, , , , , ,Kaligula,Caligula, ,False
+Nero,Neron,Nero, ,wiki,False, , , , , ,Neron,Nero, ,False
+Galba-Otho-Vitellius,"Galba, Otho ve Vitellius (Dört İmparator Yılı)","Galba, Otho and Vitellius (Year of the Four Emperors)", ,wiki,False, , , , , ,"Galba, Otho ve Vitellius (Dört İmparator Yılı)","Galba, Otho ve Vitellius (Dört İmparator Yılı)", ,False
+Vespasian,Vespasianus,Vespasian, ,wiki,False, , , , , ,Vespasianus,Vespasianus, ,False
 covid19,Covid-19,Covid-19, ,wiki,False, , , , , ,Covid-19,Covid-19, ,False
-nicaea1,First Council of Nicaea,First Council of Nicaea, ,wiki,False, , , , , ,Birinci İznik Konsili,İznik Birinci Konsili, ,False
-oxyrhynchus,Oxyrhynchus Papyri,Oxyrhynchus Papyri, ,wiki,False, , , , , ,Oksirinkus Papirüsleri,Oxyrhynchus Papirüsleri, ,False
-p52,Papyrus P52,Papyrus P52, ,wiki,False, , , , , ,Papirüs P52,Papirüs P52, ,False
-qing-dynasty_c,Qing dynasty,Qing dynasty,1636-1912,wiki,False, , , , , ,Çing hanedanı,Qing hanedanı, ,False
-ming-dynasty_c,Ming dynasty in imperial China,Ming dynasty in imperial China,1368-1644,wiki,False, , , , , ,İmparatorluk Çinindeki Ming hanedanı,İmparatorluk Çin'inde Ming hanedanı, ,False
+nicaea1,İznik Birinci Konsili,First Council of Nicaea, ,wiki,False, , , , , ,Birinci İznik Konsili,İznik Birinci Konsili, ,False
+oxyrhynchus,Oksirinkus Papirüsleri,Oxyrhynchus Papyri, ,wiki,False, , , , , ,Oksirinkus Papirüsleri,Oxyrhynchus Papirüsleri, ,False
+p52,Papirüs P52,Papyrus P52, ,wiki,False, , , , , ,Papirüs P52,Papirüs P52, ,False
+qing-dynasty_c,Qing hanedanı,Qing dynasty,1636-1912,wiki,False, , , , , ,Çing hanedanı,Qing hanedanı, ,False
+ming-dynasty_c,İmparatorluk Çin'inde Ming hanedanı,Ming dynasty in imperial China,1368-1644,wiki,False, , , , , ,İmparatorluk Çinindeki Ming hanedanı,İmparatorluk Çin'inde Ming hanedanı, ,False
 yuan-dynasty_c,Yuan,Yuan,1271-1368,wiki,False, , , , , ,Yuan,Yuan, ,False
-southern-song_c,Southern Song,Southern Song,1127-1279,wiki,False, , , , , ,Güney Song,Güney Song, ,False
-northern-song_c,Northern Song,Northern Song,960-1127,wiki,False, , , , , ,Kuzey Song,Kuzey Song, ,False
-western-xia_c,Western Xia,Western Xia,1038-1227,wiki,False, , , , , ,Batı Xia,Batı Xia, ,False
-Copernicus,Nicolaus Copernicus,Nicolaus Copernicus, ,wiki,False, , , , , ,Nicolaus Copernicus,Nikolaus Kopernik, ,False
+southern-song_c,Güney Song,Southern Song,1127-1279,wiki,False, , , , , ,Güney Song,Güney Song, ,False
+northern-song_c,Kuzey Song,Northern Song,960-1127,wiki,False, , , , , ,Kuzey Song,Kuzey Song, ,False
+western-xia_c,Batı Xia,Western Xia,1038-1227,wiki,False, , , , , ,Batı Xia,Batı Xia, ,False
+Copernicus,Nikolaus Kopernik,Nicolaus Copernicus, ,wiki,False, , , , , ,Nicolaus Copernicus,Nikolaus Kopernik, ,False
 Galileo,Galileo Galilei,Galileo Galilei,Galileo di Vincenzo Bonaiuti de' Galilei,wiki,False, , , , , ,Galileo Galilei,Galileo Galilei, ,False
 Newton,Isaac Newton,Isaac Newton, ,wiki,False, , , , , ,Isaac Newton,Isaac Newton, ,False
-shang-dynasty_c,Shang dynasty,Shang dynasty,c. 1600-1046 BC,wiki,False, , , , , ,Shang hanedanı,Şang hanedanı, ,False
-western-zhou_c,Western Zhou,Western Zhou,c. 1046-771 BC,wiki,False, , , , , ,Batı Zhou,Batı Zhou, ,False
-eastern-zhou_c,Eastern Zhou,Eastern Zhou,770-256 BC,wiki,False, , , , , ,Doğu Zhou,Doğu Zhou, ,False
-western-han_c,Western Han,Western Han,207 BC – 9 CE,wiki,False, , , , , ,Batı Han,Batı Han, ,False
-eastern-han_c,Eastern Han,Eastern Han,25-220 CE,wiki,False, , , , , ,Doğu Han,Doğu Han, ,False
-three-kingdoms_c,China,China,Three kingdoms 220-280 CE,wiki,False, , , , , ,Çin,Çin, ,False
-sixteen-kingdoms_c,China,China,Sixteen kingdoms 304-439 CE,wiki,False, , , , , ,Çin,Çin, ,False
-northern-dynasties_c,Northern dynasties,Northern dynasties,368-581 CE,wiki,False, , , , , ,Kuzey hanedanları,Kuzey hanedanları, ,False
-southern-dynasties_c,Southern dynasties,Southern dynasties,420-589 CE,wiki,False, , , , , ,Güney hanedanları,Güney hanedanları, ,False
-tang-dynasty2_c,Tang dynasty,Tang dynasty,"618-690, 705-907",wiki,False, , , , , ,Tang hanedanı,Tang hanedanı, ,False
-byzantine_empire_c,Byzantine Empire,Byzantine Empire,330–1453 ,wiki,False, , , , , ,Bizans İmparatorluğu,Bizans İmparatorluğu, ,False
-ottoman_empire_c,Ottoman Empire,Ottoman Empire,1299–1922,wiki,False, , , , , ,Osmanlı İmparatorluğu,Osmanlı İmparatorluğu, ,False
-Genghis,Genghis Khan,Genghis Khan,c. 1162 – August 1227,wiki,False, , , , , ,Cengiz Han,Cengiz Han, ,False
-inca_empire_c,Inca empire,Inca Empire, ,wiki,False, , , , , ,İnka imparatorluğu,İnka İmparatorluğu, ,False
-gupta_empire_c,Gupta Empire,Gupta Empire, ,wiki,False, , , , , ,Gupta İmparatorluğu,Gupta İmparatorluğu, ,False
+shang-dynasty_c,Shang hanedanı,Shang dynasty,c. 1600-1046 BC,wiki,False, , , , , ,Shang hanedanı,Şang hanedanı, ,False
+western-zhou_c,Batı Zhou,Western Zhou,c. 1046-771 BC,wiki,False, , , , , ,Batı Zhou,Batı Zhou, ,False
+eastern-zhou_c,Doğu Zhou,Eastern Zhou,770-256 BC,wiki,False, , , , , ,Doğu Zhou,Doğu Zhou, ,False
+western-han_c,Batı Han,Western Han,207 BC – 9 CE,wiki,False, , , , , ,Batı Han,Batı Han, ,False
+eastern-han_c,Doğu Han,Eastern Han,25-220 CE,wiki,False, , , , , ,Doğu Han,Doğu Han, ,False
+three-kingdoms_c,Çin,China,Three kingdoms 220-280 CE,wiki,False, , , , , ,Çin,Çin, ,False
+sixteen-kingdoms_c,Çin,China,Sixteen kingdoms 304-439 CE,wiki,False, , , , , ,Çin,Çin, ,False
+northern-dynasties_c,Kuzey hanedanları,Northern dynasties,368-581 CE,wiki,False, , , , , ,Kuzey hanedanları,Kuzey hanedanları, ,False
+southern-dynasties_c,Güney hanedanları,Southern dynasties,420-589 CE,wiki,False, , , , , ,Güney hanedanları,Güney hanedanları, ,False
+tang-dynasty2_c,Tang hanedanı,Tang dynasty,"618-690, 705-907",wiki,False, , , , , ,Tang hanedanı,Tang hanedanı, ,False
+byzantine_empire_c,Bizans İmparatorluğu,Byzantine Empire,330–1453 ,wiki,False, , , , , ,Bizans İmparatorluğu,Bizans İmparatorluğu, ,False
+ottoman_empire_c,Osmanlı İmparatorluğu,Ottoman Empire,1299–1922,wiki,False, , , , , ,Osmanlı İmparatorluğu,Osmanlı İmparatorluğu, ,False
+Genghis,Cengiz Han,Genghis Khan,c. 1162 – August 1227,wiki,False, , , , , ,Cengiz Han,Cengiz Han, ,False
+inca_empire_c,İnka İmparatorluğu,Inca Empire, ,wiki,False, , , , , ,İnka imparatorluğu,İnka İmparatorluğu, ,False
+gupta_empire_c,Gupta İmparatorluğu,Gupta Empire, ,wiki,False, , , , , ,Gupta İmparatorluğu,Gupta İmparatorluğu, ,False
 Teotihuacan_c,Teotihuacan,Teotihuacan, ,wiki,False, , , , , ,Teotihuacan,Teotihuacan, ,False
-Abbasid_c,Abbasid Caliphate,Abbasid Caliphate, ,wiki,False, , , , , ,Abbasi Halifeliği,Abbasi Halifeliği, ,False
-Mamluk_c,Mamluk Sultanate,Mamluk Sultanate, ,wiki,False, , , , , ,Memlûk Sultanlığı,Memlük Sultanlığı, ,False
-Al-Ghazali,Al-Ghazali,Al-Ghazali,2024-07-30,wiki,False, , , , , ,Gazâlî,el-Gazâlî, ,False
-wulfila,Wulfila Bible,Wulfila Bible,2025-09-20,wiki,False, , , , , ,Wulfila İncili,Wulfila İncili, ,False
-tran_dynasty_c,Trần dynasty,Trần dynasty,1225–1400,wiki,False, , , , , ,Trần hanedanı,Trần hanedanı, ,False
-le_dynasty_c,Lê dynasty,Lê dynasty,1428-1527,wiki,False, , , , , ,Lê hanedanı,Lê hanedanı, ,False
-revival_le_dynasty_c,Trịnh lords and Nguyễn lords,Trịnh lords and Nguyễn lords,"Nhà Lê trung hưng, Revival Lê dynasty 1533–1789 ",wiki,False, , , , , ,Trịnh beyleri ve Nguyễn beyleri,Trịnh beyleri ve Nguyễn beyleri, ,False
-seljuk_empire_c,Seljuk empire,Seljuk Empire, ,wiki,False, , , , , ,Selçuklu imparatorluğu,Selçuklu İmparatorluğu, ,False
-vandals_c,Vandals,Vandals, ,wiki,False, , , , , ,Vandallar,Vandaller, ,False
-lombard_c,Lombard Kingdom,Lombard Kingdom,2025-10-13,wiki,False, , , , , ,Lombard Krallığı,Lombard Krallığı, ,False
+Abbasid_c,Abbasi Halifeliği,Abbasid Caliphate, ,wiki,False, , , , , ,Abbasi Halifeliği,Abbasi Halifeliği, ,False
+Mamluk_c,Memlük Sultanlığı,Mamluk Sultanate, ,wiki,False, , , , , ,Memlûk Sultanlığı,Memlük Sultanlığı, ,False
+Al-Ghazali,Gazâlî,Al-Ghazali,2024-07-30,wiki,False, , , , , ,Gazâlî,el-Gazâlî, ,False
+wulfila,Wulfila Kutsal Kitabı,Wulfila Bible,2025-09-20,wiki,False, , , , , ,Wulfila İncili,Wulfila İncili, ,False
+tran_dynasty_c,Trần hanedanı,Trần dynasty,1225–1400,wiki,False, , , , , ,Trần hanedanı,Trần hanedanı, ,False
+le_dynasty_c,Lê hanedanı,Lê dynasty,1428-1527,wiki,False, , , , , ,Lê hanedanı,Lê hanedanı, ,False
+revival_le_dynasty_c,Trịnh beyleri ve Nguyễn beyleri,Trịnh lords and Nguyễn lords,"Nhà Lê trung hưng, Revival Lê dynasty 1533–1789 ",wiki,False, , , , , ,Trịnh beyleri ve Nguyễn beyleri,Trịnh beyleri ve Nguyễn beyleri, ,False
+seljuk_empire_c,Selçuklu İmparatorluğu,Seljuk Empire, ,wiki,False, , , , , ,Selçuklu imparatorluğu,Selçuklu İmparatorluğu, ,False
+vandals_c,Vandaller,Vandals, ,wiki,False, , , , , ,Vandallar,Vandaller, ,False
+lombard_c,Lombard Krallığı,Lombard Kingdom,2025-10-13,wiki,False, , , , , ,Lombard Krallığı,Lombard Krallığı, ,False
 people,people,people, ,deprecated,False, , , , , , , , ,False
 judges,judges,judges, ,deprecated,False, , , , , , , , ,False
 prophets,prophets,prophets, ,deprecated,False, , , , , , , , ,False
