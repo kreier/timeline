@@ -1,7 +1,7 @@
 key,text,english,notes,tag,checked,checked_by,date,link,google,chatgpt,gemini,claude,deepl,shortened
 version,6.12,6.12,5.8,float,False, , , , , , , , ,False
-pdf_title,Bamvula 6000 ya disolo ya bantu kemonanaka,"6,000 Years of Human History — A Timeline",2026-12-01,text,False, , , ,Bamvula 6 000 ya Disolo ya Bantu — Ntangu .,6000 жылдык адамзат тарыхы — Хронология,"Mvu 6,000 mia lusansu lua muntu — Tandu kia mvu",Mibu 6 000 ya Nkanda ya Batu — Nzila ya Ntangu, ,False
-pdf_subject,Ntangu ya bantu,Timeline of human history from 4000 B.C.E. to present,5.8,text,False, , , ,Ntangu ya disolo ya luzingu ya bantu banda na mvu 4000 N.T.B.,Б.з.ч. 4000-жылдан азыркы күнгө чейинки адамзат тарыхынын хронологиясы,Tandu kia lusansu lua muntu tuka mvu 4000 Vitina Kristu yamu bubu,Nzila ya nkanda ya batu kufikina 4000 B.C.E. kosi nate, ,False
+pdf_title,"Bamvula 6,000 ya Istware ya Bantu — Ndonga ya Bantangu","6,000 Years of Human History — A Timeline",2026-12-01,text,False, , , ,Bamvula 6 000 ya Disolo ya Bantu — Ntangu .,6000 жылдык адамзат тарыхы — Хронология,"Mvu 6,000 mia lusansu lua muntu — Tandu kia mvu",Mibu 6 000 ya Nkanda ya Batu — Nzila ya Ntangu, ,False
+pdf_subject,Ndonga ya bantangu ya istware ya bantu banda na 4000 N.T.B. tii bubu yai,Timeline of human history from 4000 B.C.E. to present,5.8,text,False, , , ,Ntangu ya disolo ya luzingu ya bantu banda na mvu 4000 N.T.B.,Б.з.ч. 4000-жылдан азыркы күнгө чейинки адамзат тарыхынын хронологиясы,Tandu kia lusansu lua muntu tuka mvu 4000 Vitina Kristu yamu bubu,Nzila ya nkanda ya batu kufikina 4000 B.C.E. kosi nate, ,False
 BCE,N.T.B.,B.C.E.,appendix B9,B9,True, , , , , ,Vitina Kristu,B.C.E., ,False
 CE,T.B.,C.E., ,B9,True, , , , , ,Na mvu mia Mfumu,C.E., ,False
 month,ngonda,month, ,text,False, , , ,ngonda,ай,ngonde,ngonda, ,False
@@ -10,464 +10,464 @@ day,kilumbu,day, ,text,False, , , ,kilumbu,күн,lumbu,lumbu, ,False
 days,bilumbu,days, ,text,False, , , ,bilumbu,күндөр,lumbu,malumbu, ,False
 to,na,to, ,text,False, , , ,na,чейин,kina,kosi, ,False
 Deluge,Mvula ya Ngolo,Deluge, ,text,False, , , ,Mvula ya Ngolo,Дүйнөлүк суу ташкыны,Maza ma Mvula ya ngolo,Mvula ya Nzambi, ,False
-moses2,1593 hadi 1473 B.C.E. - miaka 120,1593 to 1473 B.C.E. – 120 years, ,text,False, , , ,1593 yakuna 1473 Vitila Tandu Kieto. – Bamvula 120,Б.з.ч. 1593 - 1473 -жж. — 120 жыл,Tuka 1593 yamu 1473 Vitina Kristu – Mvu 120,1593 kosi 1473 B.C.E. – mibu 120, ,False
-temple1,Nisan 1513 B.C.E. kwa ZIV 1034 B.C.E.,Nisan 1513 B.C.E. to Ziv 1034 B.C.E., ,text,False, , , ,Nisani 1513 N.T.B. na Ziv 1034 N.T.B.,Б.з.ч. 1513-жылдын Нисанынан 1034-жылдын Зив айына чейин,Tuka Nisan 1513 Vitina Kristu yamu Ziv 1034 Vitina Kristu,Nisani 1513 B.C.E. kosi Zivu 1034 B.C.E., ,False
-69weeks,Yesu alibatiza vuli 29 C.E.,Jesus baptized autumn 29 C.E., ,text,False, , , ,Yezu kubotikaka na automne ya mvu 29 ya T.B.,Иса 29-ж. күзүндө чокундурулган Б.з.,Yezu wabaka batisimu mu matangu ma mvu 29 Na mvu mia Mfumu,Yezu wa batiswa nlumbu ya ntumutu 29 C.E., ,False
+moses2,1593 tii na 1473 N.T.B. – bamvula 120,1593 to 1473 B.C.E. – 120 years, ,text,False, , , ,1593 yakuna 1473 Vitila Tandu Kieto. – Bamvula 120,Б.з.ч. 1593 - 1473 -жж. — 120 жыл,Tuka 1593 yamu 1473 Vitina Kristu – Mvu 120,1593 kosi 1473 B.C.E. – mibu 120, ,False
+temple1,Nisani 1513 N.T.B. tii na Ziv 1034 N.T.B.,Nisan 1513 B.C.E. to Ziv 1034 B.C.E., ,text,False, , , ,Nisani 1513 N.T.B. na Ziv 1034 N.T.B.,Б.з.ч. 1513-жылдын Нисанынан 1034-жылдын Зив айына чейин,Tuka Nisan 1513 Vitina Kristu yamu Ziv 1034 Vitina Kristu,Nisani 1513 B.C.E. kosi Zivu 1034 B.C.E., ,False
+69weeks,Yezu bakaka mbotika na nsungi ya automne ya mvu 29 T.B.,Jesus baptized autumn 29 C.E., ,text,False, , , ,Yezu kubotikaka na automne ya mvu 29 ya T.B.,Иса 29-ж. күзүндө чокундурулган Б.з.,Yezu wabaka batisimu mu matangu ma mvu 29 Na mvu mia Mfumu,Yezu wa batiswa nlumbu ya ntumutu 29 C.E., ,False
 year,mvula,year,"timespan, age (Adam was 130 years old when Shem was born)",text,False, , , ,mvula,жыл,mvu,mvula, ,False
 years,bamvula,years, ,text,False, , , ,bamvula,жылдар,mvu,mibu, ,False
 years_age,bamvula,years,"years when used as age for a person (different word than years in some languages), like he is 23 years old",text,False, , , ,bamvula,жылдар,mvu,mibu, ,False
 age_kings, , ,"if the word ""year"" appears after the numeral, like ""at the age of 35 years""",text,False, , , , , , , , ,False
-wilderness,Israeli katika Jangwa 1513 hadi 1473 B.C.E. - miaka 40,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years, ,text,False, , , ,Izraele na ntoto ya zelo na zelo na mvu 1513 tii na mvu 1473 N.T.B. – Bamvula 40,Чөлдөгү Исраил 1513 - 1473 Б.з.ч. — 40 жыл,A-Israyele muna makanga tuka 1513 yamu 1473 Vitina Kristu – Mvu 40,Israele na zango 1513 kosi 1473 B.C.E. – mibu 40, ,False
-timespan_judges,1473 hadi 1117 B.C.E. - miaka 356,1473 to 1117 B.C.E. – 356 years, ,text,False, , , ,1473 yakuna 1117 Vitila Tandu Kieto. – Bamvula 356,Б.з.ч. 1473 - 1117-жж. — 356 жыл,Tuka 1473 yamu 1117 Vitina Kristu – Mvu 356,1473 kosi 1117 B.C.E. – mibu 356, ,False
-timespan_judges2,Wakati wa majaji,Time of the judges, ,text,False, , , ,Ntangu ya ba zuzi .,Соттор мезгили,Tandu kia ayingidi muna nkanu,Ntangu ya bantonu, ,False
-temple2,Miaka 479 hadi ujenzi wa hekalu - 1 Wafalme 6: 1,479 years until the temple construction – 1 Kings 6:1,1034 BCE,text,False, , , ,Bamvula 479 tii na kutunga tempelo – 1 Bantotila 6:1.,Ибадаткана курулганга чейин 479 жыл — 1 Падышалар 6:1,Mvu 479 yamu tunga tempelo – 1 Bantotela 6:1,Mibu 479 kosi kubengwa kwa Tempelo – 1 Bakumbu 6:1, ,False
-69weeks2,Wiki 69 kwa Masihi - Danieli 9:25,69 weeks to the Messiah – Daniel 9:25, ,text,False, , , ,69 mposo tii na Mesia – Daniele 9:25,Масихке чейинки 69 жума — Даниел 9:25,Lumingu lwalu 69 lwalu twasa Mesiya – Daniele 9:25,Nsambwadi 69 kosi Mesia – Daniele 9:25, ,False
-jesus_service,"Miaka 3.5 ya huduma ya Yesu, aliuawa Nisan 14, 33 C.E.","3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.", ,text,False, , , ,"Bamvula 3,5 ya kisalu ya Yezu, yina bo fwaka na Nisani 14, na mvu 33 ya T.B.","Исанын 3,5 жыл кызматы, 33-ж. 14-Нисанында өлтүрүлгөн Б.з.","Mvu 3.5 mia salu kia Yezu, wakotama va nti wa lufwa muna Nisan 14, 33 Na mvu mia Mfumu","Mibu 3.5 ya kisalu kia Yezu, wayiwa Nisani 14, 33 C.E.", ,False
-jesus_life,Yesu alizaliwa 2 B.C.E.,Jesus born 2 B.C.E., ,text,False, , , ,Yezu butukaka na mvu 2 N.T.B.,Иса 2 Б.з.ч. туулган,Yezu wavutukila muna mvu 2 Vitina Kristu,Yezu wabikwa 2 B.C.E., ,False
-exile,607 hadi 537 B.C.E. - Miaka 70 (Jeremia 25:11),607 to 537 B.C.E. – 70 years (Jeremiah 25:11), ,text,False, , , ,607 yakuna mvu wa 537 Vitila Tandu Kieto. – Bamvula 70 (Yeremia 25:11),Б.з.ч. 607 - 537-жж. — 70 жыл (Иеремия 25:11),Tuka 607 yamu 537 Vitina Kristu – Mvu 70 (Yeremiya 25:11),607 kosi 537 B.C.E. – mibu 70 (Yeremia 25:11), ,False
-exile2,Uhamishaji,Exile, ,text,False, , , ,Kimpika,Сүргүн,Kimpandu,Kufuaniswa, ,False
-7times2,Mara 7 - miaka 2520 kwa Ufalme wa Masihi 1914 C.E. (Daniel 4:23),7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23), ,text,False, , , ,Mbala 7 – bamvula 2520 tii na Kimfumu ya Mesia 1914 T.B. (Daniele 4:23),"Масихтик Падышалыкка чейин 7 убакыт — 2520 жыл, 1914 Б.з. (Даниел 4:23)",Mbala 7 – Mvu 2520 yamu Kintinu kia Mesiya 1914 Na mvu mia Mfumu (Daniele 4:23),Ntangu 7 – Mibu 2520 kosi Kimfumu kia Mesia 1914 C.E. (Daniele 4:23), ,False
-ww1,Vita vya Kwanza vya Ulimwengu - 1914-1918 C.E.,World War I – 1914–1918, ,text,False, , , ,Mvita ya Ntete ya Ntonto ya Mvimba – 1914-1918,Биринчи дүйнөлүк согуш — 1914–1918,Mavanga ma Mvita ya Nza ya NTete – 1914–1918,Nkondo ya Nza I – 1914–1918, ,False
-ww2,Vita vya Kidunia vya pili - 1939-1945 C.E.,World War II – 1939–1945, ,text,False, , , ,Mvita ya Zole ya Ntonto ya Mvimba - 1939-1945,Экинчи дүйнөлүк согуш — 1939–1945,Mavanga ma Mvita ya Nza ya Zole – 1939–1945,Nkondo ya Nza II – 1939–1945, ,False
-30_year_war,Vita vya miaka thelathini huko Ulaya 1618-1648,Thirty Years’ War in Europe 1618-1648, ,text,False, , , ,Mvita ya Bamvula Makumi Tatu na Eropa 1618-1648,Европадагы отуз жылдык согуш 1618-1648,Mvita ya Mvu Makumi Matatu muna Mbanza Yurovu 1618-1648,Nkondo ya Mibu Ntatu na Eropa 1618-1648, ,False
-joshua,Miaka 110,110 years, ,text,False, , , ,Bamvula 110,110 жыл,Mvu 110,Mibu 110, ,False
-caleb,zaidi ya miaka 85,more than 85 years, ,text,False, , , ,bamvula kuluta 85,85 жылдан ашык,nleki ya mvu 85,kupita mibu 85, ,False
-missionary1,"Safari ya kwanza ya umishonari ya Paul, c. 47-48 C.E. na Barnaba na John Mark","First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark", ,text,False, , , ,"Nzietelo ya Ntete ya Misionere ya Polo, c. 47-48 ya T.B., kumosi ti Barnabasi mpi Yoane Marko","Пабылдын биринчи миссионердик сапары, болжол менен 47-48 Б.з. Варнава менен Жакан Марк коштогон","Lwendo luankumbu yantete lua misionario lua Paulu, nze mvu 47-48 Na mvu mia Mfumu kumosi ye Barnaba yo Yoane Make","Lukwikilu lwa Ntama lwa Paulo, c. 47-48 C.E. na Barinabasi na Yowane Marko", ,False
-circumcision,"Suala la kutahiriwa huko Antiokia, Mkutano huko Yerusalemu c. 49 C.E.","Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.", ,text,False, , , ,"Diambu ya luyotisu na Antioshe, lukutakanu na Yeruzalemi c. 49 T.B.","Антиохтагы сүннөт маселеси, болжол менен 49 Б.з. Иерусалимдеги жыйын","Diambu dia zibwa nsuki muna Antioke, lukutakanu muna Yerusaleme nze mvu 49 Na mvu mia Mfumu","Mbandu ya disela, lusambisanu na Yerusaleme c. 49 C.E.", ,False
-missionary2,Safari ya Pili ya Wamishonari c. 49-52 C.E na Silas (Silvanus),Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus), ,text,False, , , ,"Nzietelo ya zole ya Misionere c. 49-52 T.B., kumosi ti Silasi (Silvano)",Пабылдын экинчи миссионердик сапары болжол менен 49-52 Б.з. Сила (Силван) менен,Lwendo luankumbu yanzole lua misionario nze mvu 49-52 Na mvu mia Mfumu kumosi ye Sila (Silvano),Lukwikilu lwa Ntama lwa Zole c. 49-52 C.E. na Silasi (Silivano), ,False
-missionary3,Safari ya Tatu ya Wamishonari c. 52-56 C.E.,Third Missionary Journey c. 52-56 C.E., ,text,False, , , ,Nzietelo ya tatu ya Misionere c. 52-56 T.B.,Үчүнчү миссионердик сапар болжол менен 52-56 Б.з.,Lwendo luankumbu yatatu lua misionario nze mvu 52-56 Na mvu mia Mfumu,Lukwikilu lwa Ntama lwa Tatu c. 52-56 C.E., ,False
-caesarea,Paulo aliyefungwa katika Kaisaria c. 56-58 C.E.,Paul in custody in Caesarea c. 56-58 C.E., ,text,False, , , ,Polo na boloko na Sezarea c. 56-58 T.B.,Пабыл Кесарияда камакта болжол менен 56-58 Б.з.,Paulu wazingirwa muna nkanu muna Kaisariya nze mvu 56-58 Na mvu mia Mfumu,Paulo na kinkutu na Kaisarea c. 56-58 C.E., ,False
-rome1,Kufungwa kwa kwanza kwa Paul huko Roma c. 59-61 C.E.,Paul’s first imprisonment in Rome c. 59-61 C.E., ,text,False, , , ,Boloko ya ntete ya Polo na Roma c. 59-61 T.K.,Пабылдын Римдеги биринчи камагы болжол менен 59-61 Б.з.,Nkanu yantete ya Paulu muna Roma nze mvu 59-61 Na mvu mia Mfumu,Kinkutu kia ntete kia Paulo na Roma c. 59-61 C.E., ,False
-rome2,"Kufungwa kwa pili kwa Paul huko Roma c. 65 CE, 2 Timothy Imeandikwa, Paul aliuawa","Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed", ,text,False, , , ,"Boloko ya zole ya Polo na Roma c. 65 T.K., 2 Timoteo wasonama, Paulu wavondwa .","Пабылдын Римдеги экинчи камагы болжол менен 65 Б.з., 2 Тимотуй жазылган, Пабыл өлтүрүлгөн","Nkanu yanzole ya Paulu muna Roma nze mvu 65 Na mvu mia Mfumu, mukanda wa 2 Timote wasonama, Paulu wavonda","Kinkutu kia zole kia Paulo na Roma c. 65 C.E., 2 Timote wayandikwa, Paulo wayiwa", ,False
-event_exodus,"Kutoka kutoka Misri mnamo Nisan 14, 1513 B.C.E.","Exodus from Egypt on Nisan 14th, 1513 B.C.E.", ,text,False, , , ,"Kubasika na Ezipte na Nisani 14, 1513 N.T.B.",Б.з.ч. 1513-ж. 14-Нисанда Мисрден чыгуу,"Lufulu lua Mizraele muna Nisan 14, 1513 Vitina Kristu","Kulonguka kwa Egipto Nisani 14, 1513 B.C.E.", ,False
-event_division_kingdom,Idara ya Israeli 997 KWK,Division of Israel 997 B.C.E., ,text,False, , , ,Kukabwana ya Izraele na mvu 997 N.T.B.,Б.з.ч. 997-ж. Исраилдин бөлүнүшү,Kawaninu kia Israyele 997 Vitina Kristu,Kuyabana kwa Israele 997 B.C.E., ,False
-event_destruction_samaria,Uharibifu wa Samaria 740 B.C.E. na Ashuru,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,text,False, , , ,Lufwa ya Samaria na mvu 740 N.T.B. na Asiria,Ассирия тарабынан Б.з.ч. 740-ж. Самариянын кыйратылышы,Diswa dia Samaria mu mvu wa 740 N.K. ya Yesu kû diaka ku Asilia,Kubungiswa kwa Samariya 740 B.C.E. na Asiriya, ,False
-event_destruction_jerusalem1,"Uharibifu wa Yerusalemu 607 B.C.E. na Babeli, miaka 390 baada ya Idara ya Ufalme (Ezekieli 4: 5)","Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)", ,text,False, , , ,"Lufwa ya Yeruzalemi na mvu 607 N.T.B. na Babilone, bamvula 390 na nima ya kukabwana ya kimfumu ( Ezekiele 4:5 ) .","Б.з.ч. 607-ж. Вавилон тарабынан Иерусалимдин кыйратылышы, падышалыктын бөлүнүшүнөн 390 жыл өткөндө (Езекиел 4:5)","Diswa dia Yerusaleme mu mvu wa 607 N.K. ya Yesu kû diaka ku Babilone, mvu 390 na nima dia kabakana kwa kimfumu (Ezekiele 4:5)","Kubungiswa kwa Yerusaleme 607 B.C.E. na Babilone, mibu 390 nsima ya kuyabana kwa kimfumu (Ezekiele 4:5)", ,False
-event_temple_rebuilt,Hekalu huko Yerusalemu Kujengwa tena 515 B.C.E.,Temple in Jerusalem rebuilt 515 B.C.E., ,text,False, , , ,Tempelo ya Yeruzalemi yina bo tungaka diaka na mvu 515 N.T.B.,Б.з.ч. 515-ж. Иерусалимдеги Ибадаткананын кайра курулушу,Tempelo ya Yerusaleme yatungwa diaka mu mvu wa 515 N.K. ya Yesu kû,Tempelo na Yerusaleme yatongwa ye nkutu 515 B.C.E., ,False
-event_jerusalem_rebuilt,Jerusalem ukuta uliojengwa tena 455 b.c.e.,Jerusalem wall rebuilt 455 B.C.E., ,text,False, , , ,Bo tungaka diaka kibaka ya Yeruzalemi na mvu 455 N.T.B.,Б.з.ч. 455-ж. Иерусалим дубалынын кайра курулушу,Tshimangu dia Yerusaleme dyatungwa diaka mu mvu wa 455 N.K. ya Yesu kû,Lubakala lwa Yerusaleme yatongwa ye nkutu 455 B.C.E., ,False
-event_destruction_jerusalem2,Uharibifu wa Yerusalemu 70 C.E. na Roma chini ya Titus,Destruction of Jerusalem 70 C.E. by Rome under Titus, ,text,False, , , ,"Lufwa ya Yeruzalemi na mvu 70 ya T.B., na Roma na nsi ya lutwadisu ya Tito",70 Б.з. Титтин жетекчилиги астында Рим тарабынан Иерусалимдин кыйратылышы,Diswa dia Yerusaleme mu mvu wa 70 K.K. ya Yesu kû ku Roma na nsi a Lutangu lwa Tito,Kubungiswa kwa Yerusaleme 70 C.E. na Roma na nsi ya Tito, ,False
-event_1914,"Mwisho wa wakati wa mataifa (Luka 21:24), Ufalme wa Mungu unaanza kutawala Mbingu 1914 C.E.","End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",include scripture Luke 21:24,text,False, , , ,"Nsuka ya ntangu ya makanda ( Luka 21:24 ), Kimfumu ya Nzambi me yantika kuyala na zulu na mvu 1914 T.B.","Элдердин убактысынын аягы (Лука 21:24), Кудайдын Падышалыгы 1914 Б.з. асманда бийлик жүргүзө баштайт","Nsuka ya mvu wa zula (Luka 21:24), Kintinu kia Nzambi kiyantikidi kuyalela kuna zulu mu mvu wa 1914 K.K. ya Yesu kû","Nsuka ya ntangu ya bikolo (Luka 21:24), Kimfumu kia Nzambi kyantangika kutamba na zulu 1914 C.E.", ,False
+wilderness,Izraele na ntoto-makanga 1513 tii na 1473 N.T.B. – bamvula 40,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years, ,text,False, , , ,Izraele na ntoto ya zelo na zelo na mvu 1513 tii na mvu 1473 N.T.B. – Bamvula 40,Чөлдөгү Исраил 1513 - 1473 Б.з.ч. — 40 жыл,A-Israyele muna makanga tuka 1513 yamu 1473 Vitina Kristu – Mvu 40,Israele na zango 1513 kosi 1473 B.C.E. – mibu 40, ,False
+timespan_judges,1473 tii na 1117 N.T.B. – bamvula 356,1473 to 1117 B.C.E. – 356 years, ,text,False, , , ,1473 yakuna 1117 Vitila Tandu Kieto. – Bamvula 356,Б.з.ч. 1473 - 1117-жж. — 356 жыл,Tuka 1473 yamu 1117 Vitina Kristu – Mvu 356,1473 kosi 1117 B.C.E. – mibu 356, ,False
+timespan_judges2,Ntangu ya bazuzi,Time of the judges, ,text,False, , , ,Ntangu ya ba zuzi .,Соттор мезгили,Tandu kia ayingidi muna nkanu,Ntangu ya bantonu, ,False
+temple2,Bamvula 479 tii na kutunga tempelo – 1 Bantotila 6:1,479 years until the temple construction – 1 Kings 6:1,1034 BCE,text,False, , , ,Bamvula 479 tii na kutunga tempelo – 1 Bantotila 6:1.,Ибадаткана курулганга чейин 479 жыл — 1 Падышалар 6:1,Mvu 479 yamu tunga tempelo – 1 Bantotela 6:1,Mibu 479 kosi kubengwa kwa Tempelo – 1 Bakumbu 6:1, ,False
+69weeks2,Bamposo 69 tii na Mesia – Daniele 9:25,69 weeks to the Messiah – Daniel 9:25, ,text,False, , , ,69 mposo tii na Mesia – Daniele 9:25,Масихке чейинки 69 жума — Даниел 9:25,Lumingu lwalu 69 lwalu twasa Mesiya – Daniele 9:25,Nsambwadi 69 kosi Mesia – Daniele 9:25, ,False
+jesus_service,"Bamvula 3,5 ya kisalu ya Yezu, bo fwaka yandi na Nisani 14, 33 T.B.","3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.", ,text,False, , , ,"Bamvula 3,5 ya kisalu ya Yezu, yina bo fwaka na Nisani 14, na mvu 33 ya T.B.","Исанын 3,5 жыл кызматы, 33-ж. 14-Нисанында өлтүрүлгөн Б.з.","Mvu 3.5 mia salu kia Yezu, wakotama va nti wa lufwa muna Nisan 14, 33 Na mvu mia Mfumu","Mibu 3.5 ya kisalu kia Yezu, wayiwa Nisani 14, 33 C.E.", ,False
+jesus_life,Yezu butukaka na 2 N.T.B.,Jesus born 2 B.C.E., ,text,False, , , ,Yezu butukaka na mvu 2 N.T.B.,Иса 2 Б.з.ч. туулган,Yezu wavutukila muna mvu 2 Vitina Kristu,Yezu wabikwa 2 B.C.E., ,False
+exile,607 tii na 537 N.T.B. – Bamvula 70 (Yeremia 25:11),607 to 537 B.C.E. – 70 years (Jeremiah 25:11), ,text,False, , , ,607 yakuna mvu wa 537 Vitila Tandu Kieto. – Bamvula 70 (Yeremia 25:11),Б.з.ч. 607 - 537-жж. — 70 жыл (Иеремия 25:11),Tuka 607 yamu 537 Vitina Kristu – Mvu 70 (Yeremiya 25:11),607 kosi 537 B.C.E. – mibu 70 (Yeremia 25:11), ,False
+exile2,Kimpika,Exile, ,text,False, , , ,Kimpika,Сүргүн,Kimpandu,Kufuaniswa, ,False
+7times2,Bantangu 7 – bamvula 2520 tii na Kimfumu ya Mesia 1914 T.B. (Daniele 4:23),7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23), ,text,False, , , ,Mbala 7 – bamvula 2520 tii na Kimfumu ya Mesia 1914 T.B. (Daniele 4:23),"Масихтик Падышалыкка чейин 7 убакыт — 2520 жыл, 1914 Б.з. (Даниел 4:23)",Mbala 7 – Mvu 2520 yamu Kintinu kia Mesiya 1914 Na mvu mia Mfumu (Daniele 4:23),Ntangu 7 – Mibu 2520 kosi Kimfumu kia Mesia 1914 C.E. (Daniele 4:23), ,False
+ww1,Mvita ya Ntete ya Nsi-Ntoto – 1914–1918,World War I – 1914–1918, ,text,False, , , ,Mvita ya Ntete ya Ntonto ya Mvimba – 1914-1918,Биринчи дүйнөлүк согуш — 1914–1918,Mavanga ma Mvita ya Nza ya NTete – 1914–1918,Nkondo ya Nza I – 1914–1918, ,False
+ww2,Mvita ya Zole ya Nsi-Ntoto – 1939–1945,World War II – 1939–1945, ,text,False, , , ,Mvita ya Zole ya Ntonto ya Mvimba - 1939-1945,Экинчи дүйнөлүк согуш — 1939–1945,Mavanga ma Mvita ya Nza ya Zole – 1939–1945,Nkondo ya Nza II – 1939–1945, ,False
+30_year_war,Mvita ya Bamvula Makumi Tatu na Eropa 1618-1648,Thirty Years’ War in Europe 1618-1648, ,text,False, , , ,Mvita ya Bamvula Makumi Tatu na Eropa 1618-1648,Европадагы отуз жылдык согуш 1618-1648,Mvita ya Mvu Makumi Matatu muna Mbanza Yurovu 1618-1648,Nkondo ya Mibu Ntatu na Eropa 1618-1648, ,False
+joshua,Bamvula 110,110 years, ,text,False, , , ,Bamvula 110,110 жыл,Mvu 110,Mibu 110, ,False
+caleb,bamvula kuluta 85,more than 85 years, ,text,False, , , ,bamvula kuluta 85,85 жылдан ашык,nleki ya mvu 85,kupita mibu 85, ,False
+missionary1,"Nzietelo ya Ntete ya Misionere ya Polo, pene-pene ya 47-48 T.B., kumosi ti Barnabasi mpi Yoane Marko","First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark", ,text,False, , , ,"Nzietelo ya Ntete ya Misionere ya Polo, c. 47-48 ya T.B., kumosi ti Barnabasi mpi Yoane Marko","Пабылдын биринчи миссионердик сапары, болжол менен 47-48 Б.з. Варнава менен Жакан Марк коштогон","Lwendo luankumbu yantete lua misionario lua Paulu, nze mvu 47-48 Na mvu mia Mfumu kumosi ye Barnaba yo Yoane Make","Lukwikilu lwa Ntama lwa Paulo, c. 47-48 C.E. na Barinabasi na Yowane Marko", ,False
+circumcision,"Diambu ya luyotisu na Antioshe, lukutakanu na Yeruzalemi pene-pene ya 49 T.B.","Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.", ,text,False, , , ,"Diambu ya luyotisu na Antioshe, lukutakanu na Yeruzalemi c. 49 T.B.","Антиохтагы сүннөт маселеси, болжол менен 49 Б.з. Иерусалимдеги жыйын","Diambu dia zibwa nsuki muna Antioke, lukutakanu muna Yerusaleme nze mvu 49 Na mvu mia Mfumu","Mbandu ya disela, lusambisanu na Yerusaleme c. 49 C.E.", ,False
+missionary2,"Nzietelo ya Zole ya Misionere pene-pene ya 49-52 T.B., kumosi ti Silasi (Silvano)",Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus), ,text,False, , , ,"Nzietelo ya zole ya Misionere c. 49-52 T.B., kumosi ti Silasi (Silvano)",Пабылдын экинчи миссионердик сапары болжол менен 49-52 Б.з. Сила (Силван) менен,Lwendo luankumbu yanzole lua misionario nze mvu 49-52 Na mvu mia Mfumu kumosi ye Sila (Silvano),Lukwikilu lwa Ntama lwa Zole c. 49-52 C.E. na Silasi (Silivano), ,False
+missionary3,Nzietelo ya Tatu ya Misionere pene-pene ya 52-56 T.B.,Third Missionary Journey c. 52-56 C.E., ,text,False, , , ,Nzietelo ya tatu ya Misionere c. 52-56 T.B.,Үчүнчү миссионердик сапар болжол менен 52-56 Б.з.,Lwendo luankumbu yatatu lua misionario nze mvu 52-56 Na mvu mia Mfumu,Lukwikilu lwa Ntama lwa Tatu c. 52-56 C.E., ,False
+caesarea,Polo na boloko na Sezarea pene-pene ya 56-58 T.B.,Paul in custody in Caesarea c. 56-58 C.E., ,text,False, , , ,Polo na boloko na Sezarea c. 56-58 T.B.,Пабыл Кесарияда камакта болжол менен 56-58 Б.з.,Paulu wazingirwa muna nkanu muna Kaisariya nze mvu 56-58 Na mvu mia Mfumu,Paulo na kinkutu na Kaisarea c. 56-58 C.E., ,False
+rome1,Boloko ya ntete ya Polo na Roma pene-pene ya 59-61 T.B.,Paul’s first imprisonment in Rome c. 59-61 C.E., ,text,False, , , ,Boloko ya ntete ya Polo na Roma c. 59-61 T.K.,Пабылдын Римдеги биринчи камагы болжол менен 59-61 Б.з.,Nkanu yantete ya Paulu muna Roma nze mvu 59-61 Na mvu mia Mfumu,Kinkutu kia ntete kia Paulo na Roma c. 59-61 C.E., ,False
+rome2,"Boloko ya zole ya Polo na Roma pene-pene ya 65 T.B., 2 Timoteo me sonikama, bo fwaka Polo","Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed", ,text,False, , , ,"Boloko ya zole ya Polo na Roma c. 65 T.K., 2 Timoteo wasonama, Paulu wavondwa .","Пабылдын Римдеги экинчи камагы болжол менен 65 Б.з., 2 Тимотуй жазылган, Пабыл өлтүрүлгөн","Nkanu yanzole ya Paulu muna Roma nze mvu 65 Na mvu mia Mfumu, mukanda wa 2 Timote wasonama, Paulu wavonda","Kinkutu kia zole kia Paulo na Roma c. 65 C.E., 2 Timote wayandikwa, Paulo wayiwa", ,False
+event_exodus,"Kubasika na Ezipte na Nisani 14, 1513 N.T.B.","Exodus from Egypt on Nisan 14th, 1513 B.C.E.", ,text,False, , , ,"Kubasika na Ezipte na Nisani 14, 1513 N.T.B.",Б.з.ч. 1513-ж. 14-Нисанда Мисрден чыгуу,"Lufulu lua Mizraele muna Nisan 14, 1513 Vitina Kristu","Kulonguka kwa Egipto Nisani 14, 1513 B.C.E.", ,False
+event_division_kingdom,Kukabwana ya Izraele 997 N.T.B.,Division of Israel 997 B.C.E., ,text,False, , , ,Kukabwana ya Izraele na mvu 997 N.T.B.,Б.з.ч. 997-ж. Исраилдин бөлүнүшү,Kawaninu kia Israyele 997 Vitina Kristu,Kuyabana kwa Israele 997 B.C.E., ,False
+event_destruction_samaria,Lufwa ya Samaria 740 N.T.B. na Asiria,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,text,False, , , ,Lufwa ya Samaria na mvu 740 N.T.B. na Asiria,Ассирия тарабынан Б.з.ч. 740-ж. Самариянын кыйратылышы,Diswa dia Samaria mu mvu wa 740 N.K. ya Yesu kû diaka ku Asilia,Kubungiswa kwa Samariya 740 B.C.E. na Asiriya, ,False
+event_destruction_jerusalem1,"Lufwa ya Yeruzalemi 607 N.T.B. na Babilone, bamvula 390 na nima ya kukabwana ya kimfumu (Ezekiele 4:5)","Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)", ,text,False, , , ,"Lufwa ya Yeruzalemi na mvu 607 N.T.B. na Babilone, bamvula 390 na nima ya kukabwana ya kimfumu ( Ezekiele 4:5 ) .","Б.з.ч. 607-ж. Вавилон тарабынан Иерусалимдин кыйратылышы, падышалыктын бөлүнүшүнөн 390 жыл өткөндө (Езекиел 4:5)","Diswa dia Yerusaleme mu mvu wa 607 N.K. ya Yesu kû diaka ku Babilone, mvu 390 na nima dia kabakana kwa kimfumu (Ezekiele 4:5)","Kubungiswa kwa Yerusaleme 607 B.C.E. na Babilone, mibu 390 nsima ya kuyabana kwa kimfumu (Ezekiele 4:5)", ,False
+event_temple_rebuilt,Tempelo ya Yeruzalemi bo tungaka yo diaka 515 N.T.B.,Temple in Jerusalem rebuilt 515 B.C.E., ,text,False, , , ,Tempelo ya Yeruzalemi yina bo tungaka diaka na mvu 515 N.T.B.,Б.з.ч. 515-ж. Иерусалимдеги Ибадаткананын кайра курулушу,Tempelo ya Yerusaleme yatungwa diaka mu mvu wa 515 N.K. ya Yesu kû,Tempelo na Yerusaleme yatongwa ye nkutu 515 B.C.E., ,False
+event_jerusalem_rebuilt,Kibaka ya Yeruzalemi bo tungaka yo diaka 455 N.T.B.,Jerusalem wall rebuilt 455 B.C.E., ,text,False, , , ,Bo tungaka diaka kibaka ya Yeruzalemi na mvu 455 N.T.B.,Б.з.ч. 455-ж. Иерусалим дубалынын кайра курулушу,Tshimangu dia Yerusaleme dyatungwa diaka mu mvu wa 455 N.K. ya Yesu kû,Lubakala lwa Yerusaleme yatongwa ye nkutu 455 B.C.E., ,False
+event_destruction_jerusalem2,Lufwa ya Yeruzalemi 70 T.B. na Roma na nsi ya lutwadisu ya Tito,Destruction of Jerusalem 70 C.E. by Rome under Titus, ,text,False, , , ,"Lufwa ya Yeruzalemi na mvu 70 ya T.B., na Roma na nsi ya lutwadisu ya Tito",70 Б.з. Титтин жетекчилиги астында Рим тарабынан Иерусалимдин кыйратылышы,Diswa dia Yerusaleme mu mvu wa 70 K.K. ya Yesu kû ku Roma na nsi a Lutangu lwa Tito,Kubungiswa kwa Yerusaleme 70 C.E. na Roma na nsi ya Tito, ,False
+event_1914,"Nsuka ya ntangu ya makanda (Luka 21:24), Kimfumu ya Nzambi me yantika kuyala na zulu 1914 T.B.","End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",include scripture Luke 21:24,text,False, , , ,"Nsuka ya ntangu ya makanda ( Luka 21:24 ), Kimfumu ya Nzambi me yantika kuyala na zulu na mvu 1914 T.B.","Элдердин убактысынын аягы (Лука 21:24), Кудайдын Падышалыгы 1914 Б.з. асманда бийлик жүргүзө баштайт","Nsuka ya mvu wa zula (Luka 21:24), Kintinu kia Nzambi kiyantikidi kuyalela kuna zulu mu mvu wa 1914 K.K. ya Yesu kû","Nsuka ya ntangu ya bikolo (Luka 21:24), Kimfumu kia Nzambi kyantangika kutamba na zulu 1914 C.E.", ,False
 became_king,kumaka ntotila na bamvula,becomes king at age,2025-04-14,text,False, , , ,ke kuma ntotila na mvula 10.,жашында падыша болот,kumaka ntotila na bamvula,wiza ye kimfumu na mibu, ,False
-vulgate,Vulgate iliyokamilishwa na Jerome (Tafsiri ya Kilatini ya Bibilia) c. 405 C.E.,Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E., ,text,False, , , ,Vulgate yina Jérôme manisaka (mbalula ya biblia na Kilatini) c. 405 T.K.,Иероним тарабынан Вульгатанын аякташы (bibliанын латынча которуусу) болжол менен 405 Б.з.,Vulgate yavangama na Jerome (Nkitulu ya Nkand'a Nzambi mu Kingelezi) mu mvu wa 405 K.K. ya Yesu kû,Vulgata yatondwa na Yeronime (ndinga ya Latina ya Biblia) c. 405 C.E., ,False
-gutenberg,Gutenberg Bible iliyochapishwa 1455,Gutenberg Bible printed 1455, ,text,False, , , ,Biblia ya Gutenberg niemaka na mvu 1455,1455-ж. Гутенберг библиясы басылган,Nkand'a Nzambi wa Gutenberg watangwa mu mvu wa 1455,Biblia ya Gutenberg yatindikwa 1455, ,False
-erasmus,Nakala ya Uigiriki ya Maandiko ya Uigiriki ya Kikristo iliyochapishwa na Desiderius Erasmus wa Rotterdam 1516,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516, ,text,False, , , ,Masonuku ya Kigreki ya Masonuku ya Kigreki ya Bukristu yina Desiderius Érasme ya Rotterdam basisaka na mvu 1516,Роттердамдык Дезидерий Эразм тарабынан Христиан грек жазууларынын грекче тексти жарыяланган 1516,Mwandu wa Kingelezi wa Mikanda ya Kiyuda ya Kikristu watangwa na Desiderius Erasmus wa Rotterdam mu mvu wa 1516,Makanda ya Girika ya Malemba ya Girika ya Bakristu yatangiswa na Desiderio Erasmo wa Rotedami 1516, ,False
-luther,Tafsiri ya Bibilia ya Luther mnamo Septemba 1522,Luther Bible translation in September 1522, ,text,False, , , ,Mbalula ya Biblia ya Luther na Septembri 1522,1522-ж. сентябрда Лютердин библия которуусу,Nkitulu ya Nkand'a Nzambi ya Luther mu ngonde ya September 1522,Ndinga ya Biblia ya Luteri mu Nkangula 1522, ,False
-tyndale,Tafsiri ya Bibilia ya Kiingereza na Tyndale 1536,English Bible translation by Tyndale 1536, ,text,False, , , ,Mbalula ya Biblia ya Kikongo ya Tyndale 1536,Тиндл тарабынан англисче библия которуусу 1536,Nkitulu ya Nkand'a Nzambi ya Kingelezi ya Tyndale mu mvu wa 1536,Ndinga ya Biblia mu Kingeleza na Tindele 1536, ,False
-king_james,King James Bible 1611,King James Bible 1611, ,text,False, , , ,Biblia ya Ntotila Yakobo 1611, ,Nkand'a Nzambi wa King James mu mvu wa 1611,Biblia ya Ntumba Yame 1611, ,False
-69weeks3,"Yesu anaanza huduma yake 29 CE (Luka 3: 1, 21)","Jesus starts his service 29 C.E. (Luke 3:1, 21)", ,text,False, , , ,"Yezu me yantika kisalu na yandi na mvu 29 T.B. ( Luka 3:1, 21 )", ,"Yesu oyantikidi kisalu kiandi mu mvu wa 29 K.K. ya Yesu kû (Luka 3:1, 21)","Yezu wantangika kisalu kiandi 29 C.E. (Luka 3:1, 21)", ,False
-ransom,"Katikati ya wiki ""dhabihu ya kukomesha"" Danieli 9:27",Middle of week “sacrifice to cease” Daniel 9:27, ,text,False, , , ,Na kati-kati ya mposo “kimenga fwete mana” Daniele 9:27 ., ,Vumu dia mvu “kimenga kieleka” Daniele 9:27,"Katikati ya nsambwadi ""mbeka itika"" Daniele 9:27", ,False
-cornelius,Cornelius alibatizwa mwishoni mwa wiki 70 (Danieli 9:24) mnamo 36 C.E.,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E., ,text,False, , , ,Korneye wavubwa kuna mfoko a tumingu 70 ( Daniele 9:24 ) muna mvu wa 36 T.K., ,Kornelio wabaptizwa ku nsuka ya mvu 70 (Daniele 9:24) mu mvu wa 36 K.K. ya Yesu kû,Kornelio wabatiswa na nsuka ya nsambwadi 70 (Daniele 9:24) na 36 C.E., ,False
-columbus,Mwisho wa kipindi cha kabla ya Columbian katika Amerika 1492,End of the pre-Columbian period in the Americas 1492, ,text,False, , , ,Nsuka ya nsungi ya ntwala ya Colombie na Amerika 1492, ,Nsuka ya ntangu ya ntwala Kolumbu mu Amerika mu mvu wa 1492,Nsuka ya ntangu ya pre-kolombe na Amerika 1492, ,False
-declaration_independence,Azimio la Uhuru wa koloni 13 huko Amerika 1776,Declaration of Independence of 13 colonies in America 1776, ,text,False, , , ,Kuzabisa kimpwanza ya bakolonie 13 na Amerika 1776, ,Lukanu lwa kimpwanza kia zula 13 mu Amerika mu mvu wa 1776,Luyalu lwa bansimbizi 13 ya Amerika 1776, ,False
-tischendorf,Tischendorf anagundua Codex Sinaiticus kutoka karne ya 4 mnamo 1844,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844, ,text,False, , , ,Tischendorf wasolola e Nsiku mia Sinaítico mia mvu wa 4 muna mvu wa 1844 ., ,Tischendorf wamonanga Codex Sinaiticus ya mvu 4 mu mvu wa 1844,Tishendorfi wabaka Kodeksi Sinaïtiko wa ntama kia 4 na 1844, ,False
-dead_sea_scrolls,Kitabu cha Bahari ya Wafu Imeandikwa,Dead Sea Scrolls written, ,text,False, , , ,Barulo ya Nzadi-Mungwa ya Kufwa yina bo sonikaka, ,Mikanda mia Mbu wa Kufwa miasonikwa,Malemba ya Nzila ya Mbu ya Wakufu wayandikwa, ,False
-septuagint,Septuagint LXX iliyotafsiriwa,Septuagint LXX translated, ,text,False, , , ,Septante LXX ya bo me balula ., ,Septuagint LXX yantikulwa,Septuaginta LXX wangandula, ,False
-watchtower,"Toleo la kwanza la ""Mnara wa Watch wa Sayuni na Herald ya uwepo wa Kristo"" limechapishwa mnamo 1879",First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879, ,text,False, , , ,Nimero ya ntete ya “Nzozulu ya Nkengi ya Sioni mpi Kinati-nsangu ya Kukala ya Kristu” kubasikaka na mvu 1879 ., ,Luyantiku lua “Zion’s Watch Tower and Herald of Christ’s Presence” luyikumini mu mvu wa 1879,"Nzunguzungu ya ntete ya ""Nta ya Ziona ye Mbote za Kumonika kwa Kristu"" yatangiswa na 1879", ,False
-jehovahs_witnesses,"Wanafunzi wa Bibilia wanachukua jina jipya - Mashahidi wa Yehova (Isaya 43:10, 12) huko Columbus, Ohio, 1931","The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",include scripture,text,False, , , ,"Balongoki ya Biblia me baka zina ya mpa – Bambangi ya Yehowa (Yezaya 43:10, 12) na Columbus, na Ohio, na mvu 1931", ,"Bilongi bia Nkand'a Nzambi bayantikidi nkombo mpa – Mbangi ya Yave (Yesaya 43:10, 12) ku Columbus, Ohio, mu mvu wa 1931","Basumbi ba Biblia bakwata nkombo ya mpa – Bamboni ba Yehuwa (Ezaya 43:10, 12) na Kolumbo, Ohio, 1931", ,False
-gilead_school,"Shule ya Watchtower Bible ya Gileadi inaanza Jumatatu, Februari 1, 1943","Watchtower Bible School of Gilead begins on Monday, February 1, 1943", ,text,False, , , ,"Nzo-Nkanda ya Biblia ya Gileadi ya La Société Watchtower yantikaka na Kintete, Februari 1, 1943", ,"Nzo ya Nkand'a Nzambi ya Watchtower ya Gilead yantiki mu Kimosi, ngonde ya Febuwari 1, 1943","Sukulu ya Biblia ya Watchtower ya Gileyadi yantangika Lumbu kia Ntete, Fevereiro 1, 1943", ,False
-new_world_translation1,"Tafsiri ya Ulimwengu Mpya wa Maandiko Matakatifu iliyotolewa huko Manchester, England mnamo Juni 18, 1960, inachukua jina la Yehova katika sehemu nyingi za Bibilia","“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",hightlight reintroduction of Jehovah’s name,text,False, , , ,"“Mbalula ya Nsi-Ntoto ya Mpa” yina basikaka na Manchester, na Angleterre na Yuni 18, 1960, me kotisaka diaka zina Yehowa na bisika mingi ya Biblia .", ,"“Nkitulu ya Nsi ya Mpa ya Mikanda mia Nzambi” yatfululwa ku Manchester, England mu ngonde ya June 18, 1960, yatfululwidi nkombo Yave mu bisalu biyawonso bia Nkand'a Nzambi","""Ndinga ya Mpa ya Nzambi ya Malemba Mayela"" yatangiswa na Manchesitele, Angolesi na Yuni 18, 1960, yabaka nkutu nkombo ya Yehova na bisika bingi bia Biblia", ,False
-new_world_translation2,"Iliyorekebishwa ""Tafsiri ya Ulimwengu Mpya ya Maandiko Matakatifu"" iliyotolewa katika Mkutano wa Mwaka 2013, iliyoboreshwa kutumiwa kwa dijiti na mkondoni","Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",new edition with digital and online in mind,text,False, , , ,"“Mbalula ya Nsi-Ntoto ya Mpa” yina bo me yidika diaka, yina basikaka na lukutakanu ya mvula na mvula 2013, bo me yidika yo mbote sambu bantu kusadila yo na nzila ya Internet mpi na Internet", ,"“Nkitulu ya Nsi ya Mpa ya Mikanda mia Nzambi” yatfululwa mu lukutakanu lua mvu mu 2013, yalongoka mu sadila mu nza yiyonso na intaneleti","""Ndinga ya Mpa ya Nzambi ya Malemba Mayela"" ya luyaluzwa yatangiswa na lusambisanu lwa nkombo 2013, ilayikiswa kusambiwa digitalement ye ku Internet", ,False
-cold_war,"Hali ya jiografia inayoitwa ""Vita Baridi"" 1945-1991",Geopolitical situation labeled “Cold War” 1945-1991, ,text,False, , , ,Situasio ya geopolitique ya bo me binga “Mvita ya Madidi” 1945-1991, ,Nsangu zia zula “Cold War” mu mvu wa 1945-1991,"Mbandu ya geopolitike eyibingwa ""Bitumba bia Nkele"" 1945-1991", ,False
-codex_sinaiticus,Codex sinaiticus imeandikwa,Codex Sinaiticus written, ,text,False, , , ,Kodeksi ya Sinaïtique yina bo sonikaka ., ,Codex Sinaiticus yasonikwa,Kodeksi Sinaïtiko wayandikwa, ,False
-codex_vaticanus,Codex Vaticanus imeandikwa,Codex Vaticanus written, ,text,False, , , ,Kodeksi Vaticano yina bo sonikaka ., ,Codex Vaticanus yasonikwa,Kodeksi Vatikano wayandikwa, ,False
-leningrad_codex,Leningrad Codex iliyoandikwa katika Cairo AD 1008,Leningrad Codex written in Cairo 1008 C.E., ,text,False, , , ,Kodeksi ya Leningrad yina bo sonikaka na Caire na mvu 1008 na nima ya Kristu, ,Codex ya Leningrad yasonikwa ku Kairo mu mvu wa 1008 K.K. ya Yesu kû,Kodeksi ya Leningrade wayandikwa na Kairu M.D. 1008, ,False
-john,"John anaandika ""Ufunuo"" wakati alihamishwa kwenye Patmos 96-98 C.E.",John writes “Revelation” while exiled on Patmos 96-98 C.E., ,text,False, , , ,Yoane kesonika “kusonga” ntangu yandi vandaka na kimpika na Patmosi na bamvu 96-98 ya T.B., ,Yoane wasonika “luzengolo” mu ntangu ya kuweela ku Patmos mu mvu wa 96-98 K.K. ya Yesu kû,"Yoane wayandika ""Luyaluzwa"" na bususu na Patomo 96-98 C.E.", ,False
-buddha,Buddha-Siddhartha Gautama c.563-c.483 B.C.E,The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E., ,text,False, , , ,Buda – Siddhartha Gautama pene-pene ya 563-483 N.T.B., ,Buddha – Siddhartha Gautama mu mvu wa c.563-c.483 N.K. ya Yesu kû,Buda – Siddharta Gautama c.563-c.483 B.C.E., ,False
-buddha2,Buddha Vinginevyo c. 480-400 B.C.E.,Buddha alternatively c. 480-400 B.C.E., ,text,False, , , ,Buda na mutindu ya nkaka c. 480-400 N.T.B., ,Buddha mu mvu wa c. 480-400 N.K. ya Yesu kû,Buda nzinduluka c. 480-400 B.C.E., ,False
-mohammed,Mohammed c. 570-632 C.E.,Mohammed c. 570-632, ,text,False, , , ,Mahomet c. 570-632, ,Mohammed mu mvu wa c. 570-632,Mohame c. 570-632, ,False
-confucius,Confucius c.551-c.479 b.c.e.,Confucius c. 551–c. 479 B.C.E., ,text,False, , , ,Confucius pene-pene ya mvu 551-479 N.T.B., ,Konfusiu mu mvu wa c.551-c.479 N.K. ya Yesu kû,Konfucius c.551-c.479 B.C.E., ,False
-hijrah,Hijrah - Safari ya Mecca kwenda Madina 16 Julai 622,"Hijrah – Journey from Mecca to Medina, July 16, 622", ,text,False, , , ,Hijrah - Nzietelo na Mecque tii na Medina 16 ngonda ya tanu 622, ,"Hijrah - Lweka lua Mecha kuna Medina mu ngonde ya July 16, 622",Hizira - Lukwikilu Meka kosi Medina 16 Yuli 622, ,False
-moses_escape,"1553 B.C.E. Musa lazima atoroke Misri - Kutoka 2:15, Matendo 7:23","1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23", ,text,False, , , ,"1553 N.T.B. Moize fwete tina Ezipte – Kubasika 2:15, Bisalu 7:23", ,"1553 N.K. ya Yesu kû Mose fwete tinina Edipito – Lweka 2:15, Bisalu 7:23","1553 B.C.E. Mose wasala kubosana Egipto – Exode 2:15, Misala 7:23", ,False
-10plagues,1513 b.c.e Misri inapokea mapigo 10,1513 B.C.E. Egypt receives 10 plagues, ,text,False, , , ,1513 N.T.B.Engipito yatambula mpasi 10, ,1513 N.K. ya Yesu kû Edipito watambula mambu 10,1513 B.C.E. Egipto yabaka makasi 10, ,False
-joseph_sold,Joseph aliuza kama mtumwa akiwa na umri wa miaka 17 - Mwa 37: 2,Joseph sold as a slave at the age of 17 – Gen 37:2, ,text,False, , , ,Yozefi tekaka bonso mpika ntangu yandi vandaka ti bamvula 17 – Kuy 37:20 ., ,Yosefe watekiswa nti muntu wa kintwadi mu mvu 17 – Ngalati 37:2,Yosefo wayibiwa mpika na mibu ya 17 – Gen 37:2, ,False
-affliction,Unyogovu wa miaka 400 (Matendo 7: 6) - Ishmaeli 1913 B.C.E,400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E., ,text,False, , , ,Bamvula 400 ya kufwa (Bisalu 7:6) – Ismaele 1913 N.T.B., ,Mvu 400 mia mpasi (Bisalu 7:6) – Ismaele mu mvu wa 1913 N.K. ya Yesu kû,Nlongobidilu ya mibu 400 (Misala 7:6) – Ishimayele 1913 B.C.E., ,False
-Alexander,Alexander the Great (Daniel 11: 3),Alexander the Great (Daniel 11:3), ,text,False, , , ,Alesandero ya Nene ( Daniele 11:3 ), ,Alexander Mvunzi wa Nene (Daniele 11:3),Alekisandele Monene (Daniele 11:3), ,False
-persia,"Cyrus the Great, Cambyses II, Darius I 490 KWK, Xerxes I 480 KWK (mume wa Esther, Daniel 11: 2)","Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)", ,text,False, , , ,"Sirusi ya Nene, Cambyse II, Darius I 490 N.T.B., Zeresesi I 480 N.T.B. (bakala ya Estere, Daniele 11:2)", ,"Koreshi wa Nene, Kambise II, Dario I 490 L.K., Xerxes I 480 L.K. (bakala dia Estere, Daniele 11:2)","Sirisi Monene, Kambise wa Zole, Dariyo I 490 B.C.E., Kesikisi I 480 B.C.E. (mwisi wa Esitele, Daniele 11:2)", ,False
-king_north,"Seleucus I Nicator (V5) Syria hadi Antiochus III (V10) na Seleucus IV (V18, 19) hadi Octavian (V20) na Tiberius (V21-24)","Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)", ,text,False, , , ,"Séleuque I Nicateur (v.5) Siria tii na Antiochus III (v.10) mpi Séleuque IV (v.18, 19) tii na Octavien (v.20) mpi Tibère (v.21-24)", ,"Seleukusi I Nikator (v. 5) Suria ti kuna Antioku III (v. 10) ye Seleukusi IV (v. 18, 19) ti kuna Oktaviani (v. 20) ye Tiberio (v. 21-24)","Selukosi I Nikatore (v5) Siriya kosi Antiyokosi III (v10) na Selukosi IV (v18, 19) kosi Okitaviane (v20) na Tiberio (v21-24)", ,False
-king_north1,Mfalme wa Kaskazini,King of the North, ,text,False, , , ,Ntotila ya Nordi, ,Nfumu ya Kintinu ya N’gungu,Ntinu wa Ngo, ,False
-king_south,"Ptolemy I, II, III, IV (V11, 12), V (V15, 16) kwa Actium ya Vita 31 B.C.E.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.", ,text,False, , , ,"Ptolémée I, II, III, IV (v11, 12), V (v15, 16) na mvita ya Actium na mvu 31 N.T.B.", ,"Ptolemi I, II, III, IV (v. 11, 12), V (v. 15, 16) ti kuna vita ya Aktium 31 L.K.","Ptolome I, II, III, IV (v11, 12), V (v15, 16) kosi bitumba bia Aktiyo 31 B.C.E.", ,False
-king_south1,Mfalme wa Kusini,King of the South, ,text,False, , , ,Ntotila ya Sudi, ,Nfumu ya Kintinu ya Sudi,Ntinu wa Mbi, ,False
-king_south2,"Dola ya Uingereza 1870, Anglo-American Nguvu ya Ulimwenguni tangu 1914","British Empire 1870, Anglo-American World Power since 1914", ,text,False, , , ,"Kimfumu ya Grande-Bretagne 1870, Luyalu ya Nsi-Ntoto ya Mvimba ya Anglo-Amerika banda 1914", ,"Kimfumu ya Britania 1870, Kimfumu ya Nza ya Angሉ-Amerika tantu ya 1914","Kimfumu kia Britaniya 1870, Kimosi kia Anglo-Amerike ya Nza banda 1914", ,False
-king_south3,Mfalme wa Kusini,King of the South, ,text,False, , , ,Ntotila ya Sudi, ,Nfumu ya Kintinu ya Sudi,Ntinu wa Mbi, ,False
-king_north2,"Ujerumani na Mtawala William I 1871 (V28), 1914 (V29), 1935 (V30B), 1939 (V31A)","Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,text,False, , , ,"Allemagne na Ntotila Guillaume I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,"Germania kumosi ye Nkembo William I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)","Alemanya na Ntinu Giyome I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,False
-king_north3,Kaskazini,North, ,text,False, , , ,Nordi, ,N'gungu,Ngo, ,False
-king_north4,"Umoja wa Soviet 1945-1991 (Daniel 11: 32-39, 40b, 41)","Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)", ,text,False, , , ,"Union soviétique 1945-1991 ( Daniele 11:32-39, 40b, 41 )", ,"Soviet Union 1945-1991 (Daniele 11:32-39, 40b, 41)","Fédération ya Soviète 1945-1991 (Daniele 11:32-39, 40b, 41)", ,False
-king_north5,Urusi tangu 2017 (W20 Mei),Russia since 2017 (w20 May), ,text,False, , , ,Russie banda 2017 (w20 Mayi), ,Rusia tantu ya 2017 (w20 May),Rusia banda 2017 (w20 Mai), ,False
-time_of_end,"Uwepo wa Kristo, Hitimisho la Mfumo wa Vitu (Mathayo 24: 3), Siku za Mwisho (2 Timotheo 3: 1)","Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",scriptures written out,text,False, , , ,"Kuvanda ya Kristu, Nsuka ya ngidika ya bima (Matayo 24:3), bilumbu ya nsuka (2 Timoteo 3:1)", ,"Kilumbu ya Kuyiza ya Kristu, Nsukulu ya Nkabu ya Mambu (Matayo 24:3), bilumbu ya nsuka (2 Timote 3:1)","Kumonikana kwa Kristu, Nsuka ya nzunguzungu ya zintu (Matayo 24:3), malumbu ya nsuka (2 Timote 3:1)", ,False
-time_of_end2,Siku za mwisho,Last days, ,text,False, , , ,Bilumbu ya nsuka, ,Bilumbu ya nsuka,Malumbu ya nsuka, ,False
-suryavarman2,Mfalme Suryavarman II huunda Angkor Wat 1113-1150,King Suryavarman II builds Angkor Wat 1113-1150, ,text,False, , , ,Ntotila Suryavarman II tungaka Nzo ya Angkor 1113-1150, ,Nfumu Suryavarman II me tunga Angkor Wat 1113-1150,Ntinu Suriavarmane II watonga Angkore Vate 1113-1150, ,False
-notre-dame,Notre-Dame de Paris aliunda 1163-1260,Notre-Dame de Paris built 1163-1260, ,text,False, , , ,Nzo-Nkanda ya nene ya Paris tungamaka na mvu 1163-1260, ,Notre-Dame de Paris me tungwa 1163-1260,Notre-Dame de Paris yatongwa 1163-1260, ,False
-babel,Mnara wa Babeli Kujengwa,Tower of Babel built, ,text,False, , , ,Bo tungaka Nzo-Zulu ya Babele, ,Nzo ya Ngangu ya Babele me tungwa,Nta ya Babele yatongwa, ,False
-affliction1,Ugumu wa miaka 400,400-year affliction,Acts 7:6,text,False, , , ,400 ya mvula ya mpasi, ,Mvu 400 ya mpasi,Nlongobidilu ya mibu 400, ,False
-Lots_wife,Mke wa Loti,Lot’s wife, ,text,False, , , ,Nkento ya Loti, ,Nkento ya Lote,Nkento wa Lote, ,False
-Lots_daughters,Binti za kura,Daughters of Lot, ,text,False, , , ,Bana-bankento ya Loti, ,Bana ya bankento ya Lote,Bana bankento ba Lote, ,False
-Moab,Moabu (binti mkubwa),Moab (older daughter),Genesis 19:37,text,False, , , ,Moabi (mwana ya nkento ya mbuta), ,Moabi (mwana ya nkento ya nene),Moabo (mwana nkento ya ntete), ,False
-rosetta,Jiwe la Rosetta 196 B.C.E.,Rosetta stone 196 B.C.E., ,text,False, , , ,Ditadi ya Rosetta 196 N.T.B., ,Dibanga ya Roseta 196 L.K.,Libwe ya Rozeta 196 B.C.E., ,False
-Herodotus,"Herodotus c. 484 - c. 425 KK, anaandika historia","Herodotus c. 484–425 B.C.E., writes The Histories",Father of History,text,False, , , ,"Hérodote c. 484 – n. 425 N.T.B., mukanda mosi ( The Histories ) sonikaka .","Геродот c. 484 – c. 425 м.э.ч., «Тарихтер» деп жазат","Herodotusi c. 484 – c. 425 L.K., me sonisa The Histories","Herodoto c. 484 – c. 425 B.C.E., wayandika Zinzambu", ,False
-Aristotle,Aristotle 384 - 322 KK,Aristotle 384 – 322 B.C.E.,"The First Teacher, The Philosopher",text,False, , , ,Aristote 384 – 322 N.T.B.,Аристотель 384 – 322 м.э.ч.,Aristoteli 384 – 322 L.K.,Aristotele 384 – 322 B.C.E., ,False
-Ptolemy,Ptolemy C 100 - c. 170 C.E.,Ptolemy c. 100 – c. 170 C.E., ,text,False, , , ,Ptolémée mvu 100 – mvu 100. 170 T.K.,Птолемей c 100 – c. 170 б.э.ч.,Ptolemi c. 100 – c. 170 N.K.,Ptolome c. 100 – c. 170 C.E., ,False
-Pythagoras,Pythagoras c. 570 - c. 495 KK,Pythagoras c. 570 – c. 495 B.C.E., ,text,False, , , ,Pitagore c. 570 – n. 495 N.T.B.,Пифагор c. 570 – c. 495 м.э.ч.,Pythagoras c. 570 – c. 495 L.K.,Pitagorasi c. 570 – c. 495 B.C.E., ,False
-Plato,Plato c. 427 - c. 348 KK,Plato c. 427 – c. 348 B.C.E., ,text,False, , , ,Platon c. 427 – n. 348 N.T.B.,Платон c. 427 – c. 348 м.э.ч.,Plato c. 427 – c. 348 L.K.,Platone c. 427 – c. 348 B.C.E., ,False
-Socrates,Socates c. 470 - c. 399 KK,Socrates c. 470 – c. 399 B.C.E., ,text,False, , , ,Socrate c. 470 – n. 399 N.T.B.,Сократ c. 470 – c. 399 м.э.ч.,Sokrate c. 470 – c. 399 L.K.,Sokrate c. 470 – c. 399 B.C.E., ,False
-Josephus,Josephus c. 37 - c. 100 C.E.,Josephus c. 37 – c. 100 C.E., ,text,False, , , ,Yozefo c. 37 – n. 100 T.K.,Иосиф Флавий c. 37 – c. 100 б.э.ч.,Josefu c. 37 – c. 100 N.K.,Yosefo c. 37 – c. 100 C.E., ,False
-Cicero,Cicero 106-43 KK,Cicero 106–43 BC,"influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",text,False, , , ,Cicéron 106–43 N.T.B.,Цицерон 106–43 м.э.ч.,Sisero 106–43 L.K.,Sisero 106–43 B.C.E., ,False
-lachish_letters,Barua za Lachish c. 590 B.C.E.,Lachish letters c. 590 B.C.E., ,text,False, , , ,Mikanda ya Lakisi c. 590 N.T.B.,Лахиш каттары c. 590 б.э.ч.,Mikanda ya Lakisi c. 590 L.K.,Makanda ya Lakishi c. 590 B.C.E., ,False
-lachish_reliefs,Misaada ya lachish c. 681 B.C.E.,Lachish reliefs c. 681 B.C.E., ,text,False, , , ,Bifwanisu ya Lakisi c. 681 N.T.B.,Лахиш рельефтери c. 681 б.э.ч.,Biteki ya Lakisi c. 681 L.K.,Bikuvikuvi bia Lakishi c. 681 B.C.E., ,False
-mesha_stele,Mesha Stele (Jiwe la Moabite) c. 840 B.C.E.,Mesha Stele (Moabite stone) c. 840 B.C.E.,w25/12 study article 50 paragraph 6,text,False, , , ,Ditadi ya Mesha (ditadi ya Moabi) c. 840 N.T.B.,Меша стеласы (Моаб ташы) c. 840 б.э.ч.,Dibanga ya Mesha (dibanga ya Moabi) c. 840 L.K.,Libwe kia Mesha (libwe kia Moabo) c. 840 B.C.E., ,False
-gilgamesh,Gilgamesh na Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,text,False, , , ,Gilgamesh na Aga,Гильгамеш жана Ага 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgameshi ye Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Giligameshi na Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,False
-epic_gilgamesh,Epic ya Gilgamesh (Sîn-lēqi-unninni),Epic of Gilgamesh (Sîn-lēqi-unninni), ,text,False, , , ,Nsangu ya Gilgamesh (Sîn-Leqi-Unninni),Гильгамеш тууралуу эпос (Син-лики-унининни),Risasi ya Gilgameshi (Sîn-lēqi-unninni),Nkanda ya Giligameshi (Sîn-lēqi-unninni), ,False
-gregorian,Kalenda ya Gregorian 1582,Gregorian calendar 1582, ,text,False, , , ,Kalandrie ya Gregoire 1582,Григориан календары 1582,Kalenda ya Gregori 1582,Kalandele ya Gregoriye 1582, ,False
-shang-dynasty,c. 1600-1046 KK,c. 1600-1046 B.C.E., ,text,False, , , ,c. 1600-1046 N.T.B.,c. 1600-1046 м.э.ч.,c. 1600-1046 L.K.,c. 1600-1046 B.C.E., ,False
-western-zhou,c. 1046-771 BC,c. 1046-771 B.C.E., ,text,False, , , ,c. 1046-771 N.T.B.,c. 1046-771 м.э.ч.,c. 1046-771 L.K.,c. 1046-771 B.C.E., ,False
-qin-dynasty,Qin 221-207 BC,Qin 221-207 B.C.E., ,text,False, , , ,Qin 221-207 N.T.B.,Цин 221-207 м.э.ч.,Tsin 221-207 L.K.,Qin 221-207 B.C.E., ,False
-western-han,207 KK - 9 CE,207 BC – 9 CE, ,text,False, , , ,207 N.T.B. – 9 T.B.,207 м.э.ч. – 9 б.э.ч.,207 L.K. – 9 N.K.,207 B.C.E. – 9 C.E., ,False
-three-kingdoms,Falme tatu 220-280 CE,Three kingdoms 220-280 C.E., ,text,False, , , ,Bimfumu tatu 220-280 T.B.,Үч мамлекет 220-280 б.э.ч.,Bintwadi bisatu 220-280 T.K.,Mafumu matatu 220-280 C.E., ,False
-sixteen-kingdoms,Falme kumi na sita 304-439 CE,Sixteen kingdoms 304-439 C.E., ,text,False, , , ,Bimfumu kumi na sambanu 304-439 T.B.,Он алты мамлекет 304-439 б.э.ч.,Bintwadi kumi ye mosi 304-439 T.K.,Mafumu kumi na motoba 304-439 C.E., ,False
+vulgate,Vulgate yina Jérôme manisaka (mbalula ya Biblia na Kilatini) pene-pene ya 405 T.B.,Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E., ,text,False, , , ,Vulgate yina Jérôme manisaka (mbalula ya biblia na Kilatini) c. 405 T.K.,Иероним тарабынан Вульгатанын аякташы (bibliанын латынча которуусу) болжол менен 405 Б.з.,Vulgate yavangama na Jerome (Nkitulu ya Nkand'a Nzambi mu Kingelezi) mu mvu wa 405 K.K. ya Yesu kû,Vulgata yatondwa na Yeronime (ndinga ya Latina ya Biblia) c. 405 C.E., ,False
+gutenberg,Biblia ya Gutenberg bo niemaka yo 1455,Gutenberg Bible printed 1455, ,text,False, , , ,Biblia ya Gutenberg niemaka na mvu 1455,1455-ж. Гутенберг библиясы басылган,Nkand'a Nzambi wa Gutenberg watangwa mu mvu wa 1455,Biblia ya Gutenberg yatindikwa 1455, ,False
+erasmus,Masonuku ya Kigreki ya Bukristu yina Desiderius Érasme ya Rotterdam basisaka 1516,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516, ,text,False, , , ,Masonuku ya Kigreki ya Masonuku ya Kigreki ya Bukristu yina Desiderius Érasme ya Rotterdam basisaka na mvu 1516,Роттердамдык Дезидерий Эразм тарабынан Христиан грек жазууларынын грекче тексти жарыяланган 1516,Mwandu wa Kingelezi wa Mikanda ya Kiyuda ya Kikristu watangwa na Desiderius Erasmus wa Rotterdam mu mvu wa 1516,Makanda ya Girika ya Malemba ya Girika ya Bakristu yatangiswa na Desiderio Erasmo wa Rotedami 1516, ,False
+luther,Mbalula ya Biblia ya Luther na Septembri 1522,Luther Bible translation in September 1522, ,text,False, , , ,Mbalula ya Biblia ya Luther na Septembri 1522,1522-ж. сентябрда Лютердин библия которуусу,Nkitulu ya Nkand'a Nzambi ya Luther mu ngonde ya September 1522,Ndinga ya Biblia ya Luteri mu Nkangula 1522, ,False
+tyndale,Mbalula ya Biblia na Kingelezi ya Tyndale 1536,English Bible translation by Tyndale 1536, ,text,False, , , ,Mbalula ya Biblia ya Kikongo ya Tyndale 1536,Тиндл тарабынан англисче библия которуусу 1536,Nkitulu ya Nkand'a Nzambi ya Kingelezi ya Tyndale mu mvu wa 1536,Ndinga ya Biblia mu Kingeleza na Tindele 1536, ,False
+king_james,Biblia ya King James 1611,King James Bible 1611, ,text,False, , , ,Biblia ya Ntotila Yakobo 1611, ,Nkand'a Nzambi wa King James mu mvu wa 1611,Biblia ya Ntumba Yame 1611, ,False
+69weeks3,"Yezu me yantika kisalu na yandi 29 T.B. (Luka 3:1, 21)","Jesus starts his service 29 C.E. (Luke 3:1, 21)", ,text,False, , , ,"Yezu me yantika kisalu na yandi na mvu 29 T.B. ( Luka 3:1, 21 )", ,"Yesu oyantikidi kisalu kiandi mu mvu wa 29 K.K. ya Yesu kû (Luka 3:1, 21)","Yezu wantangika kisalu kiandi 29 C.E. (Luka 3:1, 21)", ,False
+ransom,Na kati-kati ya mposo “kimenga fwete mana” Daniele 9:27,Middle of week “sacrifice to cease” Daniel 9:27, ,text,False, , , ,Na kati-kati ya mposo “kimenga fwete mana” Daniele 9:27 ., ,Vumu dia mvu “kimenga kieleka” Daniele 9:27,"Katikati ya nsambwadi ""mbeka itika"" Daniele 9:27", ,False
+cornelius,Korneye bakaka mbotika na nsuka ya bamposo 70 (Daniele 9:24) na 36 T.B.,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E., ,text,False, , , ,Korneye wavubwa kuna mfoko a tumingu 70 ( Daniele 9:24 ) muna mvu wa 36 T.K., ,Kornelio wabaptizwa ku nsuka ya mvu 70 (Daniele 9:24) mu mvu wa 36 K.K. ya Yesu kû,Kornelio wabatiswa na nsuka ya nsambwadi 70 (Daniele 9:24) na 36 C.E., ,False
+columbus,Nsuka ya nsungi ya ntwala ya Colombie na Amerika 1492,End of the pre-Columbian period in the Americas 1492, ,text,False, , , ,Nsuka ya nsungi ya ntwala ya Colombie na Amerika 1492, ,Nsuka ya ntangu ya ntwala Kolumbu mu Amerika mu mvu wa 1492,Nsuka ya ntangu ya pre-kolombe na Amerika 1492, ,False
+declaration_independence,Kuzabisa kimpwanza ya bakoloni 13 na Amerika 1776,Declaration of Independence of 13 colonies in America 1776, ,text,False, , , ,Kuzabisa kimpwanza ya bakolonie 13 na Amerika 1776, ,Lukanu lwa kimpwanza kia zula 13 mu Amerika mu mvu wa 1776,Luyalu lwa bansimbizi 13 ya Amerika 1776, ,False
+tischendorf,Tischendorf sengumunaka Codex Sinaiticus ya mvu-nkama ya 4 na 1844,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844, ,text,False, , , ,Tischendorf wasolola e Nsiku mia Sinaítico mia mvu wa 4 muna mvu wa 1844 ., ,Tischendorf wamonanga Codex Sinaiticus ya mvu 4 mu mvu wa 1844,Tishendorfi wabaka Kodeksi Sinaïtiko wa ntama kia 4 na 1844, ,False
+dead_sea_scrolls,Barulo ya Nzadi-Mungwa ya Kufwa yina bo sonikaka,Dead Sea Scrolls written, ,text,False, , , ,Barulo ya Nzadi-Mungwa ya Kufwa yina bo sonikaka, ,Mikanda mia Mbu wa Kufwa miasonikwa,Malemba ya Nzila ya Mbu ya Wakufu wayandikwa, ,False
+septuagint,Septante LXX ya bo me balula,Septuagint LXX translated, ,text,False, , , ,Septante LXX ya bo me balula ., ,Septuagint LXX yantikulwa,Septuaginta LXX wangandula, ,False
+watchtower,Nimero ya ntete ya “Nzozulu ya Nkengi ya Sioni mpi Kinati-nsangu ya Kukala ya Kristu” basikaka na 1879,First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879, ,text,False, , , ,Nimero ya ntete ya “Nzozulu ya Nkengi ya Sioni mpi Kinati-nsangu ya Kukala ya Kristu” kubasikaka na mvu 1879 ., ,Luyantiku lua “Zion’s Watch Tower and Herald of Christ’s Presence” luyikumini mu mvu wa 1879,"Nzunguzungu ya ntete ya ""Nta ya Ziona ye Mbote za Kumonika kwa Kristu"" yatangiswa na 1879", ,False
+jehovahs_witnesses,"Balongoki ya Biblia me baka zina ya mpa – Bambangi ya Yehowa (Yezaya 43:10, 12) na Columbus, Ohio, 1931","The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",include scripture,text,False, , , ,"Balongoki ya Biblia me baka zina ya mpa – Bambangi ya Yehowa (Yezaya 43:10, 12) na Columbus, na Ohio, na mvu 1931", ,"Bilongi bia Nkand'a Nzambi bayantikidi nkombo mpa – Mbangi ya Yave (Yesaya 43:10, 12) ku Columbus, Ohio, mu mvu wa 1931","Basumbi ba Biblia bakwata nkombo ya mpa – Bamboni ba Yehuwa (Ezaya 43:10, 12) na Kolumbo, Ohio, 1931", ,False
+gilead_school,"Nzo-Nkanda ya Biblia ya Gileadi ya Watchtower ke yantika na Kintete, Februari 1, 1943","Watchtower Bible School of Gilead begins on Monday, February 1, 1943", ,text,False, , , ,"Nzo-Nkanda ya Biblia ya Gileadi ya La Société Watchtower yantikaka na Kintete, Februari 1, 1943", ,"Nzo ya Nkand'a Nzambi ya Watchtower ya Gilead yantiki mu Kimosi, ngonde ya Febuwari 1, 1943","Sukulu ya Biblia ya Watchtower ya Gileyadi yantangika Lumbu kia Ntete, Fevereiro 1, 1943", ,False
+new_world_translation1,"“Mbalula ya Nsi-Ntoto ya Mpa ya Masonuku ya Santu” basikaka na Manchester, Angleterre na Yuni 18, 1960, vutulaka diaka zina Yehowa na bisika mingi ya Biblia","“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",hightlight reintroduction of Jehovah’s name,text,False, , , ,"“Mbalula ya Nsi-Ntoto ya Mpa” yina basikaka na Manchester, na Angleterre na Yuni 18, 1960, me kotisaka diaka zina Yehowa na bisika mingi ya Biblia .", ,"“Nkitulu ya Nsi ya Mpa ya Mikanda mia Nzambi” yatfululwa ku Manchester, England mu ngonde ya June 18, 1960, yatfululwidi nkombo Yave mu bisalu biyawonso bia Nkand'a Nzambi","""Ndinga ya Mpa ya Nzambi ya Malemba Mayela"" yatangiswa na Manchesitele, Angolesi na Yuni 18, 1960, yabaka nkutu nkombo ya Yehova na bisika bingi bia Biblia", ,False
+new_world_translation2,"“Mbalula ya Nsi-Ntoto ya Mpa ya Masonuku ya Santu” yina bo me yidika diaka basikaka na lukutakanu ya mvula na mvula 2013, bo me yidika yo sambu na kusadila na ba-apareyi mpi na Internet","Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",new edition with digital and online in mind,text,False, , , ,"“Mbalula ya Nsi-Ntoto ya Mpa” yina bo me yidika diaka, yina basikaka na lukutakanu ya mvula na mvula 2013, bo me yidika yo mbote sambu bantu kusadila yo na nzila ya Internet mpi na Internet", ,"“Nkitulu ya Nsi ya Mpa ya Mikanda mia Nzambi” yatfululwa mu lukutakanu lua mvu mu 2013, yalongoka mu sadila mu nza yiyonso na intaneleti","""Ndinga ya Mpa ya Nzambi ya Malemba Mayela"" ya luyaluzwa yatangiswa na lusambisanu lwa nkombo 2013, ilayikiswa kusambiwa digitalement ye ku Internet", ,False
+cold_war,Situasio ya geopolitique ya bo me binga “Mvita ya Madidi” 1945-1991,Geopolitical situation labeled “Cold War” 1945-1991, ,text,False, , , ,Situasio ya geopolitique ya bo me binga “Mvita ya Madidi” 1945-1991, ,Nsangu zia zula “Cold War” mu mvu wa 1945-1991,"Mbandu ya geopolitike eyibingwa ""Bitumba bia Nkele"" 1945-1991", ,False
+codex_sinaiticus,Codex Sinaiticus ya bo sonikaka,Codex Sinaiticus written, ,text,False, , , ,Kodeksi ya Sinaïtique yina bo sonikaka ., ,Codex Sinaiticus yasonikwa,Kodeksi Sinaïtiko wayandikwa, ,False
+codex_vaticanus,Codex Vaticanus ya bo sonikaka,Codex Vaticanus written, ,text,False, , , ,Kodeksi Vaticano yina bo sonikaka ., ,Codex Vaticanus yasonikwa,Kodeksi Vatikano wayandikwa, ,False
+leningrad_codex,Codex ya Leningrad yina bo sonikaka na Caire 1008 T.B.,Leningrad Codex written in Cairo 1008 C.E., ,text,False, , , ,Kodeksi ya Leningrad yina bo sonikaka na Caire na mvu 1008 na nima ya Kristu, ,Codex ya Leningrad yasonikwa ku Kairo mu mvu wa 1008 K.K. ya Yesu kû,Kodeksi ya Leningrade wayandikwa na Kairu M.D. 1008, ,False
+john,Yoane sonikaka “Kusonga” ntangu yandi vandaka na kimpika na Patmosi 96-98 T.B.,John writes “Revelation” while exiled on Patmos 96-98 C.E., ,text,False, , , ,Yoane kesonika “kusonga” ntangu yandi vandaka na kimpika na Patmosi na bamvu 96-98 ya T.B., ,Yoane wasonika “luzengolo” mu ntangu ya kuweela ku Patmos mu mvu wa 96-98 K.K. ya Yesu kû,"Yoane wayandika ""Luyaluzwa"" na bususu na Patomo 96-98 C.E.", ,False
+buddha,Buda – Siddhartha Gautama pene-pene ya 563-483 N.T.B.,The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E., ,text,False, , , ,Buda – Siddhartha Gautama pene-pene ya 563-483 N.T.B., ,Buddha – Siddhartha Gautama mu mvu wa c.563-c.483 N.K. ya Yesu kû,Buda – Siddharta Gautama c.563-c.483 B.C.E., ,False
+buddha2,Buda na mutindu ya nkaka pene-pene ya 480-400 N.T.B.,Buddha alternatively c. 480-400 B.C.E., ,text,False, , , ,Buda na mutindu ya nkaka c. 480-400 N.T.B., ,Buddha mu mvu wa c. 480-400 N.K. ya Yesu kû,Buda nzinduluka c. 480-400 B.C.E., ,False
+mohammed,Mahomet pene-pene ya 570-632,Mohammed c. 570-632, ,text,False, , , ,Mahomet c. 570-632, ,Mohammed mu mvu wa c. 570-632,Mohame c. 570-632, ,False
+confucius,Confucius pene-pene ya 551-479 N.T.B.,Confucius c. 551–c. 479 B.C.E., ,text,False, , , ,Confucius pene-pene ya mvu 551-479 N.T.B., ,Konfusiu mu mvu wa c.551-c.479 N.K. ya Yesu kû,Konfucius c.551-c.479 B.C.E., ,False
+hijrah,"Hijrah – Nzietelo na Mecque tii na Medina, Yuli 16, 622","Hijrah – Journey from Mecca to Medina, July 16, 622", ,text,False, , , ,Hijrah - Nzietelo na Mecque tii na Medina 16 ngonda ya tanu 622, ,"Hijrah - Lweka lua Mecha kuna Medina mu ngonde ya July 16, 622",Hizira - Lukwikilu Meka kosi Medina 16 Yuli 622, ,False
+moses_escape,"1553 N.T.B. Moize fwete tina Ezipte – Kubasika 2:15, Bisalu 7:23","1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23", ,text,False, , , ,"1553 N.T.B. Moize fwete tina Ezipte – Kubasika 2:15, Bisalu 7:23", ,"1553 N.K. ya Yesu kû Mose fwete tinina Edipito – Lweka 2:15, Bisalu 7:23","1553 B.C.E. Mose wasala kubosana Egipto – Exode 2:15, Misala 7:23", ,False
+10plagues,1513 N.T.B. Ezipte ke baka bampasi 10,1513 B.C.E. Egypt receives 10 plagues, ,text,False, , , ,1513 N.T.B.Engipito yatambula mpasi 10, ,1513 N.K. ya Yesu kû Edipito watambula mambu 10,1513 B.C.E. Egipto yabaka makasi 10, ,False
+joseph_sold,Bo tekaka Yozefi bonso mpika ntangu yandi vandaka ti bamvula 17 – Kuy 37:2,Joseph sold as a slave at the age of 17 – Gen 37:2, ,text,False, , , ,Yozefi tekaka bonso mpika ntangu yandi vandaka ti bamvula 17 – Kuy 37:20 ., ,Yosefe watekiswa nti muntu wa kintwadi mu mvu 17 – Ngalati 37:2,Yosefo wayibiwa mpika na mibu ya 17 – Gen 37:2, ,False
+affliction,Mpasi ya bamvula 400 (Bisalu 7:6) – Ismaele 1913 N.T.B.,400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E., ,text,False, , , ,Bamvula 400 ya kufwa (Bisalu 7:6) – Ismaele 1913 N.T.B., ,Mvu 400 mia mpasi (Bisalu 7:6) – Ismaele mu mvu wa 1913 N.K. ya Yesu kû,Nlongobidilu ya mibu 400 (Misala 7:6) – Ishimayele 1913 B.C.E., ,False
+Alexander,Alesandre ya Nene (Daniele 11:3),Alexander the Great (Daniel 11:3), ,text,False, , , ,Alesandero ya Nene ( Daniele 11:3 ), ,Alexander Mvunzi wa Nene (Daniele 11:3),Alekisandele Monene (Daniele 11:3), ,False
+persia,"Sirusi ya Nene, Cambyse II, Darius I 490 N.T.B., Zeresesi I 480 N.T.B. (bakala ya Estere, Daniele 11:2)","Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)", ,text,False, , , ,"Sirusi ya Nene, Cambyse II, Darius I 490 N.T.B., Zeresesi I 480 N.T.B. (bakala ya Estere, Daniele 11:2)", ,"Koreshi wa Nene, Kambise II, Dario I 490 L.K., Xerxes I 480 L.K. (bakala dia Estere, Daniele 11:2)","Sirisi Monene, Kambise wa Zole, Dariyo I 490 B.C.E., Kesikisi I 480 B.C.E. (mwisi wa Esitele, Daniele 11:2)", ,False
+king_north,"Séleuque I Nicateur (v. 5) Siria tii na Antiochus III (v. 10) mpi Séleuque IV (v. 18, 19) tii na Octavien (v. 20) mpi Tibère (v. 21-24)","Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)", ,text,False, , , ,"Séleuque I Nicateur (v.5) Siria tii na Antiochus III (v.10) mpi Séleuque IV (v.18, 19) tii na Octavien (v.20) mpi Tibère (v.21-24)", ,"Seleukusi I Nikator (v. 5) Suria ti kuna Antioku III (v. 10) ye Seleukusi IV (v. 18, 19) ti kuna Oktaviani (v. 20) ye Tiberio (v. 21-24)","Selukosi I Nikatore (v5) Siriya kosi Antiyokosi III (v10) na Selukosi IV (v18, 19) kosi Okitaviane (v20) na Tiberio (v21-24)", ,False
+king_north1,Ntotila ya Nordi,King of the North, ,text,False, , , ,Ntotila ya Nordi, ,Nfumu ya Kintinu ya N’gungu,Ntinu wa Ngo, ,False
+king_south,"Ptolémée I, II, III, IV (v. 11, 12), V (v. 15, 16) tii na mvita ya Actium 31 N.T.B.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.", ,text,False, , , ,"Ptolémée I, II, III, IV (v11, 12), V (v15, 16) na mvita ya Actium na mvu 31 N.T.B.", ,"Ptolemi I, II, III, IV (v. 11, 12), V (v. 15, 16) ti kuna vita ya Aktium 31 L.K.","Ptolome I, II, III, IV (v11, 12), V (v15, 16) kosi bitumba bia Aktiyo 31 B.C.E.", ,False
+king_south1,Ntotila ya Sudi,King of the South, ,text,False, , , ,Ntotila ya Sudi, ,Nfumu ya Kintinu ya Sudi,Ntinu wa Mbi, ,False
+king_south2,"Kimfumu ya Grande-Bretagne 1870, Ngolo ya Nsi-Ntoto ya Mvimba ya Anglo-Amerika banda 1914","British Empire 1870, Anglo-American World Power since 1914", ,text,False, , , ,"Kimfumu ya Grande-Bretagne 1870, Luyalu ya Nsi-Ntoto ya Mvimba ya Anglo-Amerika banda 1914", ,"Kimfumu ya Britania 1870, Kimfumu ya Nza ya Angሉ-Amerika tantu ya 1914","Kimfumu kia Britaniya 1870, Kimosi kia Anglo-Amerike ya Nza banda 1914", ,False
+king_south3,Ntotila ya Sudi,King of the South, ,text,False, , , ,Ntotila ya Sudi, ,Nfumu ya Kintinu ya Sudi,Ntinu wa Mbi, ,False
+king_north2,"Allemagne ti Ntotila Guillaume I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)","Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,text,False, , , ,"Allemagne na Ntotila Guillaume I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,"Germania kumosi ye Nkembo William I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)","Alemanya na Ntinu Giyome I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,False
+king_north3,Nordi,North, ,text,False, , , ,Nordi, ,N'gungu,Ngo, ,False
+king_north4,"Union soviétique 1945-1991 (Daniele 11:32-39, 40b, 41)","Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)", ,text,False, , , ,"Union soviétique 1945-1991 ( Daniele 11:32-39, 40b, 41 )", ,"Soviet Union 1945-1991 (Daniele 11:32-39, 40b, 41)","Fédération ya Soviète 1945-1991 (Daniele 11:32-39, 40b, 41)", ,False
+king_north5,Russie banda 2017 (w20 Mayi),Russia since 2017 (w20 May), ,text,False, , , ,Russie banda 2017 (w20 Mayi), ,Rusia tantu ya 2017 (w20 May),Rusia banda 2017 (w20 Mai), ,False
+time_of_end,"Kuvanda ya Kristu, Nsuka ya ngidika ya bima (Matayo 24:3), bilumbu ya nsuka (2 Timoteo 3:1)","Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",scriptures written out,text,False, , , ,"Kuvanda ya Kristu, Nsuka ya ngidika ya bima (Matayo 24:3), bilumbu ya nsuka (2 Timoteo 3:1)", ,"Kilumbu ya Kuyiza ya Kristu, Nsukulu ya Nkabu ya Mambu (Matayo 24:3), bilumbu ya nsuka (2 Timote 3:1)","Kumonikana kwa Kristu, Nsuka ya nzunguzungu ya zintu (Matayo 24:3), malumbu ya nsuka (2 Timote 3:1)", ,False
+time_of_end2,Bilumbu ya nsuka,Last days, ,text,False, , , ,Bilumbu ya nsuka, ,Bilumbu ya nsuka,Malumbu ya nsuka, ,False
+suryavarman2,Ntotila Suryavarman II tungaka Angkor Wat 1113-1150,King Suryavarman II builds Angkor Wat 1113-1150, ,text,False, , , ,Ntotila Suryavarman II tungaka Nzo ya Angkor 1113-1150, ,Nfumu Suryavarman II me tunga Angkor Wat 1113-1150,Ntinu Suriavarmane II watonga Angkore Vate 1113-1150, ,False
+notre-dame,Notre-Dame de Paris tungamaka 1163-1260,Notre-Dame de Paris built 1163-1260, ,text,False, , , ,Nzo-Nkanda ya nene ya Paris tungamaka na mvu 1163-1260, ,Notre-Dame de Paris me tungwa 1163-1260,Notre-Dame de Paris yatongwa 1163-1260, ,False
+babel,Bo tungaka Nzo-Zulu ya Babele,Tower of Babel built, ,text,False, , , ,Bo tungaka Nzo-Zulu ya Babele, ,Nzo ya Ngangu ya Babele me tungwa,Nta ya Babele yatongwa, ,False
+affliction1,Mpasi ya bamvula 400,400-year affliction,Acts 7:6,text,False, , , ,400 ya mvula ya mpasi, ,Mvu 400 ya mpasi,Nlongobidilu ya mibu 400, ,False
+Lots_wife,Nkento ya Loti,Lot’s wife, ,text,False, , , ,Nkento ya Loti, ,Nkento ya Lote,Nkento wa Lote, ,False
+Lots_daughters,Bana-bankento ya Loti,Daughters of Lot, ,text,False, , , ,Bana-bankento ya Loti, ,Bana ya bankento ya Lote,Bana bankento ba Lote, ,False
+Moab,Moabi (mwana ya nkento ya mbuta),Moab (older daughter),Genesis 19:37,text,False, , , ,Moabi (mwana ya nkento ya mbuta), ,Moabi (mwana ya nkento ya nene),Moabo (mwana nkento ya ntete), ,False
+rosetta,Ditadi ya Rosetta 196 N.T.B.,Rosetta stone 196 B.C.E., ,text,False, , , ,Ditadi ya Rosetta 196 N.T.B., ,Dibanga ya Roseta 196 L.K.,Libwe ya Rozeta 196 B.C.E., ,False
+Herodotus,"Hérodote pene-pene ya 484–425 N.T.B., sonikaka Histoire","Herodotus c. 484–425 B.C.E., writes The Histories",Father of History,text,False, , , ,"Hérodote c. 484 – n. 425 N.T.B., mukanda mosi ( The Histories ) sonikaka .","Геродот c. 484 – c. 425 м.э.ч., «Тарихтер» деп жазат","Herodotusi c. 484 – c. 425 L.K., me sonisa The Histories","Herodoto c. 484 – c. 425 B.C.E., wayandika Zinzambu", ,False
+Aristotle,Aristote 384 – 322 N.T.B.,Aristotle 384 – 322 B.C.E.,"The First Teacher, The Philosopher",text,False, , , ,Aristote 384 – 322 N.T.B.,Аристотель 384 – 322 м.э.ч.,Aristoteli 384 – 322 L.K.,Aristotele 384 – 322 B.C.E., ,False
+Ptolemy,Ptolémée pene-pene ya 100 – pene-pene ya 170 T.B.,Ptolemy c. 100 – c. 170 C.E., ,text,False, , , ,Ptolémée mvu 100 – mvu 100. 170 T.K.,Птолемей c 100 – c. 170 б.э.ч.,Ptolemi c. 100 – c. 170 N.K.,Ptolome c. 100 – c. 170 C.E., ,False
+Pythagoras,Pythagore pene-pene ya 570 – pene-pene ya 495 N.T.B.,Pythagoras c. 570 – c. 495 B.C.E., ,text,False, , , ,Pitagore c. 570 – n. 495 N.T.B.,Пифагор c. 570 – c. 495 м.э.ч.,Pythagoras c. 570 – c. 495 L.K.,Pitagorasi c. 570 – c. 495 B.C.E., ,False
+Plato,Platon pene-pene ya 427 – pene-pene ya 348 N.T.B.,Plato c. 427 – c. 348 B.C.E., ,text,False, , , ,Platon c. 427 – n. 348 N.T.B.,Платон c. 427 – c. 348 м.э.ч.,Plato c. 427 – c. 348 L.K.,Platone c. 427 – c. 348 B.C.E., ,False
+Socrates,Socrate pene-pene ya 470 – pene-pene ya 399 N.T.B.,Socrates c. 470 – c. 399 B.C.E., ,text,False, , , ,Socrate c. 470 – n. 399 N.T.B.,Сократ c. 470 – c. 399 м.э.ч.,Sokrate c. 470 – c. 399 L.K.,Sokrate c. 470 – c. 399 B.C.E., ,False
+Josephus,Yozefo pene-pene ya 37 – pene-pene ya 100 T.B.,Josephus c. 37 – c. 100 C.E., ,text,False, , , ,Yozefo c. 37 – n. 100 T.K.,Иосиф Флавий c. 37 – c. 100 б.э.ч.,Josefu c. 37 – c. 100 N.K.,Yosefo c. 37 – c. 100 C.E., ,False
+Cicero,Cicéron 106–43 N.T.B.,Cicero 106–43 BC,"influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",text,False, , , ,Cicéron 106–43 N.T.B.,Цицерон 106–43 м.э.ч.,Sisero 106–43 L.K.,Sisero 106–43 B.C.E., ,False
+lachish_letters,Mikanda ya Lakishi pene-pene ya 590 N.T.B.,Lachish letters c. 590 B.C.E., ,text,False, , , ,Mikanda ya Lakisi c. 590 N.T.B.,Лахиш каттары c. 590 б.э.ч.,Mikanda ya Lakisi c. 590 L.K.,Makanda ya Lakishi c. 590 B.C.E., ,False
+lachish_reliefs,Bifwanisu ya Lakishi pene-pene ya 681 N.T.B.,Lachish reliefs c. 681 B.C.E., ,text,False, , , ,Bifwanisu ya Lakisi c. 681 N.T.B.,Лахиш рельефтери c. 681 б.э.ч.,Biteki ya Lakisi c. 681 L.K.,Bikuvikuvi bia Lakishi c. 681 B.C.E., ,False
+mesha_stele,Ditadi ya Mesha (ditadi ya Moabi) pene-pene ya 840 N.T.B.,Mesha Stele (Moabite stone) c. 840 B.C.E.,w25/12 study article 50 paragraph 6,text,False, , , ,Ditadi ya Mesha (ditadi ya Moabi) c. 840 N.T.B.,Меша стеласы (Моаб ташы) c. 840 б.э.ч.,Dibanga ya Mesha (dibanga ya Moabi) c. 840 L.K.,Libwe kia Mesha (libwe kia Moabo) c. 840 B.C.E., ,False
+gilgamesh,Gilgamesh ti Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,text,False, , , ,Gilgamesh na Aga,Гильгамеш жана Ага 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgameshi ye Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Giligameshi na Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,False
+epic_gilgamesh,Nsangu ya Gilgamesh (Sîn-lēqi-unninni),Epic of Gilgamesh (Sîn-lēqi-unninni), ,text,False, , , ,Nsangu ya Gilgamesh (Sîn-Leqi-Unninni),Гильгамеш тууралуу эпос (Син-лики-унининни),Risasi ya Gilgameshi (Sîn-lēqi-unninni),Nkanda ya Giligameshi (Sîn-lēqi-unninni), ,False
+gregorian,Manaka ya Grégoire 1582,Gregorian calendar 1582, ,text,False, , , ,Kalandrie ya Gregoire 1582,Григориан календары 1582,Kalenda ya Gregori 1582,Kalandele ya Gregoriye 1582, ,False
+shang-dynasty,pene-pene ya 1600-1046 N.T.B.,c. 1600-1046 B.C.E., ,text,False, , , ,c. 1600-1046 N.T.B.,c. 1600-1046 м.э.ч.,c. 1600-1046 L.K.,c. 1600-1046 B.C.E., ,False
+western-zhou,pene-pene ya 1046-771 N.T.B.,c. 1046-771 B.C.E., ,text,False, , , ,c. 1046-771 N.T.B.,c. 1046-771 м.э.ч.,c. 1046-771 L.K.,c. 1046-771 B.C.E., ,False
+qin-dynasty,Qin 221-207 N.T.B.,Qin 221-207 B.C.E., ,text,False, , , ,Qin 221-207 N.T.B.,Цин 221-207 м.э.ч.,Tsin 221-207 L.K.,Qin 221-207 B.C.E., ,False
+western-han,207 N.T.B. – 9 T.B.,207 BC – 9 CE, ,text,False, , , ,207 N.T.B. – 9 T.B.,207 м.э.ч. – 9 б.э.ч.,207 L.K. – 9 N.K.,207 B.C.E. – 9 C.E., ,False
+three-kingdoms,Bimfumu tatu 220-280 T.B.,Three kingdoms 220-280 C.E., ,text,False, , , ,Bimfumu tatu 220-280 T.B.,Үч мамлекет 220-280 б.э.ч.,Bintwadi bisatu 220-280 T.K.,Mafumu matatu 220-280 C.E., ,False
+sixteen-kingdoms,Bimfumu kumi na sambanu 304-439 T.B.,Sixteen kingdoms 304-439 C.E., ,text,False, , , ,Bimfumu kumi na sambanu 304-439 T.B.,Он алты мамлекет 304-439 б.э.ч.,Bintwadi kumi ye mosi 304-439 T.K.,Mafumu kumi na motoba 304-439 C.E., ,False
 tang-dynasty2,"618-690, 705-907","618-690, 705-907", ,text,False, , , , , ,"618-690, 705-907","618-690, 705-907", ,False
 wu-zhou,690-705 Wu Zhou,690-705 Wu Zhou, ,text,False, , , ,690-705,690-705 У Чжоу,690-705 Wu Zhou,690-705 Wu Zhou, ,False
 tang-dynasty1_c,Tang,Tang, ,text,False, , , , ,Тан,Tang,Tang, ,False
-gonghe,Gonghe Regency 841-828 KK,Gonghe Regency 841-828 B.C.E., ,text,False, , , ,Kimfumu ya Gonghe 841-828 N.T.B.,Гунхэ регенттиги 841-828 м.э.ч.,Luyalu lwa Gonghe 841-828 K.K.,Luyantelu lwa Gonghe 841-828 B.C.E., ,False
-Ashoka,Ashoka (c. 304-232 KK) inakuza Ubuddha,Ashoka (c. 304-232 B.C.E.) promotes Buddhism, ,text,False, , , ,Ashoka (pene-pene ya mvu 304-232 N.T.B.) vandaka kusyamisa dibundu ya Buda .,Ашока (c. 304-232 м.э.ч.) буддизмди жайылтат,Ashoka (c. 304-232 K.K.) nsamuni a Budismu,Ashoka (c. 304-232 B.C.E.) watangisa Budisme, ,False
-siloam-tunnel,Hezekia hupanua handaki ya Siloam,Hezekiah extends Siloam tunnel,c. 742-732 BC,text,False, , , ,Ezekiasi me yidika nzila ya Siloami,Езекия Силоам туннелин кеңейтет,Hezekia wayanisa nsadilu ya Siloamu,Hezekiya wakumba Nzila ya Siloame, ,False
-Angloamerica2,"Anglo-American inaonyeshwa na miguu ya chuma iliyochanganywa na udongo katika unabii katika Danieli 2:33, 41-43","The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43", ,text,False, , , ,"Anglo-Américain kele kifwani ya makulu ya kibende ya kuvukisa ti ntoto ya tuma na mbikudulu yina kele na Daniele 2:33, 41-43 .","Англо-америкалыктар Даниил 2:33, 41-43-төгү пайгамбарчылыкта темир менен чопонун аралашмасынан турган буттар менен символдоштурулган","Nsi ya Anglo-American i bafwani kiama ye kimpokolo mu mbiku ya Daniele 2:33, 41-43","Anglo-Amerike yimoniswa na makulu ya bilanga ya simbi ya bokamana na nkasa mu bunabuni bia Daniele 2:33, 41-43", ,False
-Manetho,Manetho anaandika aegyptiaca,Manetho writes Aegyptiaca, ,text,False, , , ,Manetho sonikaka mukanda Égypte .,Манетон «Aegyptiaca» деп жазат,Manetho wasoneka Aegyptiaca,Maneto wayandika Egiptiaka, ,False
-destruction_babylon,"Uharibifu wa Babeli Mkuu (Ufunuo 17: 3, 15-18; 18: 9, 10)","Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",beginning of great tribulation (GT),text,False, , , ,"Lufwa ya Babilone ya Nene ( Kusonga 17:3, 15-18; 18:9, 10 )","Улуу Вавилондун кыйраты (Аян 17:3, 15-18; 18:9, 10)","Nsuka ya Babulon wa Nene (Lusengeso 17:3, 15-18; 18:9, 10)","Kubungiswa kwa Babilone Monene (Luyaluzwa 17:3, 15-18; 18:9, 10)", ,False
-peace_security, ,"“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","one possibility, see Questions from Readers",text,False, , , ,"“Ngemba mpi lutaninu!” ( 1 Tesalonika 5:3 , yai kele mutindu mosi ya mambu yina lenda salama, QfR 26/2, 25/11)","«Тынчтык жана коопсуздук!» (1 Тесалоникалыктарга 5:3, бул бир мүмкүнчүлүк, QfR 26/2, 25/11)","“Mfulu ye luvuvamu!” (1 Tesalonika 5:3, eyayi i mpila mosi, QfR 26/2, 25/11)","""Kimia na nkembo!"" (1 Tesalonikeni 5:3, eki kisika kimosi, MkSumbi 26/2, 25/11)", ,False
-gog_of_magog,"Shambulio la GOG ya Magog (Ezekieli 38: 1, 2, 9-12, 18-23)","Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",end of GT,text,False, , , ,"Kunwanisa ya Gogi ya Magogi ( Ezekiele 38:1, 2, 9-12, 18-23 )","Гог жана Магогдун кол салуусу (Езекиел 38:1, 2, 9-12, 18-23)","Mvita ya Gogo wa Magogo (Ezekiele 38:1, 2, 9-12, 18-23)","Disoswa kwa Gogo wa Magogo (Ezekiele 38:1, 2, 9-12, 18-23)", ,False
-sheep_goat,"Wakazi wa Dunia wanahukumiwa, wakitenganisha kondoo na mbuzi (Mathayo 25: 31-33)","Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",end of GT,text,False, , , ,"Bantu yina kezingaka na ntoto kesambisama, bo kekabulaka mameme ti bankombo (Matayo 25:31-33)","Жер жүзүндөгүлөр соттолот, койлор жана эчкилер бөлүнөт (Матай 25:31-33)","Bantu ba nza batulwa mfundu, kubakulana mameme ye nzenze (Matayo 25:31-33)","Bafidi ba ntoto bayambulwa, kuyabana bandumba na bameme (Matayo 25:31-33)", ,False
-anointed,Kukusanya kwa Watawala wa Ufalme (Mathayo 24:31; 1 Wakorintho 15: 50-53; 1 Wathesalonike 4: 15-17),Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),end of GT,text,False, , , ,Lukutakanu ya bamfumu ya Kimfumu (Matayo 24:31; 1 Korinto 15:50-53; 1 Tesalonika 4:15-17),Падышалыктын башчылары чогултулат (Матай 24:31; 1 Корунттуктарга 15:50-53; 1 Тесалоникалыктарга 4:15-17),Kuvakana kwa baluyalu ba Kintinu (Matayo 24:31; 1 Korinto 15:50-53; 1 Tesalonika 4:15-17),Kukutanisa bantuni ba Kimfumu (Matayo 24:31; 1 Bakorinto 15:50-53; 1 Tesalonikeni 4:15-17), ,False
-armageddon,"Vita ya Amagedoni (Ufunuo 16:14, 16; Isaya 13: 9; 2 Petro 3:12)","Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",end of system of things,text,False, , , ,"Mvita ya Armagedoni ( Kusonga 16:14, 16; Yezaya 13:9; 2 Piere 3:12 )","Армагеддон согушу (Аян 16:14, 16; Исаия 13:9; 2 Петир 3:12)","Mvita ya Armagedon (Lusengeso 16:14, 16; Yesaya 13:9; 2 Petelo 3:12)","Bitumba bia Aramagedoni (Luyaluzwa 16:14, 16; Ezaya 13:9; 2 Petelo 3:12)", ,False
-millennium,"Ufalme wa Mungu unaanza utawala wake wa miaka 1000 (Ufunuo 5: 9, 10; 20: 4, 6)","God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)", ,text,False, , , ,"Kimfumu ya Nzambi ke yantika luyalu na yo ya bamvula 1000 ( Kusonga 5:9, 10; 20:4, 6 )","Кудуретинин Падышалыгы 1000 жылдык бийлигин баштайт (Аян 5:9, 10; 20:4, 6)","Kintinu kia Nzambi kiantikidi luyalu lwau lwa mazunda mia mvu (Lusengeso 5:9, 10; 20:4, 6)","Kimfumu kia Nzambi kyantangika lutandu lwa mibu 1000 (Luyaluzwa 5:9, 10; 20:4, 6)", ,False
-great_crowd,"Umati mkubwa unanusurika Armageddon (Ufunuo 7: 9, 14; Zaburi 37: 9-11)","A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)", ,text,False, , , ,"Kibuka ya nene taguluka na Armagedoni ( Kusonga 7:9, 14; Nkunga 37:9-11 )","Чоң топ Армагеддондон аман калат (Аян 7:9, 14; Забур 37:9-11)","Mvungi wa nene uvulukidi Armagedon (Lusengeso 7:9, 14; Nkunga 37:9-11)","Batu bingi babikidi Aramagedoni (Luyaluzwa 7:9, 14; Nkumbu 37:9-11)", ,False
-world_population,Idadi ya watu ulimwenguni katika mabilioni katika miaka 2000 iliyopita,World population in billions in the last 2000 years, ,text,False, , , ,Ntalu ya bantu na ntoto ya mvimba na bamiliare na bamvula 2000 ya mekatuka kuluta,Акыркы 2000 жылдагы дүйнө калкы миңдеген менен,Nkotolo ya bantu ba nza mu mazunda ya mvu mivwandidi mfulu miatangu miviokele,Nkambu ya batu na zia bilioni na mibu ya nsuka 2000, ,False
-khmer_empire_c,Dola ya Khmer - Kipindi cha Angkor,Khmer Empire - Angkor period, ,text,False, , , ,Kimfumu ya Khmer - ntangu ya Angkor,Кхмер империясы - Ангор доору,Kintinu kia Khmer - Mpanu ya Angkor,Kimfumu kia Kmere – Ntangu ya Angkore, ,False
-holy_roman_empire_c,Milki Takatifu ya Roma - inayojulikana kama Dola Takatifu ya Roma ya Taifa la Ujerumani baada ya 1512,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512, ,text,False, , , ,Kimfumu ya Santu ya Roma – me zabana na zina ya Kimfumu ya Santu ya Roma ya Dikanda ya Allemagne na nima ya mvu 1512 .,Ыйык Рим империясы – 1512-жылдан кийин Германия улутунун Ыйык Рим империясы деп аталган,Kintinu kia Roma kia Kusweki – kiyikilwanga vo Kintinu kia Roma kia Kusweki kia Nsi ya Alemanha kunima ya 1512,Kimfumu kia Roma kia Yela – Kibingwa nzila Kimfumu kia Roma kia Yela kia Nzuzi ya Alémanya nsima ya 1512, ,False
-mongol_empire,Dola ya Mongol 1206 - 1294 C.E.,Mongol Empire 1206 – 1294, ,text,False, , , ,Kimfumu ya Mongol 1206 – 1294,Монгол империясы 1206 – 1294,Kintinu kia Mongol 1206 – 1294,Kimfumu kia Mongole 1206 – 1294, ,False
-maya_classic_c,Ustaarabu wa Maya - Kipindi cha kawaida,Maya civilization – Classic period, ,text,False, , , ,Sivilizasio ya Maya – Nsungi ya ntama,Мая цивилизациясы – Классикалык доор,Nisi ya Maya – Mpanu ya Ntete,Busiku bia Maya – Ntangu ya Kelasike, ,False
-maya_postclassic_c,Ustaarabu wa Maya - kipindi cha Postclassic,Maya civilization – Postclassic period, ,text,False, , , ,Sivilizasio ya Maya – Nsungi ya nima ya ntangu ya ntama,Мая цивилизациясы – Постклассикалык доор,Nisi ya Maya – Mpanu ya Kulanda,Busiku bia Maya – Ntangu ya Postelasike, ,False
-Teotihuacan,"Mji mkubwa zaidi katika Amerika, piramidi huunda c. 200 C.E.","Largest city in the Americas, pyramids built c. 200 C.E.", ,text,False, , , ,"Mbanza ya kuluta nene na Amerika, bapiramide ke tungaka c. 200 T.B.","Америкадагы эң ири шаар, пирамидалар c. 200 б.э.ч. курулган","Mbanza yandwelo yandamba muna Amerca, bzimbe dianzunga c. 200 T.K.","Mbanza ya monene ya Amerika, zipilimidi ziatongwa c. 200 C.E.", ,False
-Dionysius_Exiguus,"Dionysius Exiguus, mvumbuzi wa Anno Domini","Dionysius Exiguus, inventor of Anno Domini", ,text,False, , , ,"Dionysius Exiguus, muntu yina salaka mukanda Anno Domini .","Дионисий Экзигуус, Anno Domini системасынын ойлоп тапкычы","Dionysius Exiguus, nsoniki a Anno Domini","Diyonisio Exiguus, mfundisi ya Anno Domini", ,False
+gonghe,Kimfumu ya Gonghe 841-828 N.T.B.,Gonghe Regency 841-828 B.C.E., ,text,False, , , ,Kimfumu ya Gonghe 841-828 N.T.B.,Гунхэ регенттиги 841-828 м.э.ч.,Luyalu lwa Gonghe 841-828 K.K.,Luyantelu lwa Gonghe 841-828 B.C.E., ,False
+Ashoka,Ashoka (pene-pene ya 304-232 N.T.B.) ke syamisa dibundu ya Buda,Ashoka (c. 304-232 B.C.E.) promotes Buddhism, ,text,False, , , ,Ashoka (pene-pene ya mvu 304-232 N.T.B.) vandaka kusyamisa dibundu ya Buda .,Ашока (c. 304-232 м.э.ч.) буддизмди жайылтат,Ashoka (c. 304-232 K.K.) nsamuni a Budismu,Ashoka (c. 304-232 B.C.E.) watangisa Budisme, ,False
+siloam-tunnel,Ezekiasi me yidika nzila ya Siloami,Hezekiah extends Siloam tunnel,c. 742-732 BC,text,False, , , ,Ezekiasi me yidika nzila ya Siloami,Езекия Силоам туннелин кеңейтет,Hezekia wayanisa nsadilu ya Siloamu,Hezekiya wakumba Nzila ya Siloame, ,False
+Angloamerica2,"Ngolo ya Nsi-Ntoto ya Mvimba ya Anglo-Amerika ke monisama na makulu ya kibende ya kuvukisa ti ntoto ya tuma na mbikudulu ya Daniele 2:33, 41-43","The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43", ,text,False, , , ,"Anglo-Américain kele kifwani ya makulu ya kibende ya kuvukisa ti ntoto ya tuma na mbikudulu yina kele na Daniele 2:33, 41-43 .","Англо-америкалыктар Даниил 2:33, 41-43-төгү пайгамбарчылыкта темир менен чопонун аралашмасынан турган буттар менен символдоштурулган","Nsi ya Anglo-American i bafwani kiama ye kimpokolo mu mbiku ya Daniele 2:33, 41-43","Anglo-Amerike yimoniswa na makulu ya bilanga ya simbi ya bokamana na nkasa mu bunabuni bia Daniele 2:33, 41-43", ,False
+Manetho,Manetho sonikaka Aegyptiaca,Manetho writes Aegyptiaca, ,text,False, , , ,Manetho sonikaka mukanda Égypte .,Манетон «Aegyptiaca» деп жазат,Manetho wasoneka Aegyptiaca,Maneto wayandika Egiptiaka, ,False
+destruction_babylon,"Lufwa ya Babilone ya Nene (Kusonga 17:3, 15-18; 18:9, 10)","Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",beginning of great tribulation (GT),text,False, , , ,"Lufwa ya Babilone ya Nene ( Kusonga 17:3, 15-18; 18:9, 10 )","Улуу Вавилондун кыйраты (Аян 17:3, 15-18; 18:9, 10)","Nsuka ya Babulon wa Nene (Lusengeso 17:3, 15-18; 18:9, 10)","Kubungiswa kwa Babilone Monene (Luyaluzwa 17:3, 15-18; 18:9, 10)", ,False
+peace_security,"“Ngemba mpi lutaninu!” (1 Batesalonika 5:3, yai kele mutindu mosi ya mambu yina lenda salama, QfR 26/2, 25/11)","“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","one possibility, see Questions from Readers",text,False, , , ,"“Ngemba mpi lutaninu!” ( 1 Tesalonika 5:3 , yai kele mutindu mosi ya mambu yina lenda salama, QfR 26/2, 25/11)","«Тынчтык жана коопсуздук!» (1 Тесалоникалыктарга 5:3, бул бир мүмкүнчүлүк, QfR 26/2, 25/11)","“Mfulu ye luvuvamu!” (1 Tesalonika 5:3, eyayi i mpila mosi, QfR 26/2, 25/11)","""Kimia na nkembo!"" (1 Tesalonikeni 5:3, eki kisika kimosi, MkSumbi 26/2, 25/11)", ,False
+gog_of_magog,"Kunwanisa ya Gogi ya Magogi (Ezekiele 38:1, 2, 9-12, 18-23)","Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",end of GT,text,False, , , ,"Kunwanisa ya Gogi ya Magogi ( Ezekiele 38:1, 2, 9-12, 18-23 )","Гог жана Магогдун кол салуусу (Езекиел 38:1, 2, 9-12, 18-23)","Mvita ya Gogo wa Magogo (Ezekiele 38:1, 2, 9-12, 18-23)","Disoswa kwa Gogo wa Magogo (Ezekiele 38:1, 2, 9-12, 18-23)", ,False
+sheep_goat,"Bantu yina ke zingaka na ntoto ke sambisama, bo ke kabulaka mameme ti bankombo (Matayo 25:31-33)","Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",end of GT,text,False, , , ,"Bantu yina kezingaka na ntoto kesambisama, bo kekabulaka mameme ti bankombo (Matayo 25:31-33)","Жер жүзүндөгүлөр соттолот, койлор жана эчкилер бөлүнөт (Матай 25:31-33)","Bantu ba nza batulwa mfundu, kubakulana mameme ye nzenze (Matayo 25:31-33)","Bafidi ba ntoto bayambulwa, kuyabana bandumba na bameme (Matayo 25:31-33)", ,False
+anointed,Lukutakanu ya bamfumu ya Kimfumu (Matayo 24:31; 1 Bakorinto 15:50-53; 1 Batesalonika 4:15-17),Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),end of GT,text,False, , , ,Lukutakanu ya bamfumu ya Kimfumu (Matayo 24:31; 1 Korinto 15:50-53; 1 Tesalonika 4:15-17),Падышалыктын башчылары чогултулат (Матай 24:31; 1 Корунттуктарга 15:50-53; 1 Тесалоникалыктарга 4:15-17),Kuvakana kwa baluyalu ba Kintinu (Matayo 24:31; 1 Korinto 15:50-53; 1 Tesalonika 4:15-17),Kukutanisa bantuni ba Kimfumu (Matayo 24:31; 1 Bakorinto 15:50-53; 1 Tesalonikeni 4:15-17), ,False
+armageddon,"Mvita ya Armagedoni (Kusonga 16:14, 16; Yezaya 13:9; 2 Piere 3:12)","Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",end of system of things,text,False, , , ,"Mvita ya Armagedoni ( Kusonga 16:14, 16; Yezaya 13:9; 2 Piere 3:12 )","Армагеддон согушу (Аян 16:14, 16; Исаия 13:9; 2 Петир 3:12)","Mvita ya Armagedon (Lusengeso 16:14, 16; Yesaya 13:9; 2 Petelo 3:12)","Bitumba bia Aramagedoni (Luyaluzwa 16:14, 16; Ezaya 13:9; 2 Petelo 3:12)", ,False
+millennium,"Kimfumu ya Nzambi ke yantika luyalu na yo ya bamvula 1000 (Kusonga 5:9, 10; 20:4, 6)","God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)", ,text,False, , , ,"Kimfumu ya Nzambi ke yantika luyalu na yo ya bamvula 1000 ( Kusonga 5:9, 10; 20:4, 6 )","Кудуретинин Падышалыгы 1000 жылдык бийлигин баштайт (Аян 5:9, 10; 20:4, 6)","Kintinu kia Nzambi kiantikidi luyalu lwau lwa mazunda mia mvu (Lusengeso 5:9, 10; 20:4, 6)","Kimfumu kia Nzambi kyantangika lutandu lwa mibu 1000 (Luyaluzwa 5:9, 10; 20:4, 6)", ,False
+great_crowd,"Kibuka ya nene me guluka na Armagedoni (Kusonga 7:9, 14; Bankunga 37:9-11)","A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)", ,text,False, , , ,"Kibuka ya nene taguluka na Armagedoni ( Kusonga 7:9, 14; Nkunga 37:9-11 )","Чоң топ Армагеддондон аман калат (Аян 7:9, 14; Забур 37:9-11)","Mvungi wa nene uvulukidi Armagedon (Lusengeso 7:9, 14; Nkunga 37:9-11)","Batu bingi babikidi Aramagedoni (Luyaluzwa 7:9, 14; Nkumbu 37:9-11)", ,False
+world_population,Ntalu ya bantu na ntoto ya mvimba na bamiliare na bamvula 2000 ya me katuka kuluta,World population in billions in the last 2000 years, ,text,False, , , ,Ntalu ya bantu na ntoto ya mvimba na bamiliare na bamvula 2000 ya mekatuka kuluta,Акыркы 2000 жылдагы дүйнө калкы миңдеген менен,Nkotolo ya bantu ba nza mu mazunda ya mvu mivwandidi mfulu miatangu miviokele,Nkambu ya batu na zia bilioni na mibu ya nsuka 2000, ,False
+khmer_empire_c,Kimfumu ya Khmer – Nsungi ya Angkor,Khmer Empire - Angkor period, ,text,False, , , ,Kimfumu ya Khmer - ntangu ya Angkor,Кхмер империясы - Ангор доору,Kintinu kia Khmer - Mpanu ya Angkor,Kimfumu kia Kmere – Ntangu ya Angkore, ,False
+holy_roman_empire_c,Kimfumu ya Santu ya Roma – me zabana na zina ya Kimfumu ya Santu ya Roma ya Dikanda ya Allemagne na nima ya 1512,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512, ,text,False, , , ,Kimfumu ya Santu ya Roma – me zabana na zina ya Kimfumu ya Santu ya Roma ya Dikanda ya Allemagne na nima ya mvu 1512 .,Ыйык Рим империясы – 1512-жылдан кийин Германия улутунун Ыйык Рим империясы деп аталган,Kintinu kia Roma kia Kusweki – kiyikilwanga vo Kintinu kia Roma kia Kusweki kia Nsi ya Alemanha kunima ya 1512,Kimfumu kia Roma kia Yela – Kibingwa nzila Kimfumu kia Roma kia Yela kia Nzuzi ya Alémanya nsima ya 1512, ,False
+mongol_empire,Kimfumu ya Mongol 1206 – 1294,Mongol Empire 1206 – 1294, ,text,False, , , ,Kimfumu ya Mongol 1206 – 1294,Монгол империясы 1206 – 1294,Kintinu kia Mongol 1206 – 1294,Kimfumu kia Mongole 1206 – 1294, ,False
+maya_classic_c,Sivilizasio ya Maya – Nsungi ya ntama,Maya civilization – Classic period, ,text,False, , , ,Sivilizasio ya Maya – Nsungi ya ntama,Мая цивилизациясы – Классикалык доор,Nisi ya Maya – Mpanu ya Ntete,Busiku bia Maya – Ntangu ya Kelasike, ,False
+maya_postclassic_c,Sivilizasio ya Maya – Nsungi ya nima ya ntangu ya ntama,Maya civilization – Postclassic period, ,text,False, , , ,Sivilizasio ya Maya – Nsungi ya nima ya ntangu ya ntama,Мая цивилизациясы – Постклассикалык доор,Nisi ya Maya – Mpanu ya Kulanda,Busiku bia Maya – Ntangu ya Postelasike, ,False
+Teotihuacan,"Mbanza ya kuluta nene na Amerika, bapiramide tungamaka pene-pene ya 200 T.B.","Largest city in the Americas, pyramids built c. 200 C.E.", ,text,False, , , ,"Mbanza ya kuluta nene na Amerika, bapiramide ke tungaka c. 200 T.B.","Америкадагы эң ири шаар, пирамидалар c. 200 б.э.ч. курулган","Mbanza yandwelo yandamba muna Amerca, bzimbe dianzunga c. 200 T.K.","Mbanza ya monene ya Amerika, zipilimidi ziatongwa c. 200 C.E.", ,False
+Dionysius_Exiguus,"Dionysius Exiguus, muntu yina salaka Anno Domini","Dionysius Exiguus, inventor of Anno Domini", ,text,False, , , ,"Dionysius Exiguus, muntu yina salaka mukanda Anno Domini .","Дионисий Экзигуус, Anno Domini системасынын ойлоп тапкычы","Dionysius Exiguus, nsoniki a Anno Domini","Diyonisio Exiguus, mfundisi ya Anno Domini", ,False
 Umayyad_c,Umayyad,Umayyad, ,text,False, , , ,Omeyyade,Умайяд,Umayyad,Oumayade, ,False
-ur3,Nasaba ya Ur III 𒋀𒀕𒆠,Ur III Dynasty 𒋀𒀕𒆠, ,text,False, , , ,Kimfumu ya Ur III 𒋀𒀕𒆠,Ур III династиясы 𒋀𒀕𒆠,Dinastia ya Ur III 𒋀𒀕𒆠,Diyunasiti ya Ur III 𒋀𒀕𒆠, ,False
+ur3,Kimfumu ya Ur III 𒋀𒀕𒆠,Ur III Dynasty 𒋀𒀕𒆠, ,text,False, , , ,Kimfumu ya Ur III 𒋀𒀕𒆠,Ур III династиясы 𒋀𒀕𒆠,Dinastia ya Ur III 𒋀𒀕𒆠,Diyunasiti ya Ur III 𒋀𒀕𒆠, ,False
 hammurabi,Hammurabi 𒄩𒄠𒈬𒊏𒁉,Hammurabi 𒄩𒄠𒈬𒊏𒁉, ,text,False, , , ,Hammurabi,Хаммурапи 𒄩𒄠𒈬𒊏𒁉,Hammurabi 𒄩𒄠𒈬𒊏𒁉,Hamurabi 𒄩𒄠𒈬𒊏𒁉, ,False
-Al-Khwarizmi,Al-Khwarizmi anaandika al-Jabr (algebra),al-Khwarizmi writes Al-Jabr (Algebra), ,text,False, , , ,Al-Khwarizmi sonikaka Al-Jabr (Algèbre) .,аль-Хорезми «Ал-Жабр» (Алгебра) деп жазат,al-Khwarizmi wasoneka Al-Jabr (Algebra),Al-Quarismi wayandika Al-Jabr (Aljebra), ,False
-al-azhar,Chuo Kikuu cha Al-Azhar kimeanzishwa huko Cairo,Al-Azhar University established in Cairo, ,text,False, , , ,Nzo-nkanda ya nene ya Al-Azhar me salama na Caire .,Каирда Аль-Азхар университети негизделет,Nzo ya Elongi ya Al-Azhar yatungwa muna Cairo,Sukulu ya Monene ya Al-Azhari yatongwa na Kairu, ,False
-Ibn-Sina,Ibn Sina au Avicenna,Ibn Sina or Avicenna, ,text,False, , , ,Ibn Sina to Avicene,Ибн Сина же Авиценна,Ibn Sina to Avicenna,Ibini Sina olo Avicene, ,False
-life-expectancy,Matarajio ya maisha miaka 75,Life expectancy 75 years, ,text,False, , , ,Bamvula 75 ya luzingu,Aintza itxaropen 75 urte,Luyantiku lwa luzingu lwa mvu 75,Mibu ya moyo mibu 75, ,False
-430years_c,"Miaka 430: Kutoka 12:41, Wagalatia 3:17","430 years: Exodus 12:41, Galatians 3:17",2024-12-24,text,False, , , ,"Bamvula 430: Kubasika 12:41, Bagalatia 3:17 .","430 urte: Irteera 12:41, Galatiar 3:17","Mvu 430: Luvaikilu 12:41, Galatia 3:17","Mibu 430: Exode 12:41, Balagalatia 3:17", ,False
-maya_calendar,"Mahesabu ya mwanzo wa kalenda ya Maya Agosti 11, 3114 B.C.E.","Calculated beginning of Maya calendar August 11, 3114 B.C.E.",2024-12-25,text,False, , , ,"Bo tangaka luyantiku ya manaka ya Maya na Augusti 11, 3114 N.T.B.",Maya egutegiaren hasiera kalkulatua K.a. 3114ko abuztuaren 11,"Luyantiku lwa kalandario ya Maya lwabadikilu August 11, 3114 K.K.","Ntangwa ya ntangidi ya kalandele ya Maya Outi 11, 3114 B.C.E.", ,False
-xia-dynasty2,c. 2070 - c. 1600 KK; ERA ilitaja kwanza wakati wa kipindi cha magharibi cha Zhou,c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period,2025-01-02,text,False, , , ,c. 2070 – n. 1600 N.T.B. Era yina bo tubilaka ntete na nsungi ya Zhou ya Westi .,K.a. 2070 inguru – K.a. 1600 inguru; Aroa lehen aldiz aipatua Mendebaldeko Zhou aroan,c. 2070 – c. 1600 K.K.; Mpanu yatukila ntete mu luyalu lwa Western Zhou,c. 2070 – c. 1600 B.C.E.; Ntangu yatangwa mbala ya ntete na ntangu ya Zuo ya Ouesite, ,False
-xia-dynasty2_c,Nasaba ya Xia nchini China,Xia dynasty in China, ,text,False, , , ,Kimfumu ya Xia na Chine,Txinako Xia dinastia,Dinastia ya Xia muna China,Diyunasiti ya Xia na Shina, ,False
-tres_zapotes,"Septemba 3, 32 B.C.E.","September 3rd, 32 B.C.E.",2024-12-31,text,False, , , ,"Kina kia 3 kia ngonde a Setemba, mvu wa 32 N.T.B.",K.a. 32ko irailaren 3a,"September 3, 32 K.K.","Nkangula 3, 32 B.C.E.", ,False
-joseph_jacob_reunited,Joseph na Jacob waliungana tena huko Misri - 1728 B.C.E. (Mwa 45:11; 47: 9),Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),2025-01-01,text,False, , , ,Yozefi ti Yakobi kutanaka diaka na Ezipte – 1728 N.T.B. ( Kuy 45:11; 47:9 ),Josef eta Jakob Ejipton elkarturik – K.a. 1728 (Gen 45:11; 47:9),Yosefe ye Yakobo bavakanina diaka muna Misiri – 1728 K.K. (Mat 45:11; 47:9),Yosefo na Yakobo bakutanana nkutu na Egipto – 1728 B.C.E. (Gen 45:11; 47:9), ,False
-king_south_light_c,Mfalme wa Kusini kutoka Daniel 11,King of the South from Daniel 11,2025-02-05,text,False, , , ,Ntotila ya Sudi katuka na Daniele 11 .,Danielen 11tik Hegoaldeko erregea,Ntinu a Nzu ya Sumu utukidi mu Daniele 11,Ntinu wa Mbi wa Daniele 11, ,False
-king_north_light_c,Mfalme wa Kaskazini kutoka Daniel 11,King of the North from Daniel 11,2025-02-05,text,False, , , ,Ntotila ya Nordi katuka na Daniele 11 .,Danielen 11tik Iparraldeko erregea,Ntinu a N'kento a Zulu utukanga ku N'kongolo ya Daniele 11,Ntinu wa Ngo wa Daniele 11, ,False
-daniel2_iron_c,Miguu ya chuma kutoka kwa Daniel 2,Iron legs from Daniel 2,2025-02-05,text,False, , , ,Makulu ya kibende katuka na Daniele 2 .,Danielen 2tik burdinezko hankak,Makulu ma ngyuma ma Daniele 2,Makulu ya bilanga wa Daniele 2, ,False
-argenteus, ,Codex Argenteus c. 505,written copy of Wulfila Bible,text,False, , , ,Kodeksi ya Argentée c. 505,Codex Argenteus K.a. 505 inguru,Codex Argenteus c. 505,Kodeksi Argentéo c. 505, ,False
-nguyen_dynasty_c, ,Nguyễn,2025-09-20,text,False, , , ,Nguyen, ,Nguyễn,Nguyen, ,False
-edo_c, ,Edo period in Japan,Edo period (Tokugawa shogunate),text,False, , , ,Nsungi ya Edo na Japon,Japoniako Edo aroa,Ntangu ya Edo kuna Jepang,Ntangu ya Edo na Zapone, ,False
-meiji_c, ,Meiji,2025-09-20,text,False, , , , , ,Meiji,Meiji, ,False
-american_civil_war, ,American Civil War 1861-1865,"April 12, 1861 to May 26, 1865",text,False, , , ,Mvita ya bana ya Amerika 1861-1865,Ameriketako Gerra Zibilea 1861-1865,Mvita ya Makangu ya Amerika 1861-1865,Nkondo ya Sivile ya Amerike 1861-1865, ,False
-aleppo_codex, ,Aleppo Codex c. 920,2025-10-03,text,False, , , ,Kodeksi ya Alepo c. 920,Aleppo Kodea K.a. 920 inguru,Codex ya Aleppo c. 920,Kodeksi ya Alépo c. 920, ,False
-vandals, ,Kingdom of the Vandals and Alans 435 – 534,Vandals 435-534 C.E.,text,False, , , ,Kimfumu ya Bantu ya Ke Bebisaka Bima mpi ya Bantu ya Alani 435 – 534,Vandaloen eta Alanen Erresuma 435 – 534,Kintinu kia A-Vandals ye A-Alans 435 – 534,Kimfumu kia Vandalo na Alano 435 – 534, ,False
-francia, ,"c. 481/509 – 843, Merovingian until 751, then Carolingian",Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun,text,False, , , ,"c. 481/509 – 843, Ki-Mérovingien tii na mvu 751, na nima Ki-Karolingien","K.a. 481/509 inguru – 843, Merovingiarra 751era arte, gero Karolingiarra","c. 481/509 – 843, Merovingian yakuna 751, mosi Carolingian","c. 481/509 – 843, Merovingiyeni kosi 751, pona Karolonziyeni", ,False
-francia_c, ,Kingdom of the Franks, ,text,False, , , ,Kimfumu ya ba Frank,Franken Erresuma,Kintinu kia A-Franks,Kimfumu kia Franko, ,False
-100_years_war, ,Hundred Years’ War 1337 – 1453,1337–1453,text,False, , , ,Mvita ya Bamvula Nkama 1337 – 1453,Ehun Urteko Gerra 1337 – 1453,Mvita ya Mvu Nkama 1337 – 1453,Nkondo ya Mibu Zomi na Mole 1337 – 1453, ,False
-black_death, ,Black Death 1346-1353,1346-1353,text,False, , , ,Lufwa ya ndombe 1346-1353,Izurri Beltza 1346-1353,Lufwa Lwitu 1346-1353,Lufu lwa Nkele 1346-1353, ,False
-sui_dynasty, ,581-618 Sui dynasty,2025-11-09,text,False, , , ,581-618 Kimfumu ya Sui,581-618 Sui dinastia,581-618 N'totila ya Sui,581-618 Diyunasiti ya Suyi, ,False
-sui_dynasty_c, ,Sui,2025-11-09,text,False, , , , , ,Sui,Suyi, ,False
-tribulation,"Dhiki Kuu (Marko 13:19; Danieli 12: 1; Matt 24:21, 22)","The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)", ,text,False, , , ,"Mpasi ya Nene ( Mar 13:19; Daniele 12:1; Mat 24:21, 22 )","Tribulazio Handia (Markos 13:19; Daniel 12:1; Mateo 24:21, 22)","Mbusa ya Mpasi Zene (Maku 13:19; Daniele 12:1; Matayo 24:21, 22)","Mpasi Monene (Marko 13:19; Daniele 12:1; Matayo 24:21, 22)", ,False
-timeline_created,"Mda huu wa muda umeundwa mnamo 2023, mwaka wa moto zaidi katika historia ya wanadamu na miaka 125,000 iliyopita","This timeline was created in 2023, the hottest year in human history and the last 125,000 years", ,text,False, , , ,"E ntangwa yayi yavangilwa muna mvu wa 2023, mvu wasundidi o tiya muna lusansu lwa wantu ye mvu 125.000 miviokele kala .","Denbora-lerro hau 2023an sortua da, gizakiaren historian urterik beroena eta azken 125.000 urteetakoa","Ntangulu yayi yitungilu muna mvu wa 2023, mvu wapingana unene muna lusansu lwa muntu ye mvu 125,000 mibiti","Nzila ya ntangu eki yatongwa na 2023, mvula ya mwaka ya nkese ya batu na mibu ya nsuka 125 000", ,False
+Al-Khwarizmi,Al-Khwarizmi sonikaka Al-Jabr (Algèbre),al-Khwarizmi writes Al-Jabr (Algebra), ,text,False, , , ,Al-Khwarizmi sonikaka Al-Jabr (Algèbre) .,аль-Хорезми «Ал-Жабр» (Алгебра) деп жазат,al-Khwarizmi wasoneka Al-Jabr (Algebra),Al-Quarismi wayandika Al-Jabr (Aljebra), ,False
+al-azhar,Nzo-nkanda ya nene ya Al-Azhar me salama na Caire,Al-Azhar University established in Cairo, ,text,False, , , ,Nzo-nkanda ya nene ya Al-Azhar me salama na Caire .,Каирда Аль-Азхар университети негизделет,Nzo ya Elongi ya Al-Azhar yatungwa muna Cairo,Sukulu ya Monene ya Al-Azhari yatongwa na Kairu, ,False
+Ibn-Sina,Ibn Sina to Avicene,Ibn Sina or Avicenna, ,text,False, , , ,Ibn Sina to Avicene,Ибн Сина же Авиценна,Ibn Sina to Avicenna,Ibini Sina olo Avicene, ,False
+life-expectancy,Bamvula 75 ya luzingu,Life expectancy 75 years, ,text,False, , , ,Bamvula 75 ya luzingu,Aintza itxaropen 75 urte,Luyantiku lwa luzingu lwa mvu 75,Mibu ya moyo mibu 75, ,False
+430years_c,"Bamvula 430: Kubasika 12:41, Bagalatia 3:17","430 years: Exodus 12:41, Galatians 3:17",2024-12-24,text,False, , , ,"Bamvula 430: Kubasika 12:41, Bagalatia 3:17 .","430 urte: Irteera 12:41, Galatiar 3:17","Mvu 430: Luvaikilu 12:41, Galatia 3:17","Mibu 430: Exode 12:41, Balagalatia 3:17", ,False
+maya_calendar,"Bo tangaka luyantiku ya manaka ya Maya na Augusti 11, 3114 N.T.B.","Calculated beginning of Maya calendar August 11, 3114 B.C.E.",2024-12-25,text,False, , , ,"Bo tangaka luyantiku ya manaka ya Maya na Augusti 11, 3114 N.T.B.",Maya egutegiaren hasiera kalkulatua K.a. 3114ko abuztuaren 11,"Luyantiku lwa kalandario ya Maya lwabadikilu August 11, 3114 K.K.","Ntangwa ya ntangidi ya kalandele ya Maya Outi 11, 3114 B.C.E.", ,False
+xia-dynasty2,pene-pene ya 2070–1600 N.T.B.; nsungi yina bo tubilaka ntete na nsungi ya Zhou ya Westi,c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period,2025-01-02,text,False, , , ,c. 2070 – n. 1600 N.T.B. Era yina bo tubilaka ntete na nsungi ya Zhou ya Westi .,K.a. 2070 inguru – K.a. 1600 inguru; Aroa lehen aldiz aipatua Mendebaldeko Zhou aroan,c. 2070 – c. 1600 K.K.; Mpanu yatukila ntete mu luyalu lwa Western Zhou,c. 2070 – c. 1600 B.C.E.; Ntangu yatangwa mbala ya ntete na ntangu ya Zuo ya Ouesite, ,False
+xia-dynasty2_c,Kimfumu ya Xia na Chine,Xia dynasty in China, ,text,False, , , ,Kimfumu ya Xia na Chine,Txinako Xia dinastia,Dinastia ya Xia muna China,Diyunasiti ya Xia na Shina, ,False
+tres_zapotes,"Septembri 3, 32 N.T.B.","September 3rd, 32 B.C.E.",2024-12-31,text,False, , , ,"Kina kia 3 kia ngonde a Setemba, mvu wa 32 N.T.B.",K.a. 32ko irailaren 3a,"September 3, 32 K.K.","Nkangula 3, 32 B.C.E.", ,False
+joseph_jacob_reunited,Yozefi ti Yakobi kutanaka diaka na Ezipte – 1728 N.T.B. (Kuy 45:11; 47:9),Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),2025-01-01,text,False, , , ,Yozefi ti Yakobi kutanaka diaka na Ezipte – 1728 N.T.B. ( Kuy 45:11; 47:9 ),Josef eta Jakob Ejipton elkarturik – K.a. 1728 (Gen 45:11; 47:9),Yosefe ye Yakobo bavakanina diaka muna Misiri – 1728 K.K. (Mat 45:11; 47:9),Yosefo na Yakobo bakutanana nkutu na Egipto – 1728 B.C.E. (Gen 45:11; 47:9), ,False
+king_south_light_c,Ntotila ya Sudi katuka na Daniele 11,King of the South from Daniel 11,2025-02-05,text,False, , , ,Ntotila ya Sudi katuka na Daniele 11 .,Danielen 11tik Hegoaldeko erregea,Ntinu a Nzu ya Sumu utukidi mu Daniele 11,Ntinu wa Mbi wa Daniele 11, ,False
+king_north_light_c,Ntotila ya Nordi katuka na Daniele 11,King of the North from Daniel 11,2025-02-05,text,False, , , ,Ntotila ya Nordi katuka na Daniele 11 .,Danielen 11tik Iparraldeko erregea,Ntinu a N'kento a Zulu utukanga ku N'kongolo ya Daniele 11,Ntinu wa Ngo wa Daniele 11, ,False
+daniel2_iron_c,Makulu ya kibende katuka na Daniele 2,Iron legs from Daniel 2,2025-02-05,text,False, , , ,Makulu ya kibende katuka na Daniele 2 .,Danielen 2tik burdinezko hankak,Makulu ma ngyuma ma Daniele 2,Makulu ya bilanga wa Daniele 2, ,False
+argenteus,Codex Argenteus pene-pene ya 505,Codex Argenteus c. 505,written copy of Wulfila Bible,text,False, , , ,Kodeksi ya Argentée c. 505,Codex Argenteus K.a. 505 inguru,Codex Argenteus c. 505,Kodeksi Argentéo c. 505, ,False
+nguyen_dynasty_c,Nguyễn,Nguyễn,2025-09-20,text,False, , , ,Nguyen, ,Nguyễn,Nguyen, ,False
+edo_c,Nsungi ya Edo na Japon,Edo period in Japan,Edo period (Tokugawa shogunate),text,False, , , ,Nsungi ya Edo na Japon,Japoniako Edo aroa,Ntangu ya Edo kuna Jepang,Ntangu ya Edo na Zapone, ,False
+meiji_c,Meiji,Meiji,2025-09-20,text,False, , , , , ,Meiji,Meiji, ,False
+american_civil_war,Mvita ya Kati ya Amerika 1861-1865,American Civil War 1861-1865,"April 12, 1861 to May 26, 1865",text,False, , , ,Mvita ya bana ya Amerika 1861-1865,Ameriketako Gerra Zibilea 1861-1865,Mvita ya Makangu ya Amerika 1861-1865,Nkondo ya Sivile ya Amerike 1861-1865, ,False
+aleppo_codex,Codex ya Alepo pene-pene ya 920,Aleppo Codex c. 920,2025-10-03,text,False, , , ,Kodeksi ya Alepo c. 920,Aleppo Kodea K.a. 920 inguru,Codex ya Aleppo c. 920,Kodeksi ya Alépo c. 920, ,False
+vandals,Kimfumu ya Ba-Vandali ti Ba-Alani 435 – 534,Kingdom of the Vandals and Alans 435 – 534,Vandals 435-534 C.E.,text,False, , , ,Kimfumu ya Bantu ya Ke Bebisaka Bima mpi ya Bantu ya Alani 435 – 534,Vandaloen eta Alanen Erresuma 435 – 534,Kintinu kia A-Vandals ye A-Alans 435 – 534,Kimfumu kia Vandalo na Alano 435 – 534, ,False
+francia,"pene-pene ya 481/509 – 843, Ba-Merovingien tii na 751, na nima Ba-Karolingien","c. 481/509 – 843, Merovingian until 751, then Carolingian",Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun,text,False, , , ,"c. 481/509 – 843, Ki-Mérovingien tii na mvu 751, na nima Ki-Karolingien","K.a. 481/509 inguru – 843, Merovingiarra 751era arte, gero Karolingiarra","c. 481/509 – 843, Merovingian yakuna 751, mosi Carolingian","c. 481/509 – 843, Merovingiyeni kosi 751, pona Karolonziyeni", ,False
+francia_c,Kimfumu ya Ba-Franki,Kingdom of the Franks, ,text,False, , , ,Kimfumu ya ba Frank,Franken Erresuma,Kintinu kia A-Franks,Kimfumu kia Franko, ,False
+100_years_war,Mvita ya Bamvula Nkama 1337 – 1453,Hundred Years’ War 1337 – 1453,1337–1453,text,False, , , ,Mvita ya Bamvula Nkama 1337 – 1453,Ehun Urteko Gerra 1337 – 1453,Mvita ya Mvu Nkama 1337 – 1453,Nkondo ya Mibu Zomi na Mole 1337 – 1453, ,False
+black_death,Lufwa ya Ndombe 1346-1353,Black Death 1346-1353,1346-1353,text,False, , , ,Lufwa ya ndombe 1346-1353,Izurri Beltza 1346-1353,Lufwa Lwitu 1346-1353,Lufu lwa Nkele 1346-1353, ,False
+sui_dynasty,581-618 Kimfumu ya Sui,581-618 Sui dynasty,2025-11-09,text,False, , , ,581-618 Kimfumu ya Sui,581-618 Sui dinastia,581-618 N'totila ya Sui,581-618 Diyunasiti ya Suyi, ,False
+sui_dynasty_c,Sui,Sui,2025-11-09,text,False, , , , , ,Sui,Suyi, ,False
+tribulation,"Mpasi ya Nene (Marko 13:19; Daniele 12:1; Matayo 24:21, 22)","The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)", ,text,False, , , ,"Mpasi ya Nene ( Mar 13:19; Daniele 12:1; Mat 24:21, 22 )","Tribulazio Handia (Markos 13:19; Daniel 12:1; Mateo 24:21, 22)","Mbusa ya Mpasi Zene (Maku 13:19; Daniele 12:1; Matayo 24:21, 22)","Mpasi Monene (Marko 13:19; Daniele 12:1; Matayo 24:21, 22)", ,False
+timeline_created,"Bo salaka ndonga ya bantangu yai na 2023, mvula ya kuluta tiya na istware ya bantu ti bamvula 125,000 ya me katuka kuluta","This timeline was created in 2023, the hottest year in human history and the last 125,000 years", ,text,False, , , ,"E ntangwa yayi yavangilwa muna mvu wa 2023, mvu wasundidi o tiya muna lusansu lwa wantu ye mvu 125.000 miviokele kala .","Denbora-lerro hau 2023an sortua da, gizakiaren historian urterik beroena eta azken 125.000 urteetakoa","Ntangulu yayi yitungilu muna mvu wa 2023, mvu wapingana unene muna lusansu lwa muntu ye mvu 125,000 mibiti","Nzila ya ntangu eki yatongwa na 2023, mvula ya mwaka ya nkese ya batu na mibu ya nsuka 125 000", ,False
 Adam,Adami,Adam,Luke 3:38,bible,True, , , , , ,Adama,Adamu, ,False
 Seth,Seti,Seth, ,bible,True, , , , , ,Sete,Sete, ,False
-Enosh,Enose ,Enosh, ,bible,True, , , , , ,Enose,Enoshi, ,False
+Enosh,Enosi,Enosh, ,bible,True, , , , , ,Enose,Enoshi, ,False
 Kenan,Kenani,Kenan (Cainan),Genesis 5:12,bible,False, , , , , ,Kenani (Kainani),Kenana (Kainane), ,False
-Mahalalel,Malalale ,Mahalalel (Mahalaleel),Genesis 5:15,bible,False, , , , , ,Mahalalele (Mahalalele),Malalele (Malalele), ,False
-Jared,Yarede ,Jared, ,bible,True, , , , , ,Yaredi,Yaredi, ,False
-Enoch,Enoke ,Enoch, ,bible,True, , , , , ,Enoke,Enoke, ,False
-Methuselah,Metusela ,Methuselah,Luke 3:37,bible,True, , , , , ,Metusela,Metushela, ,False
-Lamech,Lameke ,Lamech, ,bible,True, , , , , ,Lameke,Lameke, ,False
-Noah,Noa ,Noah, ,bible,True, , , , , ,Noa,Noa, ,False
-Shem,Seme ,Shem, ,bible,True, , , , , ,Semi,Shemu, ,False
-Arpachshad,Ampakesade ,Arpachshad,Luke 3:36,bible,True, , , , , ,A-Arpakesadi,Aripakishade, ,False
-Shelah,Sela ,Shelah, ,bible,True, , , , , ,Sela,Shelahi, ,False
-Eber,Ebe ,Eber, ,bible,True, , , , , ,Ebere,Ebere, ,False
-Peleg,Pelenge ,Peleg, ,bible,True, , , , , ,Pelege,Pelege, ,False
-Reu,Reu ,Reu, ,bible,True, , , , , ,Rewu,Reyu, ,False
-Serug,Serunge ,Serug,Luke 3:35,bible,True, , , , , ,Serugi,Serugi, ,False
-Nahor,Nako ,Nahor,Genesis 11:24,bible,True, , , , , ,Nakori,Nahore, ,False
-Terah,Tera ,Terah, ,bible,True, , , , , ,Tera,Tera, ,False
-Abraham,Abarayama ,Abraham, ,bible,True, , , , , ,Abrahamu,Abraamu, ,False
-Isaac,Isaki ,Isaac, ,bible,True, , , , , ,Isaki,Izaki, ,False
-Jacob,Yakobo ,Jacob,Luke 3:34,bible,True, , , , , ,Yakobo,Yakobo, ,False
-Joseph,Joseph,Joseph,Genesis 37,bible,False, , , , , ,Yozefe,Yosefo, ,False
-Moses,Musa,Moses, ,bible,False, , , , , ,Mose,Mose, ,False
-Othniel,Othniel,Othniel,Judges 3:9-11,bible,False, , , , , ,Otoniele,Otoniyele, ,False
-Ehud,Ehud,Ehud,Judges 3:15-18,bible,False, , , , , ,Ehudi,Ehude, ,False
-Shamgar,Shamgar,Shamgar,Judges 3:31,bible,False, , , , , ,Samigari,Shamugare, ,False
-Barak,Barak,"Barak, Deborah, Jael",Judges 4:6,bible,False, , , , , ,"Baraka, Debora, Yael","Baraki, Debora, Yayele", ,False
-Gideon,Gideon,Gideon,Judges 7:1,bible,False, , , , , ,Gideoni,Gideoni, ,False
+Mahalalel,Mahalalele,Mahalalel (Mahalaleel),Genesis 5:15,bible,False, , , , , ,Mahalalele (Mahalalele),Malalele (Malalele), ,False
+Jared,Yaredi,Jared, ,bible,True, , , , , ,Yaredi,Yaredi, ,False
+Enoch,Enoki,Enoch, ,bible,True, , , , , ,Enoke,Enoke, ,False
+Methuselah,Metushela,Methuselah,Luke 3:37,bible,True, , , , , ,Metusela,Metushela, ,False
+Lamech,Lameki,Lamech, ,bible,True, , , , , ,Lameke,Lameke, ,False
+Noah,Noa,Noah, ,bible,True, , , , , ,Noa,Noa, ,False
+Shem,Semi,Shem, ,bible,True, , , , , ,Semi,Shemu, ,False
+Arpachshad,Arpakshadi,Arpachshad,Luke 3:36,bible,True, , , , , ,A-Arpakesadi,Aripakishade, ,False
+Shelah,Shela,Shelah, ,bible,True, , , , , ,Sela,Shelahi, ,False
+Eber,Ebere,Eber, ,bible,True, , , , , ,Ebere,Ebere, ,False
+Peleg,Pelegi,Peleg, ,bible,True, , , , , ,Pelege,Pelege, ,False
+Reu,Reu,Reu, ,bible,True, , , , , ,Rewu,Reyu, ,False
+Serug,Serugi,Serug,Luke 3:35,bible,True, , , , , ,Serugi,Serugi, ,False
+Nahor,Nahore,Nahor,Genesis 11:24,bible,True, , , , , ,Nakori,Nahore, ,False
+Terah,Tera,Terah, ,bible,True, , , , , ,Tera,Tera, ,False
+Abraham,Abrahami,Abraham, ,bible,True, , , , , ,Abrahamu,Abraamu, ,False
+Isaac,Izaki,Isaac, ,bible,True, , , , , ,Isaki,Izaki, ,False
+Jacob,Yakobo,Jacob,Luke 3:34,bible,True, , , , , ,Yakobo,Yakobo, ,False
+Joseph,Yozefi,Joseph,Genesis 37,bible,False, , , , , ,Yozefe,Yosefo, ,False
+Moses,Moize,Moses, ,bible,False, , , , , ,Mose,Mose, ,False
+Othniel,Otniele,Othniel,Judges 3:9-11,bible,False, , , , , ,Otoniele,Otoniyele, ,False
+Ehud,Ehudi,Ehud,Judges 3:15-18,bible,False, , , , , ,Ehudi,Ehude, ,False
+Shamgar,Shamgare,Shamgar,Judges 3:31,bible,False, , , , , ,Samigari,Shamugare, ,False
+Barak,"Baraki, Debora, Yaele","Barak, Deborah, Jael",Judges 4:6,bible,False, , , , , ,"Baraka, Debora, Yael","Baraki, Debora, Yayele", ,False
+Gideon,Gideoni,Gideon,Judges 7:1,bible,False, , , , , ,Gideoni,Gideoni, ,False
 Tola,Tola,Tola,Judges 10:1,bible,False, , , , , ,Tola,Tola, ,False
-Jair,Jair,Jair,Judges 10:3,bible,False, , , , , ,Yayire,Yayire, ,False
-Jephthah,Jephthah,Jephthah,Judges 11:1,bible,False, , , , , ,Yefate,Yepetah, ,False
-Ibzan,Ibzan,Ibzan,Judges 12:8,bible,False, , , , , ,Ibesane,Ibizani, ,False
-Elon,Elon,Elon,Judges 12:11,bible,False, , , , , ,Eloni,Eloni, ,False
-Abdon,Abdon,Abdon,Judges 12:13,bible,False, , , , , ,Abadoni,Abdoni, ,False
-Samson,Samson,Samson,Judges 13:24,bible,False, , , , , ,Samsoni,Samsoni, ,False
-Samuel,Samweli,Samuel,1 Samuel 1:20,bible,False, , , , , ,Samuele,Samuele, ,False
-Saul,Sauli,Saul,1 Samuel 9:2,bible,False, , , , , ,Saulu,Saulo, ,False
-David,David,David,1 Samuel 16:13,bible,False, , , , , ,Davidi,Davidi, ,False
-Solomon,Sulemani,Solomon,1 Kings 2:1,bible,False, , , , , ,Solomo,Salomo, ,False
+Jair,Yaire,Jair,Judges 10:3,bible,False, , , , , ,Yayire,Yayire, ,False
+Jephthah,Yefte,Jephthah,Judges 11:1,bible,False, , , , , ,Yefate,Yepetah, ,False
+Ibzan,Ibzani,Ibzan,Judges 12:8,bible,False, , , , , ,Ibesane,Ibizani, ,False
+Elon,Eloni,Elon,Judges 12:11,bible,False, , , , , ,Eloni,Eloni, ,False
+Abdon,Abdoni,Abdon,Judges 12:13,bible,False, , , , , ,Abadoni,Abdoni, ,False
+Samson,Samsoni,Samson,Judges 13:24,bible,False, , , , , ,Samsoni,Samsoni, ,False
+Samuel,Samuele,Samuel,1 Samuel 1:20,bible,False, , , , , ,Samuele,Samuele, ,False
+Saul,Saule,Saul,1 Samuel 9:2,bible,False, , , , , ,Saulu,Saulo, ,False
+David,Davidi,David,1 Samuel 16:13,bible,False, , , , , ,Davidi,Davidi, ,False
+Solomon,Salomo,Solomon,1 Kings 2:1,bible,False, , , , , ,Solomo,Salomo, ,False
 Malachi,Malaki,Malachi, ,bible,False, , , , , ,Malaki,Malaki, ,False
-Ruth,Ruthu,Ruth, ,bible,False, , , , , ,Rute,Rute, ,False
-Ezra,Ezra,Ezra, ,bible,False, , , , , ,Esura,Ezira, ,False
+Ruth,Ruti,Ruth, ,bible,False, , , , , ,Rute,Rute, ,False
+Ezra,Esdrasi,Ezra, ,bible,False, , , , , ,Esura,Ezira, ,False
 Nehemiah,Nehemia,Nehemiah, ,bible,False, , , , , ,Neemiya,Nehemiya, ,False
-Esther,Esther,Esther, ,bible,False, , , , , ,Esitere,Esitele, ,False
-Job,Kazi,Job, ,bible,False, , , , , ,Yobo,Yobo, ,False
-moses3,Musa,Moses, ,bible,False, , , , , ,Mose,Mose, ,False
-joshua2,Joshua,Joshua, ,bible,False, , , , , ,Yosua,Yoshua, ,False
-caleb2,Kalebu,Caleb, ,bible,False, , , , , ,Kalebe,Kalebo, ,False
-Augustus,Augustus,Augustus,Luke 2:1,bible,False, , , , , ,Aogustusio,Ougustoso, ,False
-Tiberius,Tiberius,Tiberius,Luke 3:1,bible,False, , , , , ,Tiberio,Tiberio, ,False
-Claudius,Claudius,Claudius,Acts 11:28,bible,False, , , , , ,Klaudio,Klodio, ,False
-persia2,Uajemi,Persia, ,bible,False, , , , , ,Persia,Peresi, ,False
-jehoiada,Jehoiada,Jehoiada,2 Kings 11:4,bible,False, , , , , ,Yehoyada,Yoyada, ,False
-Haggai,Haggai,Haggai, ,bible,False, , , , , ,Agai,Hagayi, ,False
-Zerubbabel,Zerubbabel (Luka 3:27),Zerubbabel (Luke 3:27),Luke 3:27,bible,False, , , , , ,Zerubabele (Luka 3:27),Zerubabele (Luka 3:27), ,False
-Jacob2,Jacob/,Jacob/,Jacob/Israel 1858-1711 – 147 years,bible,False, , , , , ,Yakobo/,Yakobo/, ,False
-Israel,Israeli,Israel,Genesis 35:10,bible,False, , , , , ,Izraele,Israele, ,False
-Sarah,Sarah,Sarah,"2008-1881 BCE – 127 years, Isaiah 51:2",bible,False, , , , , ,Sara,Sara, ,False
-Hagar,Hagar,Hagar,Genesis 21:14,bible,False, , , , , ,Agare,Hagare, ,False
-Haran,Haran,Haran,Genesis 11:26,bible,False, , , , , ,Harani,Harani, ,False
-Reumah,Reumah,Reumah,Concubine – 4 sons 22:24,bible,False, , , , , ,Reuma,Reuma, ,False
-Milcah,Milcah,Milcah,8 sons (Bethuel and 7 more),bible,False, , , , , ,Milika,Milka, ,False
-Lot,Mengi,Lot,Genesis 11:27,bible,False, , , , , ,Loti,Lote, ,False
-Ammon,Ben-Ammi (Amoni),Ben-ammi (Ammon),Genesis 19:38,bible,False, , , , , ,Beni-ammi (Ammoni),Bene-ame (Amone), ,False
-Bethuel,Bethuel,Bethuel,Genesis 22:23,bible,False, , , , , ,Betuele,Betuwele, ,False
-Rebekah,Rebekah,Rebekah, ,bible,False, , , , , ,Rebeka,Rebeka, ,False
-Laban,Laban,Laban,Genesis 24:29,bible,False, , , , , ,Labani,Labane, ,False
-Leah,Leah,Leah,Genesis 35:23,bible,False, , , , , ,Leia,Leya, ,False
-Rachel,Raheli,Rachel,Genesis 35:24,bible,False, , , , , ,Rasheli,Rashele, ,False
-Bilhah,Bilhah,Bilhah,Genesis 35:25,bible,False, , , , , ,Bilha,Bilha, ,False
-Zilpah,Zilpah,Zilpah,Genesis 35:26,bible,False, , , , , ,Zilpa,Zilipa, ,False
-Reuben,Reuben,Reuben, ,bible,False, , , , , ,Rubeni,Rubeni, ,False
-Simeon,Simeon,Simeon, ,bible,False, , , , , ,Simeoni,Simeoni, ,False
-Levi,Lawi,Levi,Genesis 35:23,bible,False, , , , , ,Levi,Levi, ,False
+Esther,Estere,Esther, ,bible,False, , , , , ,Esitere,Esitele, ,False
+Job,Yobi,Job, ,bible,False, , , , , ,Yobo,Yobo, ,False
+moses3,Moize,Moses, ,bible,False, , , , , ,Mose,Mose, ,False
+joshua2,Yozue,Joshua, ,bible,False, , , , , ,Yosua,Yoshua, ,False
+caleb2,Kalebi,Caleb, ,bible,False, , , , , ,Kalebe,Kalebo, ,False
+Augustus,Auguste,Augustus,Luke 2:1,bible,False, , , , , ,Aogustusio,Ougustoso, ,False
+Tiberius,Tibere,Tiberius,Luke 3:1,bible,False, , , , , ,Tiberio,Tiberio, ,False
+Claudius,Klode,Claudius,Acts 11:28,bible,False, , , , , ,Klaudio,Klodio, ,False
+persia2,Persi,Persia, ,bible,False, , , , , ,Persia,Peresi, ,False
+jehoiada,Yehoyada,Jehoiada,2 Kings 11:4,bible,False, , , , , ,Yehoyada,Yoyada, ,False
+Haggai,Agai,Haggai, ,bible,False, , , , , ,Agai,Hagayi, ,False
+Zerubbabel,Zerubabele (Luka 3:27),Zerubbabel (Luke 3:27),Luke 3:27,bible,False, , , , , ,Zerubabele (Luka 3:27),Zerubabele (Luka 3:27), ,False
+Jacob2,Yakobo/,Jacob/,Jacob/Israel 1858-1711 – 147 years,bible,False, , , , , ,Yakobo/,Yakobo/, ,False
+Israel,Izraele,Israel,Genesis 35:10,bible,False, , , , , ,Izraele,Israele, ,False
+Sarah,Sara,Sarah,"2008-1881 BCE – 127 years, Isaiah 51:2",bible,False, , , , , ,Sara,Sara, ,False
+Hagar,Agare,Hagar,Genesis 21:14,bible,False, , , , , ,Agare,Hagare, ,False
+Haran,Harani,Haran,Genesis 11:26,bible,False, , , , , ,Harani,Harani, ,False
+Reumah,Reuma,Reumah,Concubine – 4 sons 22:24,bible,False, , , , , ,Reuma,Reuma, ,False
+Milcah,Milka,Milcah,8 sons (Bethuel and 7 more),bible,False, , , , , ,Milika,Milka, ,False
+Lot,Loti,Lot,Genesis 11:27,bible,False, , , , , ,Loti,Lote, ,False
+Ammon,Beni-ami (Amoni),Ben-ammi (Ammon),Genesis 19:38,bible,False, , , , , ,Beni-ammi (Ammoni),Bene-ame (Amone), ,False
+Bethuel,Betuele,Bethuel,Genesis 22:23,bible,False, , , , , ,Betuele,Betuwele, ,False
+Rebekah,Rebeka,Rebekah, ,bible,False, , , , , ,Rebeka,Rebeka, ,False
+Laban,Labani,Laban,Genesis 24:29,bible,False, , , , , ,Labani,Labane, ,False
+Leah,Lea,Leah,Genesis 35:23,bible,False, , , , , ,Leia,Leya, ,False
+Rachel,Rasheli,Rachel,Genesis 35:24,bible,False, , , , , ,Rasheli,Rashele, ,False
+Bilhah,Bila,Bilhah,Genesis 35:25,bible,False, , , , , ,Bilha,Bilha, ,False
+Zilpah,Zilpa,Zilpah,Genesis 35:26,bible,False, , , , , ,Zilpa,Zilipa, ,False
+Reuben,Rubeni,Reuben, ,bible,False, , , , , ,Rubeni,Rubeni, ,False
+Simeon,Simeoni,Simeon, ,bible,False, , , , , ,Simeoni,Simeoni, ,False
+Levi,Levi,Levi,Genesis 35:23,bible,False, , , , , ,Levi,Levi, ,False
 Judah,Yuda,Judah, ,bible,False, , , , , ,Yuda,Yuda, ,False
-Issachar,Issachar,Issachar, ,bible,False, , , , , ,Isakari,Isakare, ,False
-Zebulun,Zebulun,Zebulun, ,bible,False, , , , , ,Zebuluni,Zabuloni, ,False
-Dinah,Dinah,Dinah,Genesis 34,bible,False, , , , , ,Dina,Dina, ,False
-Esau,Esau/,Esau/, ,bible,False, , , , , ,Esau/,Esau/, ,False
-Edom,Edomu,Edom,Genesis 36:1,bible,False, , , , , ,Edomu,Edomu, ,False
-Ishmael,Ishmael,Ishmael,Genesis 16:16,bible,False, , , , , ,Ishmaele,Ishimaele, ,False
+Issachar,Isakare,Issachar, ,bible,False, , , , , ,Isakari,Isakare, ,False
+Zebulun,Zebuluni,Zebulun, ,bible,False, , , , , ,Zebuluni,Zabuloni, ,False
+Dinah,Dina,Dinah,Genesis 34,bible,False, , , , , ,Dina,Dina, ,False
+Esau,Ezau/,Esau/, ,bible,False, , , , , ,Esau/,Esau/, ,False
+Edom,Edomi,Edom,Genesis 36:1,bible,False, , , , , ,Edomu,Edomu, ,False
+Ishmael,Ismaele,Ishmael,Genesis 16:16,bible,False, , , , , ,Ishmaele,Ishimaele, ,False
 Manasseh2,(Manase,(Manasseh,Genesis 41:50-52,bible,False, , , , , ,(Manase,(Manase, ,False
-Ephraim,na Efraimu),and Ephraim), ,bible,False, , , , , ,ye Efuraimu),na Efraimi), ,False
-Benjamin,Benjamin,Benjamin, ,bible,False, , , , , ,Benyamini,Benyamini, ,False
-Dan,Dan,Dan,Genesis 35:23,bible,False, , , , , ,Dani,Dani, ,False
-Naphtali,Naphtali,Naphtali, ,bible,False, , , , , ,Nafitali,Nafitali, ,False
+Ephraim,ti Efraimi),and Ephraim), ,bible,False, , , , , ,ye Efuraimu),na Efraimi), ,False
+Benjamin,Benyamini,Benjamin, ,bible,False, , , , , ,Benyamini,Benyamini, ,False
+Dan,Dani,Dan,Genesis 35:23,bible,False, , , , , ,Dani,Dani, ,False
+Naphtali,Naftali,Naphtali, ,bible,False, , , , , ,Nafitali,Nafitali, ,False
 Gad,Gadi,Gad, ,bible,False, , , , , ,Gadi,Gadi, ,False
-Asher,Asher,Asher, ,bible,False, , , , , ,Asheri,Asheri, ,False
-Milcah1,"Uz, Buz, Kemuel,","Uz, Buz, Kemuel,",Genesis 22:21,bible,False, , , , , ,"Uzu, Buzu, Kemuele,","Uzi, Buzi, Kemuyele,", ,False
-Milcah2,"Chesed, Hazo,","Chesed, Hazo,", ,bible,False, , , , , ,"Kesedi, Hazo,","Kesede, Hazo,", ,False
-Milcah3,"Pildash, Jidlaph","Pildash, Jidlaph", ,bible,False, , , , , ,"Piladashi, Yidilafu","Pildashi, Yidelafi", ,False
-Tebah,Tebah,Tebah,Genesis 22:24,bible,False, , , , , ,Tebaha,Tebahi, ,False
-Gaham,Gaham,Gaham, ,bible,False, , , , , ,Gahamu,Gahamu, ,False
-Tahash,Tahash,Tahash, ,bible,False, , , , , ,Tahashi,Tahashi, ,False
-Maacah,Maacah,Maacah, ,bible,False, , , , , ,Maaka,Maaka, ,False
-Mahalath,Mahalath/,Mahalath/,"Genesis 28:8, 9",bible,False, , , , , ,Mahalati/,Mahalati/, ,False
-Basemath,Basemath,Basemath,"Genesis36:3, 4",bible,False, , , , , ,Basemati,Basemati, ,False
-Reuel,Reuel,Reuel,"36:13, 17",bible,False, , , , , ,Rehueli,Reyuele, ,False
-Nahath,Nahath,Nahath, ,bible,False, , , , , ,Nahati,Nahati, ,False
-Zerah,Zerah,Zerah, ,bible,False, , , , , ,Zera,Zerahi, ,False
-Shammah,Schammah,Shammah, ,bible,False, , , , , ,Shamahi,Shama, ,False
-Mizzah,Mizzah,Mizzah, ,bible,False, , , , , ,Mizaha,Mizahi, ,False
-Adah,Adah,Adah,"36:11, 12, 15, 16",bible,False, , , , , ,Ada,Ada, ,False
-Eliphaz,Eliphaz,Eliphaz, ,bible,False, , , , , ,Elifazi,Elifazi, ,False
-Teman,TEMAN,Teman, ,bible,False, , , , , ,Temani,Temani, ,False
-Omar,Omar,Omar, ,bible,False, , , , , ,Omari,Omare, ,False
-Zepho,ZEPHO,Zepho, ,bible,False, , , , , ,Sefo,Zefoni, ,False
-Kenaz,Kenaz,Kenaz, ,bible,False, , , , , ,Kenazi,Kenazi, ,False
+Asher,Ashere,Asher, ,bible,False, , , , , ,Asheri,Asheri, ,False
+Milcah1,"Usi, Buze, Kemuele,","Uz, Buz, Kemuel,",Genesis 22:21,bible,False, , , , , ,"Uzu, Buzu, Kemuele,","Uzi, Buzi, Kemuyele,", ,False
+Milcah2,"Kesedi, Azo,","Chesed, Hazo,", ,bible,False, , , , , ,"Kesedi, Hazo,","Kesede, Hazo,", ,False
+Milcah3,"Pildashi, Yidlafi","Pildash, Jidlaph", ,bible,False, , , , , ,"Piladashi, Yidilafu","Pildashi, Yidelafi", ,False
+Tebah,Teba,Tebah,Genesis 22:24,bible,False, , , , , ,Tebaha,Tebahi, ,False
+Gaham,Gahami,Gaham, ,bible,False, , , , , ,Gahamu,Gahamu, ,False
+Tahash,Tahashi,Tahash, ,bible,False, , , , , ,Tahashi,Tahashi, ,False
+Maacah,Maaka,Maacah, ,bible,False, , , , , ,Maaka,Maaka, ,False
+Mahalath,Mahalati/,Mahalath/,"Genesis 28:8, 9",bible,False, , , , , ,Mahalati/,Mahalati/, ,False
+Basemath,Basemati,Basemath,"Genesis36:3, 4",bible,False, , , , , ,Basemati,Basemati, ,False
+Reuel,Rewele,Reuel,"36:13, 17",bible,False, , , , , ,Rehueli,Reyuele, ,False
+Nahath,Nahate,Nahath, ,bible,False, , , , , ,Nahati,Nahati, ,False
+Zerah,Zera,Zerah, ,bible,False, , , , , ,Zera,Zerahi, ,False
+Shammah,Sama,Shammah, ,bible,False, , , , , ,Shamahi,Shama, ,False
+Mizzah,Miza,Mizzah, ,bible,False, , , , , ,Mizaha,Mizahi, ,False
+Adah,Ada,Adah,"36:11, 12, 15, 16",bible,False, , , , , ,Ada,Ada, ,False
+Eliphaz,Elifazi,Eliphaz, ,bible,False, , , , , ,Elifazi,Elifazi, ,False
+Teman,Temani,Teman, ,bible,False, , , , , ,Temani,Temani, ,False
+Omar,Omare,Omar, ,bible,False, , , , , ,Omari,Omare, ,False
+Zepho,Sefo,Zepho, ,bible,False, , , , , ,Sefo,Zefoni, ,False
+Kenaz,Kenazi,Kenaz, ,bible,False, , , , , ,Kenazi,Kenazi, ,False
 Korah,Kora,Korah, ,bible,False, , , , , ,Kora,Kora, ,False
-Korah_Gatam, ,"Korah, Gatam","Genesis 36:11, 16",bible,False, , , , , ,"Kora, Gatamu","Kora, Gatamu", ,False
-Amalek,Amalek,Amalek, ,bible,False, , , , , ,Amaleki,Amaleke, ,False
-Oholibamah,Oholibamah,Oholibamah,"36:14, 18",bible,False, , , , , ,Oholibama,Oholibama, ,False
-Jeush,Jeush,Jeush, ,bible,False, , , , , ,Yehusi,Yeyushi, ,False
-Jalam,Jalam,Jalam, ,bible,False, , , , , ,Yalamu,Yalamu, ,False
-Nebaioth,Nebaioth,Nebaioth,Genesis 25:13,bible,False, , , , , ,Nebayoti,Nebayoti, ,False
-Kedar,Kedar,Kedar, ,bible,False, , , , , ,Kedari,Kedare, ,False
+Korah_Gatam,"Kora, Gatami","Korah, Gatam","Genesis 36:11, 16",bible,False, , , , , ,"Kora, Gatamu","Kora, Gatamu", ,False
+Amalek,Amaleki,Amalek, ,bible,False, , , , , ,Amaleki,Amaleke, ,False
+Oholibamah,Oholibama,Oholibamah,"36:14, 18",bible,False, , , , , ,Oholibama,Oholibama, ,False
+Jeush,Yeushi,Jeush, ,bible,False, , , , , ,Yehusi,Yeyushi, ,False
+Jalam,Yalami,Jalam, ,bible,False, , , , , ,Yalamu,Yalamu, ,False
+Nebaioth,Nebayoti,Nebaioth,Genesis 25:13,bible,False, , , , , ,Nebayoti,Nebayoti, ,False
+Kedar,Kedare,Kedar, ,bible,False, , , , , ,Kedari,Kedare, ,False
 Mishma,Mishma,Mishma, ,bible,False, , , , , ,Mishima,Mishima, ,False
-Adbeel_Mibsam, ,"Adbeel, Mibsam",Genesis 25:13,bible,False, , , , , ,"Adbeeli, Mibsami","Adbele, Mibisamu", ,False
-Dumah_Massa, ,"Dumah, Massa",Genesis 25:14,bible,False, , , , , ,"Duma, Masa","Duma, Masa", ,False
-Hadad,Hadad,Hadad, ,bible,False, , , , , ,Hadadi,Hadade, ,False
+Adbeel_Mibsam,"Adbeele, Mibsami","Adbeel, Mibsam",Genesis 25:13,bible,False, , , , , ,"Adbeeli, Mibsami","Adbele, Mibisamu", ,False
+Dumah_Massa,"Duma, Masa","Dumah, Massa",Genesis 25:14,bible,False, , , , , ,"Duma, Masa","Duma, Masa", ,False
+Hadad,Adadi,Hadad, ,bible,False, , , , , ,Hadadi,Hadade, ,False
 Tema,Tema,Tema, ,bible,False, , , , , ,Tema,Tema, ,False
-Jetur,Jetur,Jetur, ,bible,False, , , , , ,Yeturi,Yeture, ,False
-Naphish,Naphish,Naphish, ,bible,False, , , , , ,Nafishi,Nafishi, ,False
-Kedemah,Kedemah,Kedemah, ,bible,False, , , , , ,Kedema,Kedema, ,False
-Keturah,Keturah,Keturah,Genesis 25:1-4,bible,True, , , , , ,Ketura,Ketura, ,False
-Zimran,Zimran,Zimran, ,bible,True, , , , , ,Zimrani,Zimrani, ,False
-Jokshan,Jokshan,Jokshan, ,bible,True, , , , , ,Yokushani,Yokishani, ,False
-Medan,Medan,Medan, ,bible,True, , , , , ,Medani,Medani, ,False
-Midian,Midian,Midian, ,bible,True, , , , , ,Midiani,Midiyani, ,False
-Ishbak,Ishbak,Ishbak, ,bible,True, , , , , ,Ishibaki,Ishibaki, ,False
-Shuah,Shuah,Shuah, ,bible,True, , , , , ,Shua,Shuahi, ,False
+Jetur,Yeture,Jetur, ,bible,False, , , , , ,Yeturi,Yeture, ,False
+Naphish,Nafishi,Naphish, ,bible,False, , , , , ,Nafishi,Nafishi, ,False
+Kedemah,Kedema,Kedemah, ,bible,False, , , , , ,Kedema,Kedema, ,False
+Keturah,Ketura,Keturah,Genesis 25:1-4,bible,True, , , , , ,Ketura,Ketura, ,False
+Zimran,Zimrani,Zimran, ,bible,True, , , , , ,Zimrani,Zimrani, ,False
+Jokshan,Yokshani,Jokshan, ,bible,True, , , , , ,Yokushani,Yokishani, ,False
+Medan,Medani,Medan, ,bible,True, , , , , ,Medani,Medani, ,False
+Midian,Midiani,Midian, ,bible,True, , , , , ,Midiani,Midiyani, ,False
+Ishbak,Ishbaki,Ishbak, ,bible,True, , , , , ,Ishibaki,Ishibaki, ,False
+Shuah,Shua,Shuah, ,bible,True, , , , , ,Shua,Shuahi, ,False
 Timna,Timna,Timna,"1 Chr 1:36, Ge 36:10-12",bible,True, , , , , ,Timna,Timina, ,False
-life-expectancy2,(Zaburi 90:10),(Psalm 90:10),2024-11-29,bible,False, , , , , ,(Nkunga 90:10),(Nkumbu 90:10), ,False
-Ham, ,Ham,Gen 10:1,bible,False, , , , , ,Hamu,Hamu, ,False
-Canaan, ,Canaan,Gen 10:6,bible,False, , , , , ,Kanana,Kanaane, ,False
-Sidon, ,Sidon,Gen 10:15,bible,False, , , , , ,Sidoni,Sidoni, ,False
-Heth, ,Heth,Gen 10:15,bible,False, , , , , ,Heti,Heti, ,False
-Jebusite, ,Jebusite,Gen 10:16,bible,False, , , , , ,Muyebusi,Muyebusi, ,False
-Amorite, ,Amorite,Gen 10:16,bible,False, , , , , ,Muyamori,Muamori, ,False
-Girgashite, ,Girgashite,Gen 10:16,bible,False, , , , , ,Muyagigashi,Mugiligashi, ,False
-Hivite, ,Hivite,Gen 10:17,bible,False, , , , , ,Muyahivi,Muhivi, ,False
-Arkite, ,Arkite,Gen 10:17,bible,False, , , , , ,Muyaraki,Muareki, ,False
-Sinite, ,Sinite,Gen 10:17,bible,False, , , , , ,Nto a Sin,Musini, ,False
-Arvadite, ,Arvadite,Gen 10:18,bible,False, , , , , ,Nto a Arvadi,Muarivadi, ,False
-Zemarite, ,Zemarite,Gen 10:18,bible,False, , , , , ,Nto a Semara,Muzemariti, ,False
-Hamathite, ,Hamathite,Gen 10:18,bible,False, , , , , ,Nto a Hamata,Muhamati, ,False
-Cush, ,Cush,Gen 10:6,bible,False, , , , , ,Kushi,Kushi, ,False
-Nimrod, ,Nimrod,Gen 10:8,bible,False, , , , , ,Nimrode,Nimurode, ,False
-Mizraim, ,Mizraim,Gen 10:14,bible,False, , , , , ,Misirayimi,Miziraimu, ,False
-Casluh, ,Casluh,1 Chronicles 1:12 (Philistines),bible,False, , , , , ,Kasaluhu,Kasluhi, ,False
-Japheth, ,Japheth,Gen 10:1,bible,False, , , , , ,Yafete,Yafete, ,False
-Asshur, ,Asshur,Gen 10:22,bible,False, , , , , ,Ashure,Ashure, ,False
-Lud, ,Lud,Gen 10:22,bible,False, , , , , ,Lude,Ludi, ,False
-Aram, ,Aram,Gen 10:22,bible,False, , , , , ,Arama,Aramu, ,False
-Elam, ,Elam,Gen 10:22,bible,False, , , , , ,Elamu,Elamu, ,False
-Joktan, ,Joktan,Gen 10:26,bible,False, , , , , ,Yoktani,Yokitani, ,False
-Almodad, ,Almodad,Gen 10:26,bible,False, , , , , ,Almodadi,Alimodadi, ,False
-Sheleph, ,Sheleph,Gen 10:26,bible,False, , , , , ,Shelefe,Shelefi, ,False
-Hazarmaveth, ,Hazarmaveth,Gen 10:26,bible,False, , , , , ,Hasaramavete,Hazarumaveti, ,False
-Jerah, ,Jerah,Gen 10:26,bible,False, , , , , ,Yeraha,Yerahi, ,False
-Hadoram, ,Hadoram,Gen 10:27,bible,False, , , , , ,Hadoramu,Hadoramu, ,False
-Uzal, ,Uzal,Gen 10:27,bible,False, , , , , ,Usali,Uzali, ,False
-Diklah_Obal, ,"Diklah, Obal",Gen 10:27,bible,False, , , , , ,"Dikla, Obale","Dikila, Obali", ,False
-Abimael, ,Abimael,Gen 10:28,bible,False, , , , , ,Abimaele,Abimaele, ,False
-Sheba_Ophir, ,"Sheba, Ophir","Gen 10:28, 29",bible,False, , , , , ,"Sheba, Ofiri","Sheba, Ofiri", ,False
-Havilah, ,Havilah,Gen 10:29,bible,False, , , , , ,Havila,Havila, ,False
-Jobab, ,Jobab,Gen 10:29,bible,False, , , , , ,Yobabu,Yobabi, ,False
-Ham_fn, ,1) Egyptians: Psalm 105:23,2025-09-22,bible,False, , , , , ,1) Banisi: Nkunga 105:23,1) Baegipito: Nkumbu 105:23, ,False
-Canaan_fn, ,2) Canaanites: Joshua 13:3,2025-09-22,bible,False, , , , , ,2) Bakanana: Yosua 13:3,2) Bakanaane: Yoshua 13:3, ,False
-Aram_fn, ,3) Arameans: Hosea 12:12,2025-09-22,bible,False, , , , , ,3) Baarama: Hosea 12:12,3) Baaramu: Hosea 12:12, ,False
-Elam_fn, ,4) Elamites: Ezra 4:9,2025-09-22,bible,False, , , , , ,4) Baelamu: Esra 4:9,4) Baelamu: Ezira 4:9, ,False
-Asshur_fn, ,5) Assyrians: Ezekiel 27:23,2025-09-22,bible,False, , , , , ,5) Baashuri: Ezekiele 27:23,5) Baasiriya: Ezekiele 27:23, ,False
-Casluh_fn, ,6) Philistines: 1 Chronicles 1:12,2025-09-22,bible,False, , , , , ,6) Bafilistia: 1 Bansangu 1:12,6) Bafilisitia: 1 Nkanda ya Ntete ya Mayanga 1:12, ,False
-Cush_fn, ,7) Ethiopians [Cushites]: 2 Kings 19:9,2025-09-22,bible,False, , , , , ,7) Mukushi: 2 Bantotila 19:9,7) Muetiopiya [Mukushi]: 2 Bakumbu 19:9, ,False
-Edom_fn, ,8) Edomites: Numbers 20:14-17,2025-09-22,bible,False, , , , , ,8) Baedomo: Mitalu 20:14-17,8) Baedomi: Manani 20:14-17, ,False
-Moab_fn, ,"9) Moabites: Deuteronomy 23:3, 4",2025-09-22,bible,False, , , , , ,"9) Bamoabi: Kulutumu 23:3, 4","9) Bamoabi: Deuteronome 23:3, 4", ,False
-Ammon_fn, ,10) Ammonites: Joshua 12:2,2025-09-22,bible,False, , , , , ,10) Baamoni: Yosua 12:2,10) Baamoni: Yoshua 12:2, ,False
-Midian_fn, ,"11) Midianites: Numbers 31:2, 3",2025-09-22,bible,False, , , , , ,"11) Bamidiani: Mitalu 31:2, 3","11) Bamidiyani: Manani 31:2, 3", ,False
-Amalek_fn, ,12) Amalekites: 1 Samuel 15:2,2025-09-22,bible,False, , , , , ,12) Baamaleki: 1 Samuele 15:2,12) Baamaleke: 1 Samuele 15:2, ,False
-Teman_fn, ,13) Temanites: Job 42:7,2025-09-22,bible,False, , , , , ,13) Batemani: Yobi 42:7,13) Batemani: Yobo 42:7, ,False
-Sidon_fn, ,14) Sidonians: Zechariah 9:2,2025-09-22,bible,False, , , , , ,14) Basidoni: Zekariya 9:2,14) Basidoni: Zakariya 9:2, ,False
-Heth_fn, ,15) Hittites: Genesis 15:20,2025-09-22,bible,False, , , , , ,15) Baheti: Ngitukulu 15:20,15) Bahiti: Genese 15:20, ,False
-Jebusite_fn, ,16) Jebusites: Joshua 15:63,2025-09-22,bible,False, , , , , ,16) Ayebusi: Yozua 15:63,16) Bayebusi: Yoshua 15:63, ,False
-Judith, ,Judith?,"Genesis 26:34, 35",bible,False, , , , , ,Yuda?,Yuditi?, ,False
-Lud_fn, ,17) Lydians: 1 Chronicles 1:17,"Jewish Antiquities, I, 143, 144 [vi, 4]",bible,False, , , , , ,17) Abalidia: 1 Mikanda ya Mintinu 1:17,17) Balidiya: 1 Nkanda ya Ntete ya Mayanga 1:17, ,False
-Ishmael_fn, ,18) Ishmaelites: Genesis 37:27,2025-09-22,bible,False, , , , , ,18) Aismaeli: Etuku 37:27,18) Baishimaele: Genese 37:27, ,False
-Amorite_fn, ,19) Amorites: Judges 6:10,2025-09-22,bible,False, , , , , ,19) Aamori: Bazuzi 6:10,19) Baaamori: Bantonu 6:10, ,False
-Hivite_fn, ,"20) Hivites [Gibeon]: Joshua 9:3, 7",Gibeonites,bible,False, , , , , ,"20) Aivi [Gibeoni]: Yozua 9:3, 7","20) Bahivi [Gibeoni]: Yoshua 9:3, 7", ,False
-Cain, ,Cain,"Genesis 4:1, son Enoch same name as other",bible,False, , , , , ,Kaini,Kaini, ,False
-Abel, ,Abel,Genesis 4:2,bible,False, , , , , ,Abele,Abele, ,False
-Irad, ,Irad,Genesis 4:18,bible,False, , , , , ,Iradi,Iradi, ,False
-Mehujael, ,Mehujael,Genesis 4:18,bible,False, , , , , ,Mehuyael,Mehuyaele, ,False
-Methushael, ,Methushael,"Genesis 4:18, son Lamech same as other",bible,False, , , , , ,Metusael,Metushayele, ,False
-Jabal, ,Jabal,"Genesis 4:20 living in tents, have livestock",bible,False, , , , , ,Yabali,Yabali, ,False
-Jubal, ,Jubal,Genesis 4:21 play harp and pipe,bible,False, , , , , ,Yubali,Yubali, ,False
-Zillah, ,Zillah,"Genesis 4:19, Adah is also a wife of Esau",bible,False, , , , , ,Sila,Zila, ,False
-Tubal-cain, ,Tubal-cain,Genesis 4:22 tool of copper and iron,bible,False, , , , , ,Tubali-kaini,Tubali-kaini, ,False
-Naamah, ,Naamah,Genesis 4:22 his sister,bible,False, , , , , ,Naama,Naama, ,False
-Rehoboam,Rehoboam,Rehoboam,first king of southern kingdom of Juda,A6-A,False, , , , , ,Rehoboamu,Rehoboamu, ,False
-Abijah,Abijah (Abijam),Abijah (Abijam),"3 years, also Abijam",A6-A,False, , , , , ,Abija (Abijamu),Abiya (Abiyamu), ,False
-Asa,ASA,Asa,A6-A,A6-A,False, , , , , ,Asa,Asa, ,False
-Jehoshaphat,Jehoshaphat,Jehoshaphat, ,A6-A,False, , , , , ,Yosafati,Yoshafati, ,False
-Jehoram2,Yehoramu,Jehoram, ,A6-A,False, , , , , ,Yoramu,Yehoramu, ,False
+life-expectancy2,(Bankunga 90:10),(Psalm 90:10),2024-11-29,bible,False, , , , , ,(Nkunga 90:10),(Nkumbu 90:10), ,False
+Ham,Kami,Ham,Gen 10:1,bible,False, , , , , ,Hamu,Hamu, ,False
+Canaan,Kanana,Canaan,Gen 10:6,bible,False, , , , , ,Kanana,Kanaane, ,False
+Sidon,Sidoni,Sidon,Gen 10:15,bible,False, , , , , ,Sidoni,Sidoni, ,False
+Heth,Heti,Heth,Gen 10:15,bible,False, , , , , ,Heti,Heti, ,False
+Jebusite,Muyebusi,Jebusite,Gen 10:16,bible,False, , , , , ,Muyebusi,Muyebusi, ,False
+Amorite,Muamori,Amorite,Gen 10:16,bible,False, , , , , ,Muyamori,Muamori, ,False
+Girgashite,Mugirgashi,Girgashite,Gen 10:16,bible,False, , , , , ,Muyagigashi,Mugiligashi, ,False
+Hivite,Muhivi,Hivite,Gen 10:17,bible,False, , , , , ,Muyahivi,Muhivi, ,False
+Arkite,Muarki,Arkite,Gen 10:17,bible,False, , , , , ,Muyaraki,Muareki, ,False
+Sinite,Musini,Sinite,Gen 10:17,bible,False, , , , , ,Nto a Sin,Musini, ,False
+Arvadite,Muarvadi,Arvadite,Gen 10:18,bible,False, , , , , ,Nto a Arvadi,Muarivadi, ,False
+Zemarite,Muzemari,Zemarite,Gen 10:18,bible,False, , , , , ,Nto a Semara,Muzemariti, ,False
+Hamathite,Muhamati,Hamathite,Gen 10:18,bible,False, , , , , ,Nto a Hamata,Muhamati, ,False
+Cush,Kushi,Cush,Gen 10:6,bible,False, , , , , ,Kushi,Kushi, ,False
+Nimrod,Nimrodi,Nimrod,Gen 10:8,bible,False, , , , , ,Nimrode,Nimurode, ,False
+Mizraim,Misrayimi,Mizraim,Gen 10:14,bible,False, , , , , ,Misirayimi,Miziraimu, ,False
+Casluh,Kasluhi,Casluh,1 Chronicles 1:12 (Philistines),bible,False, , , , , ,Kasaluhu,Kasluhi, ,False
+Japheth,Yafeti,Japheth,Gen 10:1,bible,False, , , , , ,Yafete,Yafete, ,False
+Asshur,Ashure,Asshur,Gen 10:22,bible,False, , , , , ,Ashure,Ashure, ,False
+Lud,Ludi,Lud,Gen 10:22,bible,False, , , , , ,Lude,Ludi, ,False
+Aram,Arami,Aram,Gen 10:22,bible,False, , , , , ,Arama,Aramu, ,False
+Elam,Elami,Elam,Gen 10:22,bible,False, , , , , ,Elamu,Elamu, ,False
+Joktan,Yoktani,Joktan,Gen 10:26,bible,False, , , , , ,Yoktani,Yokitani, ,False
+Almodad,Almodadi,Almodad,Gen 10:26,bible,False, , , , , ,Almodadi,Alimodadi, ,False
+Sheleph,Shelefi,Sheleph,Gen 10:26,bible,False, , , , , ,Shelefe,Shelefi, ,False
+Hazarmaveth,Hasarmaveti,Hazarmaveth,Gen 10:26,bible,False, , , , , ,Hasaramavete,Hazarumaveti, ,False
+Jerah,Yerahi,Jerah,Gen 10:26,bible,False, , , , , ,Yeraha,Yerahi, ,False
+Hadoram,Hadorami,Hadoram,Gen 10:27,bible,False, , , , , ,Hadoramu,Hadoramu, ,False
+Uzal,Usali,Uzal,Gen 10:27,bible,False, , , , , ,Usali,Uzali, ,False
+Diklah_Obal,"Dikla, Obali","Diklah, Obal",Gen 10:27,bible,False, , , , , ,"Dikla, Obale","Dikila, Obali", ,False
+Abimael,Abimaele,Abimael,Gen 10:28,bible,False, , , , , ,Abimaele,Abimaele, ,False
+Sheba_Ophir,"Sheba, Ofiri","Sheba, Ophir","Gen 10:28, 29",bible,False, , , , , ,"Sheba, Ofiri","Sheba, Ofiri", ,False
+Havilah,Havila,Havilah,Gen 10:29,bible,False, , , , , ,Havila,Havila, ,False
+Jobab,Yobabi,Jobab,Gen 10:29,bible,False, , , , , ,Yobabu,Yobabi, ,False
+Ham_fn,1) Bamisrayimi: Bankunga 105:23,1) Egyptians: Psalm 105:23,2025-09-22,bible,False, , , , , ,1) Banisi: Nkunga 105:23,1) Baegipito: Nkumbu 105:23, ,False
+Canaan_fn,2) Bakanana: Yozue 13:3,2) Canaanites: Joshua 13:3,2025-09-22,bible,False, , , , , ,2) Bakanana: Yosua 13:3,2) Bakanaane: Yoshua 13:3, ,False
+Aram_fn,3) Baarami: Ozea 12:12,3) Arameans: Hosea 12:12,2025-09-22,bible,False, , , , , ,3) Baarama: Hosea 12:12,3) Baaramu: Hosea 12:12, ,False
+Elam_fn,4) Baelami: Esdrasi 4:9,4) Elamites: Ezra 4:9,2025-09-22,bible,False, , , , , ,4) Baelamu: Esra 4:9,4) Baelamu: Ezira 4:9, ,False
+Asshur_fn,5) Baasiria: Ezekiele 27:23,5) Assyrians: Ezekiel 27:23,2025-09-22,bible,False, , , , , ,5) Baashuri: Ezekiele 27:23,5) Baasiriya: Ezekiele 27:23, ,False
+Casluh_fn,6) Bafilistia: 1 Bansangu 1:12,6) Philistines: 1 Chronicles 1:12,2025-09-22,bible,False, , , , , ,6) Bafilistia: 1 Bansangu 1:12,6) Bafilisitia: 1 Nkanda ya Ntete ya Mayanga 1:12, ,False
+Cush_fn,7) Baetiopia [Bakushi]: 2 Bantotila 19:9,7) Ethiopians [Cushites]: 2 Kings 19:9,2025-09-22,bible,False, , , , , ,7) Mukushi: 2 Bantotila 19:9,7) Muetiopiya [Mukushi]: 2 Bakumbu 19:9, ,False
+Edom_fn,8) Baedomi: Kutanga 20:14-17,8) Edomites: Numbers 20:14-17,2025-09-22,bible,False, , , , , ,8) Baedomo: Mitalu 20:14-17,8) Baedomi: Manani 20:14-17, ,False
+Moab_fn,"9) Bamoabi: Kulonga 23:3, 4","9) Moabites: Deuteronomy 23:3, 4",2025-09-22,bible,False, , , , , ,"9) Bamoabi: Kulutumu 23:3, 4","9) Bamoabi: Deuteronome 23:3, 4", ,False
+Ammon_fn,10) Baamoni: Yozue 12:2,10) Ammonites: Joshua 12:2,2025-09-22,bible,False, , , , , ,10) Baamoni: Yosua 12:2,10) Baamoni: Yoshua 12:2, ,False
+Midian_fn,"11) Bamidiani: Kutanga 31:2, 3","11) Midianites: Numbers 31:2, 3",2025-09-22,bible,False, , , , , ,"11) Bamidiani: Mitalu 31:2, 3","11) Bamidiyani: Manani 31:2, 3", ,False
+Amalek_fn,12) Baamaleki: 1 Samuele 15:2,12) Amalekites: 1 Samuel 15:2,2025-09-22,bible,False, , , , , ,12) Baamaleki: 1 Samuele 15:2,12) Baamaleke: 1 Samuele 15:2, ,False
+Teman_fn,13) Batemani: Yobi 42:7,13) Temanites: Job 42:7,2025-09-22,bible,False, , , , , ,13) Batemani: Yobi 42:7,13) Batemani: Yobo 42:7, ,False
+Sidon_fn,14) Basidoni: Zakaria 9:2,14) Sidonians: Zechariah 9:2,2025-09-22,bible,False, , , , , ,14) Basidoni: Zekariya 9:2,14) Basidoni: Zakariya 9:2, ,False
+Heth_fn,15) Baheti: Kuyantika 15:20,15) Hittites: Genesis 15:20,2025-09-22,bible,False, , , , , ,15) Baheti: Ngitukulu 15:20,15) Bahiti: Genese 15:20, ,False
+Jebusite_fn,16) Bayebusi: Yozue 15:63,16) Jebusites: Joshua 15:63,2025-09-22,bible,False, , , , , ,16) Ayebusi: Yozua 15:63,16) Bayebusi: Yoshua 15:63, ,False
+Judith,Yuditi?,Judith?,"Genesis 26:34, 35",bible,False, , , , , ,Yuda?,Yuditi?, ,False
+Lud_fn,17) Balidiya: 1 Bansangu 1:17,17) Lydians: 1 Chronicles 1:17,"Jewish Antiquities, I, 143, 144 [vi, 4]",bible,False, , , , , ,17) Abalidia: 1 Mikanda ya Mintinu 1:17,17) Balidiya: 1 Nkanda ya Ntete ya Mayanga 1:17, ,False
+Ishmael_fn,18) Baishmaele: Kuyantika 37:27,18) Ishmaelites: Genesis 37:27,2025-09-22,bible,False, , , , , ,18) Aismaeli: Etuku 37:27,18) Baishimaele: Genese 37:27, ,False
+Amorite_fn,19) Baamori: Bazuzi 6:10,19) Amorites: Judges 6:10,2025-09-22,bible,False, , , , , ,19) Aamori: Bazuzi 6:10,19) Baaamori: Bantonu 6:10, ,False
+Hivite_fn,"20) Bahivi [Gibeoni]: Yozue 9:3, 7","20) Hivites [Gibeon]: Joshua 9:3, 7",Gibeonites,bible,False, , , , , ,"20) Aivi [Gibeoni]: Yozua 9:3, 7","20) Bahivi [Gibeoni]: Yoshua 9:3, 7", ,False
+Cain,Kaini,Cain,"Genesis 4:1, son Enoch same name as other",bible,False, , , , , ,Kaini,Kaini, ,False
+Abel,Abele,Abel,Genesis 4:2,bible,False, , , , , ,Abele,Abele, ,False
+Irad,Iradi,Irad,Genesis 4:18,bible,False, , , , , ,Iradi,Iradi, ,False
+Mehujael,Mehuyaele,Mehujael,Genesis 4:18,bible,False, , , , , ,Mehuyael,Mehuyaele, ,False
+Methushael,Metushaele,Methushael,"Genesis 4:18, son Lamech same as other",bible,False, , , , , ,Metusael,Metushayele, ,False
+Jabal,Yabali,Jabal,"Genesis 4:20 living in tents, have livestock",bible,False, , , , , ,Yabali,Yabali, ,False
+Jubal,Yubali,Jubal,Genesis 4:21 play harp and pipe,bible,False, , , , , ,Yubali,Yubali, ,False
+Zillah,Sila,Zillah,"Genesis 4:19, Adah is also a wife of Esau",bible,False, , , , , ,Sila,Zila, ,False
+Tubal-cain,Tubali-kaini,Tubal-cain,Genesis 4:22 tool of copper and iron,bible,False, , , , , ,Tubali-kaini,Tubali-kaini, ,False
+Naamah,Naama,Naamah,Genesis 4:22 his sister,bible,False, , , , , ,Naama,Naama, ,False
+Rehoboam,Roboami,Rehoboam,first king of southern kingdom of Juda,A6-A,False, , , , , ,Rehoboamu,Rehoboamu, ,False
+Abijah,Abiya (Abiyami),Abijah (Abijam),"3 years, also Abijam",A6-A,False, , , , , ,Abija (Abijamu),Abiya (Abiyamu), ,False
+Asa,Asa,Asa,A6-A,A6-A,False, , , , , ,Asa,Asa, ,False
+Jehoshaphat,Yozafati,Jehoshaphat, ,A6-A,False, , , , , ,Yosafati,Yoshafati, ,False
+Jehoram2,Yorami,Jehoram, ,A6-A,False, , , , , ,Yoramu,Yehoramu, ,False
 Ahaziah,Ahazia,Ahaziah, ,A6-A,False, , , , , ,Ahazia,Ahahaziya, ,False
-Athaliah,Malkia Athaliah,Queen Athaliah,Queen Athaliah,A6-A,False, , , , , ,Ntotila Atalia,Ntinukento Ataliya, ,False
-Jehoash,Yehoash,Jehoash, ,A6-A,False, , , , , ,Yehoasi,Yeyoashi, ,False
-Amaziah,Amasiah,Amaziah, ,A6-A,False, , , , , ,Amazia,Amaziya, ,False
-Uzziah,Uzziah (Azaria),Uzziah (Azariah),also Azariah,A6-A,False, , , , , ,Uzia (Azaria),Uziya (Azariya), ,False
-Jeroboam,Jeroboam,Jeroboam,first king of northern 10-tribe kingdom,A6-A,False, , , , , ,Yeroboamu,Yeroboamu, ,False
-Nadab,Nadab,Nadab,less than 2,A6-A,False, , , , , ,Nadabi,Nadabo, ,False
+Athaliah,Ntotila-nkento Atalia,Queen Athaliah,Queen Athaliah,A6-A,False, , , , , ,Ntotila Atalia,Ntinukento Ataliya, ,False
+Jehoash,Yehoashi,Jehoash, ,A6-A,False, , , , , ,Yehoasi,Yeyoashi, ,False
+Amaziah,Amazia,Amaziah, ,A6-A,False, , , , , ,Amazia,Amaziya, ,False
+Uzziah,Uzia (Azaria),Uzziah (Azariah),also Azariah,A6-A,False, , , , , ,Uzia (Azaria),Uziya (Azariya), ,False
+Jeroboam,Yeroboami,Jeroboam,first king of northern 10-tribe kingdom,A6-A,False, , , , , ,Yeroboamu,Yeroboamu, ,False
+Nadab,Nadabi,Nadab,less than 2,A6-A,False, , , , , ,Nadabi,Nadabo, ,False
 Baasha,Baasha,Baasha, ,A6-A,False, , , , , ,Baasa,Baasha, ,False
-Elah,Elah,Elah, ,A6-A,False, , , , , ,Ela,Ela, ,False
+Elah,Ela,Elah, ,A6-A,False, , , , , ,Ela,Ela, ,False
 Zimri,Zimri,Zimri,Only 7 days in ca. 751 BCE,A6-A,False, , , , , ,Zimri,Zimiri, ,False
-OmriTibni,Omri na Tibni pamoja,Omri and Tibni together,4 years Omri and Tibni,A6-A,False, , , , , ,Omri ye Tibni kumosi,Omuri na Tibini pamosi, ,False
-Omri,Omri (peke yake),Omri (alone),from 947 Omri alone,A6-A,False, , , , , ,Omri (ye mosi),Omuri (mosi kaka), ,False
-Ahab,Ahabu,Ahab, ,A6-A,False, , , , , ,Ahabu,Ahabu, ,False
-Jehoram,Yehoramu,Jehoram, ,A6-A,False, , , , , ,Yoramu,Yehoramu, ,False
+OmriTibni,Omri ti Tibni kumosi,Omri and Tibni together,4 years Omri and Tibni,A6-A,False, , , , , ,Omri ye Tibni kumosi,Omuri na Tibini pamosi, ,False
+Omri,Omri (yandi mosi),Omri (alone),from 947 Omri alone,A6-A,False, , , , , ,Omri (ye mosi),Omuri (mosi kaka), ,False
+Ahab,Ahabi,Ahab, ,A6-A,False, , , , , ,Ahabu,Ahabu, ,False
+Jehoram,Yorami,Jehoram, ,A6-A,False, , , , , ,Yoramu,Yehoramu, ,False
 Jehu,Yehu,Jehu, ,A6-A,False, , , , , ,Yehu,Yehu, ,False
-Jehoahaz2,Jeoahaz,Jehoahaz, ,A6-A,False, , , , , ,Yehoahazi,Yehoahazi, ,False
-JehoahazJehoash,Jeoahaz na Yehoash,Jehoahaz and Jehoash,For 3 years Jeoahaz and Jeoash reigned together,A6-A,False, , , , , ,Yehoahazi ye Yehoasi,Yehoahazi na Yehoashi, ,False
-Jehoash2,Yehoash (peke yake),Jehoash (alone),Jehoash (alone),A6-A,False, , , , , ,Yehoasi (ye mosi),Yehoashi (mosi kaka), ,False
-Jeroboam2,Jeroboam II,Jeroboam II, ,A6-A,False, , , , , ,Yeroboamu II,Yeroboamu wa Zole, ,False
+Jehoahaz2,Yehoahazi,Jehoahaz, ,A6-A,False, , , , , ,Yehoahazi,Yehoahazi, ,False
+JehoahazJehoash,Yehoahazi ti Yehoashi,Jehoahaz and Jehoash,For 3 years Jeoahaz and Jeoash reigned together,A6-A,False, , , , , ,Yehoahazi ye Yehoasi,Yehoahazi na Yehoashi, ,False
+Jehoash2,Yehoashi (yandi mosi),Jehoash (alone),Jehoash (alone),A6-A,False, , , , , ,Yehoasi (ye mosi),Yehoashi (mosi kaka), ,False
+Jeroboam2,Yeroboami II,Jeroboam II, ,A6-A,False, , , , , ,Yeroboamu II,Yeroboamu wa Zole, ,False
 Elijah,Eliya,Elijah, ,A6-A,False, , , , , ,Eliya,Eliya, ,False
 Elisha,Elisha,Elisha, ,A6-A,False, , , , , ,Elisha,Elisha, ,False
 Jonah,Yona,Jonah, ,A6-A,False, , , , , ,Yona,Yona, ,False
-Amos,AMOS,Amos, ,A6-A,False, , , , , ,Amosi,Amosi, ,False
-Joel,Joel,Joel, ,A6-A,False, , , , , ,Yoeli,Yoyele, ,False
-Jotham,Jothamu,Jotham,A6-B,A6-B,False, , , , , ,Yotamu,Yotamu, ,False
-Ahaz,Ahaz,Ahaz, ,A6-B,False, , , , , ,Ahazi,Ahazi, ,False
-Hezekiah,Hezekia,Hezekiah, ,A6-B,False, , , , , ,Ezekia,Hezekiya, ,False
+Amos,Amosi,Amos, ,A6-A,False, , , , , ,Amosi,Amosi, ,False
+Joel,Yoele,Joel, ,A6-A,False, , , , , ,Yoeli,Yoyele, ,False
+Jotham,Yotami,Jotham,A6-B,A6-B,False, , , , , ,Yotamu,Yotamu, ,False
+Ahaz,Ahazi,Ahaz, ,A6-B,False, , , , , ,Ahazi,Ahazi, ,False
+Hezekiah,Ezekiasi,Hezekiah, ,A6-B,False, , , , , ,Ezekia,Hezekiya, ,False
 Manasseh,Manase,Manasseh, ,A6-B,False, , , , , ,Manase,Manase, ,False
-Amon,Amon,Amon, ,A6-B,False, , , , , ,Amoni,Amoni, ,False
-Josiah,Yosia,Josiah, ,A6-B,False, , , , , ,Yosia,Yoshiya, ,False
-Jehoahaz,Yehoahaz,Jehoahaz,Only 3 months,A6-B,False, , , , , ,Yehoahazi,Yehoahazi, ,False
-Jehoiakim,Jehoiakim,Jehoiakim, ,A6-B,False, , , , , ,Yehoiakimu,Yeyoiakimu, ,False
-Jehoiachin,Jehoiachin,Jehoiachin,Only 3 months 10 days,A6-B,False, , , , , ,Jehoiakhini,Yeyoiakini, ,False
-Zedekiah,Zedekiah,Zedekiah, ,A6-B,False, , , , , ,Sedekia,Zedekiya, ,False
+Amon,Amoni,Amon, ,A6-B,False, , , , , ,Amoni,Amoni, ,False
+Josiah,Yozia,Josiah, ,A6-B,False, , , , , ,Yosia,Yoshiya, ,False
+Jehoahaz,Yehoahazi,Jehoahaz,Only 3 months,A6-B,False, , , , , ,Yehoahazi,Yehoahazi, ,False
+Jehoiakim,Yoyakimi,Jehoiakim, ,A6-B,False, , , , , ,Yehoiakimu,Yeyoiakimu, ,False
+Jehoiachin,Yoyakini,Jehoiachin,Only 3 months 10 days,A6-B,False, , , , , ,Jehoiakhini,Yeyoiakini, ,False
+Zedekiah,Sedekia,Zedekiah, ,A6-B,False, , , , , ,Sedekia,Zedekiya, ,False
 Zechariah,Zekaria,Zechariah,"reign only recorded 6 months, probably only established 792 BCE",A6-B,False, , , , , ,Zekaria,Zakariya, ,False
-Shallum,Schallum,Shallum,only one month,A6-B,False, , , , , ,Shalumu,Shalumu, ,False
-Menahem,Menahem,Menahem, ,A6-B,False, , , , , ,Menahemi,Menahe, ,False
-Pekahiah,Pekahiah,Pekahiah, ,A6-B,False, , , , , ,Pekahia,Pekahiya, ,False
-Pekah,Pekah,Pekah, ,A6-B,False, , , , , ,Pekahu,Peka, ,False
-Hoshea,Hoshea,Hoshea,9 years from c. 748,A6-B,False, , , , , ,Hoshea,Hoshea, ,False
-Hosea,Hosea,Hosea, ,A6-B,False, , , , , ,Hosea,Hosea, ,False
-Isaiah,Isaya,Isaiah, ,A6-B,False, , , , , ,Yesaya,Ezaya, ,False
+Shallum,Salume,Shallum,only one month,A6-B,False, , , , , ,Shalumu,Shalumu, ,False
+Menahem,Menahemi,Menahem, ,A6-B,False, , , , , ,Menahemi,Menahe, ,False
+Pekahiah,Pekahia,Pekahiah, ,A6-B,False, , , , , ,Pekahia,Pekahiya, ,False
+Pekah,Peka,Pekah, ,A6-B,False, , , , , ,Pekahu,Peka, ,False
+Hoshea,Ozea,Hoshea,9 years from c. 748,A6-B,False, , , , , ,Hoshea,Hoshea, ,False
+Hosea,Ozea,Hosea, ,A6-B,False, , , , , ,Hosea,Hosea, ,False
+Isaiah,Yezaya,Isaiah, ,A6-B,False, , , , , ,Yesaya,Ezaya, ,False
 Micah,Mika,Micah, ,A6-B,False, , , , , ,Mika,Mika, ,False
-Zephaniah,Zephania,Zephaniah, ,A6-B,False, , , , , ,Sefania,Zefaniya, ,False
-Nahum,Nahum,Nahum, ,A6-B,False, , , , , ,Nahumu,Nahumu, ,False
-Jeremiah,Jeremiah,Jeremiah, ,A6-B,False, , , , , ,Yeremia,Yeremia, ,False
-Habakkuk,Habakuk,Habakkuk, ,A6-B,False, , , , , ,Habakuku,Habakuku, ,False
-Daniel,Daniel,Daniel, ,A6-B,False, , , , , ,Daniele,Daniele, ,False
-Ezekiel,Ezekiel,Ezekiel, ,A6-B,False, , , , , ,Ezekiele,Ezekiele, ,False
-Obadiah,Obadiah,Obadiah, ,A6-B,False, , , , , ,Obadia,Obadiya, ,False
-Babylon,"Danieli 2:32, 36-38; 7: 4","Daniel 2:32, 36-38; 7:4", ,B9,False, , , , , ,"Daniele 2:32, 36-38; 7:4","Daniele 2:32, 36-38; 7:4", ,False
-Medopersia,"Danieli 2:32, 39; 7: 5","Daniel 2:32, 39; 7:5", ,B9,False, , , , , ,"Daniele 2:32, 39; 7:5","Daniele 2:32, 39; 7:5", ,False
-Greece,"Danieli 2:32, 39; 7: 6","Daniel 2:32, 39; 7:6", ,B9,False, , , , , ,"Daniele 2:32, 39; 7:6","Daniele 2:32, 39; 7:6", ,False
-Rome,"Danieli 2:33, 40; 7: 7","Daniel 2:33, 40; 7:7", ,B9,False, , , , , ,"Daniele 2:33, 40; 7:7","Daniele 2:33, 40; 7:7", ,False
-Angloamerica,"Danieli 2:33, 41-43","Daniel 2:33, 41-43", ,B9,False, , , , , ,"Daniele 2:33, 41-43","Daniele 2:33, 41-43", ,False
-Babylon_c,Babeli,Babylon, ,B9,False, , , , , ,Babilona,Babilone, ,False
-Medopersia_c,Medo-Persia,Medo-Persia, ,B9,False, , , , , ,Medo-Pesia,Medo-Peresi, ,False
-Greece_c,Ugiriki,Greece, ,B9,False, , , , , ,Greki,Girese, ,False
+Zephaniah,Sefania,Zephaniah, ,A6-B,False, , , , , ,Sefania,Zefaniya, ,False
+Nahum,Nahumi,Nahum, ,A6-B,False, , , , , ,Nahumu,Nahumu, ,False
+Jeremiah,Yeremia,Jeremiah, ,A6-B,False, , , , , ,Yeremia,Yeremia, ,False
+Habakkuk,Abakuki,Habakkuk, ,A6-B,False, , , , , ,Habakuku,Habakuku, ,False
+Daniel,Daniele,Daniel, ,A6-B,False, , , , , ,Daniele,Daniele, ,False
+Ezekiel,Ezekiele,Ezekiel, ,A6-B,False, , , , , ,Ezekiele,Ezekiele, ,False
+Obadiah,Obadia,Obadiah, ,A6-B,False, , , , , ,Obadia,Obadiya, ,False
+Babylon,"Daniele 2:32, 36-38; 7:4","Daniel 2:32, 36-38; 7:4", ,B9,False, , , , , ,"Daniele 2:32, 36-38; 7:4","Daniele 2:32, 36-38; 7:4", ,False
+Medopersia,"Daniele 2:32, 39; 7:5","Daniel 2:32, 39; 7:5", ,B9,False, , , , , ,"Daniele 2:32, 39; 7:5","Daniele 2:32, 39; 7:5", ,False
+Greece,"Daniele 2:32, 39; 7:6","Daniel 2:32, 39; 7:6", ,B9,False, , , , , ,"Daniele 2:32, 39; 7:6","Daniele 2:32, 39; 7:6", ,False
+Rome,"Daniele 2:33, 40; 7:7","Daniel 2:33, 40; 7:7", ,B9,False, , , , , ,"Daniele 2:33, 40; 7:7","Daniele 2:33, 40; 7:7", ,False
+Angloamerica,"Daniele 2:33, 41-43","Daniel 2:33, 41-43", ,B9,False, , , , , ,"Daniele 2:33, 41-43","Daniele 2:33, 41-43", ,False
+Babylon_c,Babilone,Babylon, ,B9,False, , , , , ,Babilona,Babilone, ,False
+Medopersia_c,Medo-Persi,Medo-Persia, ,B9,False, , , , , ,Medo-Pesia,Medo-Peresi, ,False
+Greece_c,Gresi,Greece, ,B9,False, , , , , ,Greki,Girese, ,False
 Rome_c,Roma,Rome, ,B9,False, , , , , ,Roma,Roma, ,False
-Angloamerica_c,Anglo-America,Anglo-America, ,B9,False, , , , , ,Anglo-Amerika,Anglo-Amerike, ,False
-daniel2_1,Mfalme Nebukadreza,King Nebuchadnezzar,607 BCE,B9,True, , , , , ,Ntinu Nebukadneza,Ntinu Nebukadinesari, ,False
-daniel2_2,huharibu Yerusalemu,destroys Jerusalem, ,B9,True, , , , , ,ke bebisanga Yerusaleme,yabungisa Yerusaleme, ,False
-daniel2_3,Inashinda Babeli,Conquers Babylon,539 BCE,B9,True, , , , , ,ke sukisanga Babilone,Yabaka Babilone, ,False
-daniel2_4,Amri ya Cyrus inarudi,Cyrus decrees return,537 BCE,B9,True, , , , , ,Koresi ke twisangansiku,Sirisi walanda basongi, ,False
-daniel2_5,ya Wayahudi kwenda Yerusalemu,of Jews to Jerusalem, ,B9,True, , , , , ,ya b Yuda kuna Yerusaleme,ya Bayuda kosi Yerusaleme, ,False
-daniel2_6,Alexander Mkuu,Alexander the Great,331 BCE,B9,True, , , , , ,Alekhandele O Nene,Alekisandele Monene, ,False
-daniel2_7,Inashinda Uajemi,conquers Persia, ,B9,True, , , , , ,ke sukisanga Persia,yabaka Peresi, ,False
-daniel2_8,Sheria juu ya Israeli,Rules over Israel,63 BCE,B9,True, , , , , ,Ke yalang’ Israel,Yatamba na Israele, ,False
-daniel2_9,Huharibu Yerusalemu,Destroys Jerusalem,70 CE,B9,True, , , , , ,Ke bebisanga Yerusaleme,Yabungisa Yerusaleme, ,False
-daniel2_10,"Wakati wa Vita vya Kwanza vya Dunia,","During World War I,",1914-1918 CE,B9,True, , , , , ,"Mu Ntinu ya nza ya zole,","Na ntangu ya Nkondo ya Nza I,", ,False
-daniel2_11,Nguvu ya Ulimwenguni ya Anglo-Amerika,Anglo-American World Power, ,B9,True, , , , , ,Ngolo ya nza ya Anglo-Amerika,Kimosi kia Anglo-Amerike ya Nza, ,False
-daniel2_12,huja kuwa,comes into being,End 4.2,B9,True, , , , , ,ke kwizanga,kiantangika, ,False
-607BCE,607 B.C.E.,607 B.C.E.,accommodate for language,B9,True, , , , , ,607 L.T.K.,607 B.C.E., ,False
-539BCE,539 B.C.E.,539 B.C.E.,systems in style:,B9,True, , , , , ,539 L.T.K.,539 B.C.E., ,False
-537BCE,537 B.C.E.,537 B.C.E.,>>year 537 before time<<,B9,True, , , , , ,537 L.T.K.,537 B.C.E., ,False
-331BCE,331 B.C.E.,331 B.C.E.,so they need a word,B9,True, , , , , ,331 L.T.K.,331 B.C.E., ,False
-63BCE,63 B.C.E.,63 B.C.E.,prior to the year,B9,True, , , , , ,63 L.T.K.,63 B.C.E., ,False
-70CE,70 C.E.,70 C.E.,and something,B9,True, , , , , ,70 T.K.,70 C.E., ,False
-1914CE,1914-1918 C.E.,1914-1918 C.E.,after the year,B9,True, , , , , ,1914-1918 T.K.,1914-1918 C.E., ,False
-7times,Ufunuo 12: 9,Revelation 12:9, ,scripture,False, , , , , ,Kusonga 12:9,Luyaluzwa 12:9, ,False
-affliction2,Matendo 7: 6,Acts 7:6, ,scripture,False, , , , , ,Mavangu 7:6,Misala 7:6, ,False
-eastern-zhou,770-256 KK,770-256 B.C.E., ,span_bc,False, , , , , ,770-256 L.T.K.,770-256 B.C.E., ,False
-430years,1943 - 1513 B.C.E.,1943 – 1513 B.C.E., ,span_bce,False, , , , , ,1943 – 1513 L.T.K.,1943 – 1513 B.C.E., ,False
-eastern-han,25-220 CE,25-220 C.E., ,span_ce,False, , , , , ,25-220 T.K.,25-220 C.E., ,False
-northern-dynasties,368-581 CE,368-581 C.E., ,span_ce,False, , , , , ,368-581 T.K.,368-581 C.E., ,False
-southern-dynasties,420-589 CE,420-589 C.E., ,span_ce,False, , , , , ,420-589 T.K.,420-589 C.E., ,False
+Angloamerica_c,Anglo-Amerika,Anglo-America, ,B9,False, , , , , ,Anglo-Amerika,Anglo-Amerike, ,False
+daniel2_1,Ntotila Nebukadenezare,King Nebuchadnezzar,607 BCE,B9,True, , , , , ,Ntinu Nebukadneza,Ntinu Nebukadinesari, ,False
+daniel2_2,ke fwa Yeruzalemi,destroys Jerusalem, ,B9,True, , , , , ,ke bebisanga Yerusaleme,yabungisa Yerusaleme, ,False
+daniel2_3,Ke nunga Babilone,Conquers Babylon,539 BCE,B9,True, , , , , ,ke sukisanga Babilone,Yabaka Babilone, ,False
+daniel2_4,Sirusi me pesa nsiku ya kuvutuka,Cyrus decrees return,537 BCE,B9,True, , , , , ,Koresi ke twisangansiku,Sirisi walanda basongi, ,False
+daniel2_5,ya Bayuda na Yeruzalemi,of Jews to Jerusalem, ,B9,True, , , , , ,ya b Yuda kuna Yerusaleme,ya Bayuda kosi Yerusaleme, ,False
+daniel2_6,Alesandre ya Nene,Alexander the Great,331 BCE,B9,True, , , , , ,Alekhandele O Nene,Alekisandele Monene, ,False
+daniel2_7,ke nunga Persi,conquers Persia, ,B9,True, , , , , ,ke sukisanga Persia,yabaka Peresi, ,False
+daniel2_8,Ke yalaka Izraele,Rules over Israel,63 BCE,B9,True, , , , , ,Ke yalang’ Israel,Yatamba na Israele, ,False
+daniel2_9,Ke fwa Yeruzalemi,Destroys Jerusalem,70 CE,B9,True, , , , , ,Ke bebisanga Yerusaleme,Yabungisa Yerusaleme, ,False
+daniel2_10,"Na ntangu ya Mvita ya Ntete ya Nsi-Ntoto,","During World War I,",1914-1918 CE,B9,True, , , , , ,"Mu Ntinu ya nza ya zole,","Na ntangu ya Nkondo ya Nza I,", ,False
+daniel2_11,Ngolo ya Nsi-Ntoto ya Mvimba ya Anglo-Amerika,Anglo-American World Power, ,B9,True, , , , , ,Ngolo ya nza ya Anglo-Amerika,Kimosi kia Anglo-Amerike ya Nza, ,False
+daniel2_12,ke basika,comes into being,End 4.2,B9,True, , , , , ,ke kwizanga,kiantangika, ,False
+607BCE,607 N.T.B.,607 B.C.E.,accommodate for language,B9,True, , , , , ,607 L.T.K.,607 B.C.E., ,False
+539BCE,539 N.T.B.,539 B.C.E.,systems in style:,B9,True, , , , , ,539 L.T.K.,539 B.C.E., ,False
+537BCE,537 N.T.B.,537 B.C.E.,>>year 537 before time<<,B9,True, , , , , ,537 L.T.K.,537 B.C.E., ,False
+331BCE,331 N.T.B.,331 B.C.E.,so they need a word,B9,True, , , , , ,331 L.T.K.,331 B.C.E., ,False
+63BCE,63 N.T.B.,63 B.C.E.,prior to the year,B9,True, , , , , ,63 L.T.K.,63 B.C.E., ,False
+70CE,70 T.B.,70 C.E.,and something,B9,True, , , , , ,70 T.K.,70 C.E., ,False
+1914CE,1914-1918 T.B.,1914-1918 C.E.,after the year,B9,True, , , , , ,1914-1918 T.K.,1914-1918 C.E., ,False
+7times,Kusonga 12:9,Revelation 12:9, ,scripture,False, , , , , ,Kusonga 12:9,Luyaluzwa 12:9, ,False
+affliction2,Bisalu 7:6,Acts 7:6, ,scripture,False, , , , , ,Mavangu 7:6,Misala 7:6, ,False
+eastern-zhou,770-256 N.T.B.,770-256 B.C.E., ,span_bc,False, , , , , ,770-256 L.T.K.,770-256 B.C.E., ,False
+430years,1943 – 1513 N.T.B.,1943 – 1513 B.C.E., ,span_bce,False, , , , , ,1943 – 1513 L.T.K.,1943 – 1513 B.C.E., ,False
+eastern-han,25-220 T.B.,25-220 C.E., ,span_ce,False, , , , , ,25-220 T.K.,25-220 C.E., ,False
+northern-dynasties,368-581 T.B.,368-581 C.E., ,span_ce,False, , , , , ,368-581 T.K.,368-581 C.E., ,False
+southern-dynasties,420-589 T.B.,420-589 C.E., ,span_ce,False, , , , , ,420-589 T.K.,420-589 C.E., ,False
 khmer_empire,804 – 1431,804 – 1431, ,timespan,True, , , , , , , , ,False
 byzantine_empire,330 – 1453,330 – 1453, ,timespan,True, , , , , , , , ,False
 ottoman_empire,1299 – 1922,1299 – 1922, ,timespan,True, , , , , , , , ,False
@@ -494,50 +494,50 @@ revival_le_dynasty,1533-1789,1533-1789, ,timespan,True, , , , , , , , ,False
 nguyen_dynasty,1802 – 1883,1802 – 1883, ,timespan,True, , , , , , , , ,False
 edo,1603 – 1868,1603 – 1868, ,timespan,True, , , , , , , , ,False
 meiji,1868 – 1912,1868 – 1912, ,timespan,True, , , , , , , , ,False
-Julius,Julius,Julius, ,wiki,False, , , , , ,Yulius,Yulio, ,False
+Julius,Yuliusi,Julius, ,wiki,False, , , , , ,Yulius,Yulio, ,False
 Caligula,Caligula,Caligula, ,wiki,False, , , , , ,Kaligula,Kaligula, ,False
 Nero,Nero,Nero, ,wiki,False, , , , , ,Nero,Neroni, ,False
-Galba-Otho-Vitellius,"Galba, Otho na Vitellius (Mwaka wa Watawala wanne)","Galba, Otho and Vitellius (Year of the Four Emperors)", ,wiki,False, , , , , ,"Galba, Otho ti Vitellius (Mvu ya Bantinu Ya Yiye)","Galba, Oto na Viteliyosi (Mvula ya Bantinu Bana)", ,False
-Vespasian,Vespasian,Vespasian, ,wiki,False, , , , , ,Vespasian,Vespasiyani, ,False
+Galba-Otho-Vitellius,"Galba, Otho ti Vitellius (Mvu ya Bantotila Yiya)","Galba, Otho and Vitellius (Year of the Four Emperors)", ,wiki,False, , , , , ,"Galba, Otho ti Vitellius (Mvu ya Bantinu Ya Yiye)","Galba, Oto na Viteliyosi (Mvula ya Bantinu Bana)", ,False
+Vespasian,Vespaziano,Vespasian, ,wiki,False, , , , , ,Vespasian,Vespasiyani, ,False
 covid19,COVID-19,Covid-19, ,wiki,False, , , , , ,Covid-19,Kovidi-19, ,False
-nicaea1,Baraza la kwanza la Nicaea,First Council of Nicaea, ,wiki,False, , , , , ,Munkandilu ya Nicaea ya Ntete,Lusambisanu lwa Ntete lwa Nikeya, ,False
-oxyrhynchus,Oxyrhynchus papyri,Oxyrhynchus Papyri, ,wiki,False, , , , , ,Papiri ya Oxyrhynchus,Mapapilio ya Okirinko, ,False
-p52,Papyrus P52,Papyrus P52, ,wiki,False, , , , , ,Papiri P52,Papilio P52, ,False
-qing-dynasty_c,Nasaba ya Qing,Qing dynasty,1636-1912,wiki,False, , , , , ,Nsiku ya Qing,Diyunasiti ya Qing, ,False
-ming-dynasty_c,Nasaba ya Ming katika Imperial China,Ming dynasty in imperial China,1368-1644,wiki,False, , , , , ,Nsiku ya Ming mu China ya ntinu,Diyunasiti ya Ming na Shina ya Ntinu, ,False
+nicaea1,Lukutakanu ya Ntete ya Nicaea,First Council of Nicaea, ,wiki,False, , , , , ,Munkandilu ya Nicaea ya Ntete,Lusambisanu lwa Ntete lwa Nikeya, ,False
+oxyrhynchus,Bapapirusi ya Oxyrhynchus,Oxyrhynchus Papyri, ,wiki,False, , , , , ,Papiri ya Oxyrhynchus,Mapapilio ya Okirinko, ,False
+p52,Papirusi P52,Papyrus P52, ,wiki,False, , , , , ,Papiri P52,Papilio P52, ,False
+qing-dynasty_c,Kimfumu ya Qing,Qing dynasty,1636-1912,wiki,False, , , , , ,Nsiku ya Qing,Diyunasiti ya Qing, ,False
+ming-dynasty_c,Kimfumu ya Ming na Chine ya Ntama,Ming dynasty in imperial China,1368-1644,wiki,False, , , , , ,Nsiku ya Ming mu China ya ntinu,Diyunasiti ya Ming na Shina ya Ntinu, ,False
 yuan-dynasty_c,Yuan,Yuan,1271-1368,wiki,False, , , , , ,Yuan,Yuwani, ,False
-southern-song_c,Wimbo wa Kusini,Southern Song,1127-1279,wiki,False, , , , , ,Song ya Banzulu,Shungu ya Mbi ya Shungu, ,False
-northern-song_c,Wimbo wa Kaskazini,Northern Song,960-1127,wiki,False, , , , , ,Song ya Nza (Northern Song),Shungu ya Ngo ya Shungu, ,False
-western-xia_c,Western Xia,Western Xia,1038-1227,wiki,False, , , , , ,Xia ya Niousi (Western Xia),Sia ya Ouesite, ,False
+southern-song_c,Song ya Sudi,Southern Song,1127-1279,wiki,False, , , , , ,Song ya Banzulu,Shungu ya Mbi ya Shungu, ,False
+northern-song_c,Song ya Nordi,Northern Song,960-1127,wiki,False, , , , , ,Song ya Nza (Northern Song),Shungu ya Ngo ya Shungu, ,False
+western-xia_c,Xia ya Westi,Western Xia,1038-1227,wiki,False, , , , , ,Xia ya Niousi (Western Xia),Sia ya Ouesite, ,False
 Copernicus,Nicolaus Copernicus,Nicolaus Copernicus, ,wiki,False, , , , , ,Nicolaus Copernicus,Nikolao Koperniko, ,False
 Galileo,Galileo Galilei,Galileo Galilei,Galileo di Vincenzo Bonaiuti de' Galilei,wiki,False, , , , , ,Galileo Galilei,Galile Galile, ,False
 Newton,Isaac Newton,Isaac Newton, ,wiki,False, , , , , ,Isaac Newton,Izaki Neutoni, ,False
-shang-dynasty_c,Nasaba ya Shang,Shang dynasty,c. 1600-1046 BC,wiki,False, , , , , ,Kimfumu ki Shang (Shang dynasty),Diyunasiti ya Shang, ,False
-western-zhou_c,Zhou Magharibi,Western Zhou,c. 1046-771 BC,wiki,False, , , , , ,Zhou ya Nza (Western Zhou),Zuo ya Ouesite, ,False
-eastern-zhou_c,Zhou ya Mashariki,Eastern Zhou,770-256 BC,wiki,False, , , , , ,Zhou ya Ntele (Eastern Zhou),Zuo ya Este, ,False
-western-han_c,Western Han,Western Han,207 BC – 9 CE,wiki,False, , , , , ,Han ya Nza (Western Han),Hani ya Ouesite, ,False
-eastern-han_c,Mashariki Han,Eastern Han,25-220 CE,wiki,False, , , , , ,Han ya Ntele (Eastern Han),Hani ya Este, ,False
-three-kingdoms_c,China,China,Three kingdoms 220-280 CE,wiki,False, , , , , ,China,Shina, ,False
-sixteen-kingdoms_c,China,China,Sixteen kingdoms 304-439 CE,wiki,False, , , , , ,China,Shina, ,False
-northern-dynasties_c,Nasaba za kaskazini,Northern dynasties,368-581 CE,wiki,False, , , , , ,Bimfumu bia Nza (Northern dynasties),Diyunasiti ya Ngo, ,False
-southern-dynasties_c,Nasaba za kusini,Southern dynasties,420-589 CE,wiki,False, , , , , ,Bimfumu bia Ntele (Southern dynasties),Diyunasiti ya Mbi, ,False
-tang-dynasty2_c,Nasaba ya Tang,Tang dynasty,"618-690, 705-907",wiki,False, , , , , ,Kimfumu ki Tang (Tang dynasty),Diyunasiti ya Tang, ,False
-byzantine_empire_c,Dola ya Byzantine,Byzantine Empire, ,wiki,False, , , , , ,Kimfumu ki Byzantine (Byzantine Empire),Kimfumu kia Bizantine, ,False
-ottoman_empire_c,Dola ya Ottoman,Ottoman Empire, ,wiki,False, , , , , ,Kimfumu ki Ottoman (Ottoman Empire),Kimfumu kia Otomane, ,False
+shang-dynasty_c,Kimfumu ya Shang,Shang dynasty,c. 1600-1046 BC,wiki,False, , , , , ,Kimfumu ki Shang (Shang dynasty),Diyunasiti ya Shang, ,False
+western-zhou_c,Zhou ya Westi,Western Zhou,c. 1046-771 BC,wiki,False, , , , , ,Zhou ya Nza (Western Zhou),Zuo ya Ouesite, ,False
+eastern-zhou_c,Zhou ya Esti,Eastern Zhou,770-256 BC,wiki,False, , , , , ,Zhou ya Ntele (Eastern Zhou),Zuo ya Este, ,False
+western-han_c,Han ya Westi,Western Han,207 BC – 9 CE,wiki,False, , , , , ,Han ya Nza (Western Han),Hani ya Ouesite, ,False
+eastern-han_c,Han ya Esti,Eastern Han,25-220 CE,wiki,False, , , , , ,Han ya Ntele (Eastern Han),Hani ya Este, ,False
+three-kingdoms_c,Chine,China,Three kingdoms 220-280 CE,wiki,False, , , , , ,China,Shina, ,False
+sixteen-kingdoms_c,Chine,China,Sixteen kingdoms 304-439 CE,wiki,False, , , , , ,China,Shina, ,False
+northern-dynasties_c,Bimfumu ya Nordi,Northern dynasties,368-581 CE,wiki,False, , , , , ,Bimfumu bia Nza (Northern dynasties),Diyunasiti ya Ngo, ,False
+southern-dynasties_c,Bimfumu ya Sudi,Southern dynasties,420-589 CE,wiki,False, , , , , ,Bimfumu bia Ntele (Southern dynasties),Diyunasiti ya Mbi, ,False
+tang-dynasty2_c,Kimfumu ya Tang,Tang dynasty,"618-690, 705-907",wiki,False, , , , , ,Kimfumu ki Tang (Tang dynasty),Diyunasiti ya Tang, ,False
+byzantine_empire_c,Kimfumu ya Byzantine,Byzantine Empire, ,wiki,False, , , , , ,Kimfumu ki Byzantine (Byzantine Empire),Kimfumu kia Bizantine, ,False
+ottoman_empire_c,Kimfumu ya Ottoman,Ottoman Empire, ,wiki,False, , , , , ,Kimfumu ki Ottoman (Ottoman Empire),Kimfumu kia Otomane, ,False
 Genghis,Genghis Khan,Genghis Khan, ,wiki,False, , , , , ,Genghis Khan,Zengisi Hani, ,False
-inca_empire_c,Dola ya Inca,Inca Empire, ,wiki,False, , , , , ,Kimfumu ki Inca (Inca empire),Kimfumu kia Inka, ,False
-gupta_empire_c,Dola ya Gupta,Gupta Empire, ,wiki,False, , , , , ,Kimfumu ki Gupta (Gupta Empire),Kimfumu kia Gupta, ,False
+inca_empire_c,Kimfumu ya Inca,Inca Empire, ,wiki,False, , , , , ,Kimfumu ki Inca (Inca empire),Kimfumu kia Inka, ,False
+gupta_empire_c,Kimfumu ya Gupta,Gupta Empire, ,wiki,False, , , , , ,Kimfumu ki Gupta (Gupta Empire),Kimfumu kia Gupta, ,False
 Teotihuacan_c,Teotihuacan,Teotihuacan, ,wiki,False, , , , , ,Teotihuacan,Teotiuakane, ,False
-Abbasid_c,Ukhalifa wa Abbasid,Abbasid Caliphate, ,wiki,False, , , , , ,Caliphate ya Abbasid (Abbasid Caliphate),Kalifate ya Abasidi, ,False
-Mamluk_c,Mamluk Sultanate,Mamluk Sultanate, ,wiki,False, , , , , ,Sultanate ya Mamluk (Mamluk Sultanate),Sultanate ya Mameluko, ,False
+Abbasid_c,Kimfumu ya Abbasid,Abbasid Caliphate, ,wiki,False, , , , , ,Caliphate ya Abbasid (Abbasid Caliphate),Kalifate ya Abasidi, ,False
+Mamluk_c,Kimfumu ya Mamluki,Mamluk Sultanate, ,wiki,False, , , , , ,Sultanate ya Mamluk (Mamluk Sultanate),Sultanate ya Mameluko, ,False
 Al-Ghazali,Al-Ghazali,Al-Ghazali,2024-07-30,wiki,False, , , , , ,Al-Ghazali,Al-Ghazali, ,False
-wulfila, ,Wulfila Bible,2025-09-20,wiki,False, , , , , ,Nkanda wa Nzambi wa Wulfila (Wulfila Bible),Biblia ya Wulfila, ,False
-tran_dynasty_c, ,Trần dynasty, ,wiki,False, , , , , ,Kimfumu ki Trần (Trần dynasty),Diyunasiti ya Tran, ,False
-le_dynasty_c, ,Lê dynasty, ,wiki,False, , , , , ,Kimfumu ki Lê (Lê dynasty),Diyunasiti ya Le, ,False
-revival_le_dynasty_c, ,Trịnh lords and Nguyễn lords,"Nhà Lê trung hưng, Revival Lê dynasty",wiki,False, , , , , ,Bamfumu ba Trịnh ye Bamfumu ba Nguyễn (Trịnh lords and Nguyễn lords),Bantinu ba Trinh na Bantinu ba Nguyen, ,False
-seljuk_empire_c, ,Seljuk Empire, ,wiki,False, , , , , ,Kimfumu ki Seljuk (Seljuk empire),Kimfumu kia Selyuku, ,False
-vandals_c, ,Vandals, ,wiki,False, , , , , ,Vandals,Vandalo, ,False
-lombard_c, ,Lombard Kingdom,2025-10-13,wiki,False, , , , , ,Kimfumu ki Lombard (Lombard Kingdom),Kimfumu kia Lombarde, ,False
+wulfila,Biblia ya Wulfila,Wulfila Bible,2025-09-20,wiki,False, , , , , ,Nkanda wa Nzambi wa Wulfila (Wulfila Bible),Biblia ya Wulfila, ,False
+tran_dynasty_c,Kimfumu ya Trần,Trần dynasty, ,wiki,False, , , , , ,Kimfumu ki Trần (Trần dynasty),Diyunasiti ya Tran, ,False
+le_dynasty_c,Kimfumu ya Lê,Lê dynasty, ,wiki,False, , , , , ,Kimfumu ki Lê (Lê dynasty),Diyunasiti ya Le, ,False
+revival_le_dynasty_c,Bamfumu ya Trịnh ti Bamfumu ya Nguyễn,Trịnh lords and Nguyễn lords,"Nhà Lê trung hưng, Revival Lê dynasty",wiki,False, , , , , ,Bamfumu ba Trịnh ye Bamfumu ba Nguyễn (Trịnh lords and Nguyễn lords),Bantinu ba Trinh na Bantinu ba Nguyen, ,False
+seljuk_empire_c,Kimfumu ya Seljuki,Seljuk Empire, ,wiki,False, , , , , ,Kimfumu ki Seljuk (Seljuk empire),Kimfumu kia Selyuku, ,False
+vandals_c,Ba-Vandali,Vandals, ,wiki,False, , , , , ,Vandals,Vandalo, ,False
+lombard_c,Kimfumu ya Ba-Lombardi,Lombard Kingdom,2025-10-13,wiki,False, , , , , ,Kimfumu ki Lombard (Lombard Kingdom),Kimfumu kia Lombarde, ,False
 people,bantu,people, ,deprecated,False, , , , , , , , ,False
 judges,bazuzi,judges, ,deprecated,False, , , , , , , , ,False
 prophets,baprofete,prophets, ,deprecated,False, , , , , , , , ,False
