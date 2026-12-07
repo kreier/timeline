@@ -1,473 +1,473 @@
 key,text,english,notes,tag,checked,checked_by,date,link,google,chatgpt,gemini,claude,deepl,shortened
 version,6.12,6.12, ,float,False, , , , , , , , ,False
-pdf_title,"6,000 Years of Human History — A Timeline","6,000 Years of Human History — A Timeline",2026-12-01,text,False, , , ,6 000 år av mänsklig historia – en tidslinje,6 000 år av mänsklighetens historia — En tidslinje,6 000 år av mänsklig historia – en tidslinje,6 000 års mänsklig historia — En tidslinje,6 000 år av mänsklighetens historia – en tidslinje,False
-pdf_subject,Timeline of human history from 4000 BCE to present,Timeline of human history from 4000 B.C.E. to present,Timeline of humankind,text,False, , , ,Tidslinje för mänsklighetens historia från 4000 f.Kr. till nutid,Mänsklighetens historia från 4000 f.Kr. till nutid,Tidslinje för mänsklig historia från 4000 f.v.t. till nutid,Tidslinje över mänsklighetens historia från 4000 f.Kr. till nutid,Tidslinje över mänsklighetens historia från 4000 f.Kr. till idag,False
-BCE,B.C.E.,B.C.E.,appendix B9,B9,False, , , , , ,F.v.t.,f.v.t., ,False
-CE,C.E.,C.E., ,B9,False, , , , , ,V.t.,v.t., ,False
-month,month,month, ,text,False, , , ,månad,månad,månad,månad,månad,False
-months,months,months, ,text,False, , , ,månader,månader,månader,månader,månader,False
-day,day,day, ,text,False, , , ,dag,dag,dag,dag,dag,False
-days,days,days, ,text,False, , , ,dagar,dagar,dagar,dagar,dagar,False
-to,to,to, ,text,False, , , ,till,till,till,till,till,False
-Deluge,Deluge,Deluge, ,text,False, , , ,Syndaflod,Sundfloden,Den stora översvämningen,Floden,Svämmande regn,False
-moses2,1593 to 1473 B.C.E. – 120 years,1593 to 1473 B.C.E. – 120 years, ,text,False, , , ,1593 till 1473 f.Kr. – 120 år,1593 till 1473 f.Kr. – 120 år,1593 till 1473 f.v.t. – 120 år,1593 till 1473 f.v.t. – 120 år,1593 till 1473 f.v.t. – 120 år,False
-temple1,Nisan 1513 B.C.E. to Ziv 1034 B.C.E.,Nisan 1513 B.C.E. to Ziv 1034 B.C.E., ,text,False, , , ,Nisan 1513 f.Kr. till Ziv 1034 f.Kr.,Nisan 1513 f.Kr. till Ziv 1034 f.Kr.,Nisan 1513 f.v.t. till ziv 1034 f.v.t.,Nisan 1513 f.v.t. till Ziv 1034 f.v.t.,1513 f.v.t. (Nisan) till 1034 f.v.t. (Ziv),False
-69weeks,Jesus baptized autumn 29 C.E.,Jesus baptized autumn 29 C.E., ,text,False, , , ,Jesus döpte hösten 29 v.t.,Jesus döptes hösten 29 e.Kr.,Jesus döptes hösten 29 v.t.,Jesus döptes hösten 29 v.t.,Jesus döptes hösten år 29 e.Kr.,False
-year,year,year,"timespan, age (Adam was 130 years old when Shem was born)",text,False, , , ,år,år,år,år,år,False
-years,years,years, ,text,False, , , ,år,år,år,år,år,False
-years_age,years,years,"years when used as age for a person (different word than years in some languages), like he is 23 years old",text,False, , , ,år,år,år,år,år,False
+pdf_title,6 000 år av mänsklig historia – en tidslinje,"6,000 Years of Human History — A Timeline",2026-12-01,text,False, , , ,6 000 år av mänsklig historia – en tidslinje,6 000 år av mänsklighetens historia — En tidslinje,6 000 år av mänsklig historia – en tidslinje,6 000 års mänsklig historia — En tidslinje,6 000 år av mänsklighetens historia – en tidslinje,False
+pdf_subject,Tidslinje för mänsklig historia från 4000 f.v.t. till nutid,Timeline of human history from 4000 B.C.E. to present,Timeline of humankind,text,False, , , ,Tidslinje för mänsklighetens historia från 4000 f.Kr. till nutid,Mänsklighetens historia från 4000 f.Kr. till nutid,Tidslinje för mänsklig historia från 4000 f.v.t. till nutid,Tidslinje över mänsklighetens historia från 4000 f.Kr. till nutid,Tidslinje över mänsklighetens historia från 4000 f.Kr. till idag,False
+BCE,f.v.t.,B.C.E.,appendix B9,B9,False, , , , , ,F.v.t.,f.v.t., ,False
+CE,v.t.,C.E., ,B9,False, , , , , ,V.t.,v.t., ,False
+month,månad,month, ,text,False, , , ,månad,månad,månad,månad,månad,False
+months,månader,months, ,text,False, , , ,månader,månader,månader,månader,månader,False
+day,dag,day, ,text,False, , , ,dag,dag,dag,dag,dag,False
+days,dagar,days, ,text,False, , , ,dagar,dagar,dagar,dagar,dagar,False
+to,till,to, ,text,False, , , ,till,till,till,till,till,False
+Deluge,Den stora översvämningen,Deluge, ,text,False, , , ,Syndaflod,Sundfloden,Den stora översvämningen,Floden,Svämmande regn,False
+moses2,1593 till 1473 f.v.t. – 120 år,1593 to 1473 B.C.E. – 120 years, ,text,False, , , ,1593 till 1473 f.Kr. – 120 år,1593 till 1473 f.Kr. – 120 år,1593 till 1473 f.v.t. – 120 år,1593 till 1473 f.v.t. – 120 år,1593 till 1473 f.v.t. – 120 år,False
+temple1,Nisan 1513 f.v.t. till siv 1034 f.v.t.,Nisan 1513 B.C.E. to Ziv 1034 B.C.E., ,text,False, , , ,Nisan 1513 f.Kr. till Ziv 1034 f.Kr.,Nisan 1513 f.Kr. till Ziv 1034 f.Kr.,Nisan 1513 f.v.t. till ziv 1034 f.v.t.,Nisan 1513 f.v.t. till Ziv 1034 f.v.t.,1513 f.v.t. (Nisan) till 1034 f.v.t. (Ziv),False
+69weeks,Jesus döptes hösten 29 v.t.,Jesus baptized autumn 29 C.E., ,text,False, , , ,Jesus döpte hösten 29 v.t.,Jesus döptes hösten 29 e.Kr.,Jesus döptes hösten 29 v.t.,Jesus döptes hösten 29 v.t.,Jesus döptes hösten år 29 e.Kr.,False
+year,år,year,"timespan, age (Adam was 130 years old when Shem was born)",text,False, , , ,år,år,år,år,år,False
+years,år,years, ,text,False, , , ,år,år,år,år,år,False
+years_age,år,years,"years when used as age for a person (different word than years in some languages), like he is 23 years old",text,False, , , ,år,år,år,år,år,False
 age_kings,års ålder, ,"if the word ""year"" appears after the numeral, like ""at the age of 35 years""",text,False, , , , , ,års ålder, , ,False
-wilderness,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years, ,text,False, , , ,Israel i vildmarken 1513 till 1473 f.v.t. – 40 år,Israel i öknen 1513 till 1473 f.Kr. – 40 år,Israel i vildmarken 1513 till 1473 f.v.t. – 40 år,Israel i öknen 1513 till 1473 f.v.t. – 40 år,Israel i öknen 1513–1473 f.v.t. – 40 år,False
-timespan_judges,1473 to 1117 B.C.E. – 356 years,1473 to 1117 B.C.E. – 356 years, ,text,False, , , ,1473 till 1117 f.Kr. – 356 år,1473 till 1117 f.Kr. – 356 år,1473 till 1117 f.v.t. – 356 år,1473 till 1117 f.v.t. – 356 år,1473–1117 f.Kr. – 356 år,False
-timespan_judges2,Time of the judges,Time of the judges, ,text,False, , , ,Domarnas tid,Domartiden,Domartiden,Domarnas tid,Domarnas tid,False
-temple2,479 years until the temple construction – 1 Kings 6:1,479 years until the temple construction – 1 Kings 6:1,1034 BCE,text,False, , , ,479 år till tempelbygget – 1 Kungaboken 6:1,479 år till tempelbyggandet – 1 Kungaboken 6:1,479 år fram till tempelbygget – 1 Kungaboken 6:1,479 år till tempelbygget – 1 Kungaboken 6:1,479 år till tempelbygget – 1 Kungaboken 6:1,False
-69weeks2,69 weeks to the Messiah – Daniel 9:25,69 weeks to the Messiah – Daniel 9:25, ,text,False, , , ,69 veckor till Messias – Daniel 9:25,69 veckor till Messias – Daniel 9:25,69 veckor fram till Messias – Daniel 9:25,69 veckor till Messias – Daniel 9:25,69 veckor till Messias – Daniel 9:25,False
-jesus_service,"3.5 years of Jesus service, executed Nisan 14th, 33 C.E.","3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.", ,text,False, , , ,"3,5 år av Jesu tjänst, avrättad den 14 nisan, 33 v.t.","3,5 år av Jesus tjänst, avrättad den 14 Nisan 33 e.Kr.","3,5 år av Jesu tjänst, avrättad nisan 14:e, 33 v.t.","3,5 års tjänst av Jesus, avrättad Nisan 14, 33 v.t.","3,5 års tjänst för Jesus, avrättad den 14 Nisan år 33 e.Kr.",False
-jesus_life,Jesus born 2 B.C.E.,Jesus born 2 B.C.E., ,text,False, , , ,Jesus född 2 f.v.t.,Jesus född 2 f.Kr.,Jesus född 2 f.v.t.,Jesus född 2 f.v.t.,Jesus föddes år 2 f.v.t.,False
-exile,607 to 537 B.C.E. – 70 years (Jeremiah 25:11),607 to 537 B.C.E. – 70 years (Jeremiah 25:11), ,text,False, , , ,607 till 537 f.Kr. – 70 år (Jeremia 25:11),607 till 537 f.Kr. – 70 år (Jeremia 25:11),607 till 537 f.v.t. – 70 år (Jeremia 25:11),607 till 537 f.v.t. – 70 år (Jeremia 25:11),607–537 f.Kr. – 70 år (Jeremia 25:11),False
-exile2,Exile,Exile, ,text,False, , , ,Exil,Exilen,Landsflykten,Exil,Exil,False
-7times2,7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23),7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23), ,text,False, , , ,7 gånger – 2520 år till det messianska kungariket 1914 v.t. (Daniel 4:23),7 tider – 2520 år till den Messianska riket 1914 e.Kr. (Daniel 4:23),7 tider – 2520 år till det messianska riket 1914 v.t. (Daniel 4:23),7 tider – 2 520 år till det messianska riket 1914 v.t. (Daniel 4:23),7 gånger – 2 520 år till det messianska riket 1914 e.Kr. (Daniel 4:23),False
-ww1,World War I – 1914–1918,World War I – 1914–1918, ,text,False, , , ,Första världskriget – 1914–1918,Första världskriget – 1914–1918,Första världskriget – 1914–1918,Första världskriget – 1914–1918,Första världskriget – 1914–1918,False
-ww2,World War II – 1939–1945,World War II – 1939–1945, ,text,False, , , ,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,False
-30_year_war,Thirty Years' War in Europe 1618-1648,Thirty Years’ War in Europe 1618-1648, ,text,False, , , ,Trettioåriga kriget i Europa 1618-1648,Trettioåriga kriget i Europa 1618–1648,Trettioåriga kriget i Europa 1618–1648,Trettioåriga kriget i Europa 1618–1648,Trettioåriga kriget i Europa 1618–1648,False
-joshua,110 years,110 years, ,text,False, , , ,110 år,110 år,110 år,110 år,110 år,False
-caleb,more than 85 years,more than 85 years, ,text,False, , , ,mer än 85 år,mer än 85 år,mer än 85 år,mer än 85 år,mer än 85 år,False
-missionary1,"First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark","First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark", ,text,False, , , ,"Pauls första missionsresa, ca. 47-48 e.Kr. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 e.Kr. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 v.t. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 v.t. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 e.Kr., tillsammans med Barnabas och Johannes Markus",False
-circumcision,"Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.","Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.", ,text,False, , , ,"Omskärelsefråga i Antiokia, konferens i Jerusalem ca. 49 C.E.","Omskärelsefrågan i Antiokia, konferensen i Jerusalem ca 49 e.Kr.","Omskärelsefrågan i Antiokia, konferens i Jerusalem ca 49 v.t.","Omskärelsefrågan i Antiochia, konferens i Jerusalem ca 49 v.t.","Omskärelsefrågan i Antiochia, konferensen i Jerusalem omkring år 49 e.Kr.",False
-missionary2,Second Missionary Journey c. 49-52 C.E with Silas (Silvanus),Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus), ,text,False, , , ,Andra missionsresan c. 49-52 e.Kr. med Silas (Silvanus),Andra missionsresan ca 49–52 e.Kr. med Silas (Silvanus),Andra missionsresan ca 49–52 v.t. med Silas (Silvanus),Paulus andra missionsresa ca 49–52 v.t. med Silas (Silvanus),"Andra missionsresan, ca 49–52 e.Kr., tillsammans med Silas (Silvanus)",False
-missionary3,Third Missionary Journey c. 52-56 C.E.,Third Missionary Journey c. 52-56 C.E., ,text,False, , , ,Tredje missionsresan c. 52-56 C.E.,Tredje missionsresan ca 52–56 e.Kr.,Tredje missionsresan ca 52–56 v.t.,Paulus tredje missionsresa ca 52–56 v.t.,"Tredje missionsresan, ca 52–56 e.Kr.",False
-caesarea,Paul in custody in Caesarea c. 56-58 C.E.,Paul in custody in Caesarea c. 56-58 C.E., ,text,False, , , ,Paulus i arresten i Caesarea ca. 56-58 C.E.,Paulus i förvar i Caesarea ca 56–58 e.Kr.,Paulus i förvar i Caesarea ca 56–58 v.t.,Paulus i förvar i Caesarea ca 56–58 v.t.,Paulus i häkte i Caesarea ca 56–58 e.Kr.,False
-rome1,Paul’s first imprisonment in Rome c. 59-61 C.E.,Paul’s first imprisonment in Rome c. 59-61 C.E., ,text,False, , , ,Paulus första fängelse i Rom ca. 59-61 C.E.,Paulus första fängelsetid i Rom ca 59–61 e.Kr.,Paulus första fängelsevistelse i Rom ca 59–61 v.t.,Paulus första fångenskap i Rom ca 59–61 v.t.,"Paulus första fängelsetid i Rom, ca 59–61 e.Kr.",False
-rome2,"Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed","Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed", ,text,False, , , ,"Paulus andra fängelse i Rom ca. 65 v.t., 2 Timoteus skriven, Paulus avrättad","Paulus andra fängelsetid i Rom ca 65 e.Kr., 2 Timoteus skrivet, Paulus avrättad","Paulus andra fängelsevistelse i Rom ca 65 v.t., 2 Timoteusbrevet skrivet, Paulus avrättad","Paulus andra fångenskap i Rom ca 65 v.t., 2 Timoteus skrivet, Paulus avrättad","Paulus andra fängelsetid i Rom omkring år 65 e.Kr., 2 Timoteusbrevet skrivs, Paulus avrättas",False
-event_exodus,"Exodus from Egypt on Nisan 14th, 1513 B.C.E.","Exodus from Egypt on Nisan 14th, 1513 B.C.E.", ,text,False, , , ,"Uttåg från Egypten den 14 nisan, 1513 f.v.t.",Utåget ur Egypten den 14 Nisan 1513 f.Kr.,"Uttåget ur Egypten nisan 14:e, 1513 f.v.t.","Uttåget ur Egypten Nisan 14, 1513 f.v.t.",Utvandringen från Egypten den 14 nisan 1513 f.v.t.,False
-event_division_kingdom,Division of Israel 997 BCE,Division of Israel 997 B.C.E., ,text,False, , , ,Israels division 997 f.Kr,Delningen av Israel 997 f.Kr.,Israels delning 997 f.v.t.,Israelrikets delning 997 f.v.t.,Israels uppdelning 997 f.Kr.,False
-event_destruction_samaria,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,text,False, , , ,Förstörelsen av Samaria 740 f.Kr. av Assyrien,Förstörelsen av Samaria 740 f.Kr. av Assyrien,Samarias förstörelse 740 f.v.t. av Assyrien,Samariens förstörelse 740 f.v.t. av Assyrien,Assyriens erövring av Samaria år 740 f.Kr.,False
-event_destruction_jerusalem1,"Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)","Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)", ,text,False, , , ,"Förstörelsen av Jerusalem 607 f.Kr. av Babylon, 390 år efter delningen av kungariket (Hesekiel 4:5)","Förstörelsen av Jerusalem 607 f.Kr. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Jerusalems förstörelse 607 f.v.t. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Jerusalems förstörelse 607 f.v.t. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Jerusalems förstörelse år 607 f.v.t. av Babylon, 390 år efter kungarikets delning (Hesekiel 4:5)",False
-event_temple_rebuilt,Temple in Jerusalem rebuilt 515 B.C.E.,Temple in Jerusalem rebuilt 515 B.C.E., ,text,False, , , ,Templet i Jerusalem återuppbyggdes 515 f.Kr.,Templet i Jerusalem återuppbyggt 515 f.Kr.,Templet i Jerusalem återuppbyggt 515 f.v.t.,Templet i Jerusalem återuppbyggt 515 f.v.t.,Templet i Jerusalem återuppbyggdes år 515 f.v.t.,False
-event_jerusalem_rebuilt,Jerusalem wall rebuilt 455 B.C.E.,Jerusalem wall rebuilt 455 B.C.E., ,text,False, , , ,Jerusalems mur byggdes om 455 f.Kr.,Jerusalems mur återuppbyggd 455 f.Kr.,Jerusalems mur återuppbyggd 455 f.v.t.,Jerusalems mur återuppbyggd 455 f.v.t.,Jerusalems mur återuppbyggdes 455 f.v.t.,False
-event_destruction_jerusalem2,Destruction of Jerusalem 70 C.E. by Rome under Titus,Destruction of Jerusalem 70 C.E. by Rome under Titus, ,text,False, , , ,Förstörelsen av Jerusalem 70 v.t. av Rom under Titus,Förstörelsen av Jerusalem 70 e.Kr. av Rom under Titus,Jerusalems förstörelse 70 v.t. av Rom under Titus,Jerusalems förstörelse 70 v.t. av Rom under Titus,Jerusalems förstörelse år 70 e.Kr. av Rom under Titus,False
-event_1914,"End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.","End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",include scripture Luke 21:24,text,False, , , ,"Slutet på nationernas tid (Luk 21:24), Guds kungarike börjar härska i himlen 1914 v.t.","Nationernas tids slut (Lukas 21:24), Guds rike börjar härska i himlen 1914 e.Kr.","Nationernas fastställda tider (Lukas 21:24) slutar, Guds kungarike börjar styra i himlen 1914 v.t.","Nationernas tiders slut (Lukas 21:24), Guds rike börjar regera i himlen 1914 v.t.",När hedningarnas tid är slut (Lukas 21:24) börjar Guds rike regera i himlen år 1914 e.Kr.,False
+wilderness,Israel i vildmarken 1513 till 1473 f.v.t. – 40 år,Israel in the wilderness 1513 to 1473 B.C.E. – 40 years, ,text,False, , , ,Israel i vildmarken 1513 till 1473 f.v.t. – 40 år,Israel i öknen 1513 till 1473 f.Kr. – 40 år,Israel i vildmarken 1513 till 1473 f.v.t. – 40 år,Israel i öknen 1513 till 1473 f.v.t. – 40 år,Israel i öknen 1513–1473 f.v.t. – 40 år,False
+timespan_judges,1473 till 1117 f.v.t. – 356 år,1473 to 1117 B.C.E. – 356 years, ,text,False, , , ,1473 till 1117 f.Kr. – 356 år,1473 till 1117 f.Kr. – 356 år,1473 till 1117 f.v.t. – 356 år,1473 till 1117 f.v.t. – 356 år,1473–1117 f.Kr. – 356 år,False
+timespan_judges2,Domartiden,Time of the judges, ,text,False, , , ,Domarnas tid,Domartiden,Domartiden,Domarnas tid,Domarnas tid,False
+temple2,479 år fram till tempelbygget – 1 Kungaboken 6:1,479 years until the temple construction – 1 Kings 6:1,1034 BCE,text,False, , , ,479 år till tempelbygget – 1 Kungaboken 6:1,479 år till tempelbyggandet – 1 Kungaboken 6:1,479 år fram till tempelbygget – 1 Kungaboken 6:1,479 år till tempelbygget – 1 Kungaboken 6:1,479 år till tempelbygget – 1 Kungaboken 6:1,False
+69weeks2,69 veckor fram till Messias – Daniel 9:25,69 weeks to the Messiah – Daniel 9:25, ,text,False, , , ,69 veckor till Messias – Daniel 9:25,69 veckor till Messias – Daniel 9:25,69 veckor fram till Messias – Daniel 9:25,69 veckor till Messias – Daniel 9:25,69 veckor till Messias – Daniel 9:25,False
+jesus_service,"Jesu 3,5-åriga tjänst, avrättad den 14 nisan 33 v.t.","3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.", ,text,False, , , ,"3,5 år av Jesu tjänst, avrättad den 14 nisan, 33 v.t.","3,5 år av Jesus tjänst, avrättad den 14 Nisan 33 e.Kr.","3,5 år av Jesu tjänst, avrättad nisan 14:e, 33 v.t.","3,5 års tjänst av Jesus, avrättad Nisan 14, 33 v.t.","3,5 års tjänst för Jesus, avrättad den 14 Nisan år 33 e.Kr.",False
+jesus_life,Jesus född 2 f.v.t.,Jesus born 2 B.C.E., ,text,False, , , ,Jesus född 2 f.v.t.,Jesus född 2 f.Kr.,Jesus född 2 f.v.t.,Jesus född 2 f.v.t.,Jesus föddes år 2 f.v.t.,False
+exile,607 till 537 f.v.t. – 70 år (Jeremia 25:11),607 to 537 B.C.E. – 70 years (Jeremiah 25:11), ,text,False, , , ,607 till 537 f.Kr. – 70 år (Jeremia 25:11),607 till 537 f.Kr. – 70 år (Jeremia 25:11),607 till 537 f.v.t. – 70 år (Jeremia 25:11),607 till 537 f.v.t. – 70 år (Jeremia 25:11),607–537 f.Kr. – 70 år (Jeremia 25:11),False
+exile2,Landsflykten,Exile, ,text,False, , , ,Exil,Exilen,Landsflykten,Exil,Exil,False
+7times2,7 tider – 2 520 år till det messianska riket 1914 v.t. (Daniel 4:23),7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23), ,text,False, , , ,7 gånger – 2520 år till det messianska kungariket 1914 v.t. (Daniel 4:23),7 tider – 2520 år till den Messianska riket 1914 e.Kr. (Daniel 4:23),7 tider – 2520 år till det messianska riket 1914 v.t. (Daniel 4:23),7 tider – 2 520 år till det messianska riket 1914 v.t. (Daniel 4:23),7 gånger – 2 520 år till det messianska riket 1914 e.Kr. (Daniel 4:23),False
+ww1,Första världskriget – 1914–1918,World War I – 1914–1918, ,text,False, , , ,Första världskriget – 1914–1918,Första världskriget – 1914–1918,Första världskriget – 1914–1918,Första världskriget – 1914–1918,Första världskriget – 1914–1918,False
+ww2,Andra världskriget – 1939–1945,World War II – 1939–1945, ,text,False, , , ,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,Andra världskriget – 1939–1945,False
+30_year_war,Trettioåriga kriget i Europa 1618–1648,Thirty Years’ War in Europe 1618-1648, ,text,False, , , ,Trettioåriga kriget i Europa 1618-1648,Trettioåriga kriget i Europa 1618–1648,Trettioåriga kriget i Europa 1618–1648,Trettioåriga kriget i Europa 1618–1648,Trettioåriga kriget i Europa 1618–1648,False
+joshua,110 år,110 years, ,text,False, , , ,110 år,110 år,110 år,110 år,110 år,False
+caleb,mer än 85 år,more than 85 years, ,text,False, , , ,mer än 85 år,mer än 85 år,mer än 85 år,mer än 85 år,mer än 85 år,False
+missionary1,"Paulus första missionsresa, ca 47–48 v.t. med Barnabas och Johannes Markus","First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark", ,text,False, , , ,"Pauls första missionsresa, ca. 47-48 e.Kr. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 e.Kr. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 v.t. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 v.t. med Barnabas och Johannes Markus","Paulus första missionsresa, ca 47–48 e.Kr., tillsammans med Barnabas och Johannes Markus",False
+circumcision,"Omskärelsefrågan i Antiokia, konferens i Jerusalem ca 49 v.t.","Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.", ,text,False, , , ,"Omskärelsefråga i Antiokia, konferens i Jerusalem ca. 49 C.E.","Omskärelsefrågan i Antiokia, konferensen i Jerusalem ca 49 e.Kr.","Omskärelsefrågan i Antiokia, konferens i Jerusalem ca 49 v.t.","Omskärelsefrågan i Antiochia, konferens i Jerusalem ca 49 v.t.","Omskärelsefrågan i Antiochia, konferensen i Jerusalem omkring år 49 e.Kr.",False
+missionary2,Andra missionsresan ca 49–52 v.t. med Silas (Silvanus),Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus), ,text,False, , , ,Andra missionsresan c. 49-52 e.Kr. med Silas (Silvanus),Andra missionsresan ca 49–52 e.Kr. med Silas (Silvanus),Andra missionsresan ca 49–52 v.t. med Silas (Silvanus),Paulus andra missionsresa ca 49–52 v.t. med Silas (Silvanus),"Andra missionsresan, ca 49–52 e.Kr., tillsammans med Silas (Silvanus)",False
+missionary3,Tredje missionsresan ca 52–56 v.t.,Third Missionary Journey c. 52-56 C.E., ,text,False, , , ,Tredje missionsresan c. 52-56 C.E.,Tredje missionsresan ca 52–56 e.Kr.,Tredje missionsresan ca 52–56 v.t.,Paulus tredje missionsresa ca 52–56 v.t.,"Tredje missionsresan, ca 52–56 e.Kr.",False
+caesarea,Paulus i förvar i Caesarea ca 56–58 v.t.,Paul in custody in Caesarea c. 56-58 C.E., ,text,False, , , ,Paulus i arresten i Caesarea ca. 56-58 C.E.,Paulus i förvar i Caesarea ca 56–58 e.Kr.,Paulus i förvar i Caesarea ca 56–58 v.t.,Paulus i förvar i Caesarea ca 56–58 v.t.,Paulus i häkte i Caesarea ca 56–58 e.Kr.,False
+rome1,Paulus första fängelsevistelse i Rom ca 59–61 v.t.,Paul’s first imprisonment in Rome c. 59-61 C.E., ,text,False, , , ,Paulus första fängelse i Rom ca. 59-61 C.E.,Paulus första fängelsetid i Rom ca 59–61 e.Kr.,Paulus första fängelsevistelse i Rom ca 59–61 v.t.,Paulus första fångenskap i Rom ca 59–61 v.t.,"Paulus första fängelsetid i Rom, ca 59–61 e.Kr.",False
+rome2,"Paulus andra fängelsevistelse i Rom ca 65 v.t., 2 Timoteus skrivet, Paulus avrättad","Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed", ,text,False, , , ,"Paulus andra fängelse i Rom ca. 65 v.t., 2 Timoteus skriven, Paulus avrättad","Paulus andra fängelsetid i Rom ca 65 e.Kr., 2 Timoteus skrivet, Paulus avrättad","Paulus andra fängelsevistelse i Rom ca 65 v.t., 2 Timoteusbrevet skrivet, Paulus avrättad","Paulus andra fångenskap i Rom ca 65 v.t., 2 Timoteus skrivet, Paulus avrättad","Paulus andra fängelsetid i Rom omkring år 65 e.Kr., 2 Timoteusbrevet skrivs, Paulus avrättas",False
+event_exodus,Uttåget ur Egypten den 14 nisan 1513 f.v.t.,"Exodus from Egypt on Nisan 14th, 1513 B.C.E.", ,text,False, , , ,"Uttåg från Egypten den 14 nisan, 1513 f.v.t.",Utåget ur Egypten den 14 Nisan 1513 f.Kr.,"Uttåget ur Egypten nisan 14:e, 1513 f.v.t.","Uttåget ur Egypten Nisan 14, 1513 f.v.t.",Utvandringen från Egypten den 14 nisan 1513 f.v.t.,False
+event_division_kingdom,Israels delning 997 f.v.t.,Division of Israel 997 B.C.E., ,text,False, , , ,Israels division 997 f.Kr,Delningen av Israel 997 f.Kr.,Israels delning 997 f.v.t.,Israelrikets delning 997 f.v.t.,Israels uppdelning 997 f.Kr.,False
+event_destruction_samaria,Samarias förstörelse 740 f.v.t. av Assyrien,Destruction of Samaria 740 B.C.E. by Assyria,Destruction of Samaria 740 B.C.E. by Assyria,text,False, , , ,Förstörelsen av Samaria 740 f.Kr. av Assyrien,Förstörelsen av Samaria 740 f.Kr. av Assyrien,Samarias förstörelse 740 f.v.t. av Assyrien,Samariens förstörelse 740 f.v.t. av Assyrien,Assyriens erövring av Samaria år 740 f.Kr.,False
+event_destruction_jerusalem1,"Jerusalems förstörelse 607 f.v.t. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)", ,text,False, , , ,"Förstörelsen av Jerusalem 607 f.Kr. av Babylon, 390 år efter delningen av kungariket (Hesekiel 4:5)","Förstörelsen av Jerusalem 607 f.Kr. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Jerusalems förstörelse 607 f.v.t. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Jerusalems förstörelse 607 f.v.t. av Babylon, 390 år efter rikets delning (Hesekiel 4:5)","Jerusalems förstörelse år 607 f.v.t. av Babylon, 390 år efter kungarikets delning (Hesekiel 4:5)",False
+event_temple_rebuilt,Templet i Jerusalem återuppbyggt 515 f.v.t.,Temple in Jerusalem rebuilt 515 B.C.E., ,text,False, , , ,Templet i Jerusalem återuppbyggdes 515 f.Kr.,Templet i Jerusalem återuppbyggt 515 f.Kr.,Templet i Jerusalem återuppbyggt 515 f.v.t.,Templet i Jerusalem återuppbyggt 515 f.v.t.,Templet i Jerusalem återuppbyggdes år 515 f.v.t.,False
+event_jerusalem_rebuilt,Jerusalems mur återuppbyggd 455 f.v.t.,Jerusalem wall rebuilt 455 B.C.E., ,text,False, , , ,Jerusalems mur byggdes om 455 f.Kr.,Jerusalems mur återuppbyggd 455 f.Kr.,Jerusalems mur återuppbyggd 455 f.v.t.,Jerusalems mur återuppbyggd 455 f.v.t.,Jerusalems mur återuppbyggdes 455 f.v.t.,False
+event_destruction_jerusalem2,Jerusalems förstörelse 70 v.t. av Rom under Titus,Destruction of Jerusalem 70 C.E. by Rome under Titus, ,text,False, , , ,Förstörelsen av Jerusalem 70 v.t. av Rom under Titus,Förstörelsen av Jerusalem 70 e.Kr. av Rom under Titus,Jerusalems förstörelse 70 v.t. av Rom under Titus,Jerusalems förstörelse 70 v.t. av Rom under Titus,Jerusalems förstörelse år 70 e.Kr. av Rom under Titus,False
+event_1914,"Nationernas fastställda tider (Lukas 21:24) slutar, Guds rike börjar styra i himlen 1914 v.t.","End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",include scripture Luke 21:24,text,False, , , ,"Slutet på nationernas tid (Luk 21:24), Guds kungarike börjar härska i himlen 1914 v.t.","Nationernas tids slut (Lukas 21:24), Guds rike börjar härska i himlen 1914 e.Kr.","Nationernas fastställda tider (Lukas 21:24) slutar, Guds kungarike börjar styra i himlen 1914 v.t.","Nationernas tiders slut (Lukas 21:24), Guds rike börjar regera i himlen 1914 v.t.",När hedningarnas tid är slut (Lukas 21:24) börjar Guds rike regera i himlen år 1914 e.Kr.,False
 became_king,blir kung vid,becomes king at age,2025-04-14,text,False, , , ,blir kung vid ålder,blir kung vid en ålder av,blir kung vid,blir kung vid åldern,blir kung vid åldern,False
-vulgate,Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.,Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E., ,text,False, , , ,Vulgata fullbordad av Hieronymus (latinsk översättning av bibeln) c. 405 C.E.,Vulgata slutförd av Hieronymus (latinsk översättning av bibeln) ca 405 e.Kr.,Vulgata färdigställd av Hieronymus (latinsk bibelöversättning) ca 405 v.t.,Vulgata färdigställd av Hieronymus (latinsk bibelöversättning) ca 405 v.t.,"Vulgata, fullbordad av Hieronymus (latinsk översättning av Bibeln) omkring år 405 e.Kr.",False
-gutenberg,Gutenberg Bible printed 1455,Gutenberg Bible printed 1455, ,text,False, , , ,Gutenberg Bibeln tryckt 1455,Gutenbergbibeln tryckt 1455,Gutenbergbibeln tryckt 1455,Gutenbergbibeln tryckt 1455,"Gutenbergbibeln, tryckt 1455",False
-erasmus,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516, ,text,False, , , ,Grekisk text av kristna grekiska skrifter publicerad av Desiderius Erasmus från Rotterdam 1516,Grekisk text av de kristna grekiska skrifterna publicerad av Desiderius Erasmus från Rotterdam 1516,Grekisk text av de kristna grekiska skrifterna utgiven av Desiderius Erasmus från Rotterdam 1516,Grekisk text av de kristna grekiska skrifterna utgiven av Desiderius Erasmus av Rotterdam 1516,"Den grekiska texten till de kristna grekiska skrifterna, utgiven av Desiderius Erasmus från Rotterdam 1516",False
-luther,Luther Bible translation in September 1522,Luther Bible translation in September 1522, ,text,False, , , ,Luther bibelöversättning i september 1522,Lutherbibelns översättning i september 1522,Lutherbibeln översatt i september 1522,Lutherbibeln översatt i september 1522,Luthers bibelöversättning i september 1522,False
-tyndale,English Bible translation by Tyndale 1536,English Bible translation by Tyndale 1536, ,text,False, , , ,Engelsk bibelöversättning av Tyndale 1536,Engelsk bibelöversättning av Tyndale 1536,Engelsk bibelöversättning av Tyndale 1536,Engelsk bibelöversättning av Tyndale 1536,Den engelska bibelöversättningen av Tyndale från 1536,False
-king_james,King James Bible 1611,King James Bible 1611, ,text,False, , , , ,King James Bibel 1611,King James Bible 1611,King James-bibeln 1611,King James-bibeln 1611,False
-69weeks3,"Jesus starts his service 29 CE (Luke 3:1, 21)","Jesus starts his service 29 C.E. (Luke 3:1, 21)", ,text,False, , , ,"Jesus inleder sin tjänst år 29 e.Kr. (Luk 3:1, 21)","Jesus inleder sin tjänst 29 e.v.t. (Lukas 3:1, 21)","Jesus påbörjar sin tjänst 29 v.t. (Lukas 3:1, 21)","Jesus inleder sin tjänst 29 v.t. (Lukas 3:1, 21)","Jesus inleder sin verksamhet år 29 e.Kr. (Lukas 3:1, 21)",False
-ransom,Middle of week “sacrifice to cease” Daniel 9:27,Middle of week “sacrifice to cease” Daniel 9:27, ,text,False, , , ,"Mitt i veckan ""offret upphör"" Daniel 9:27",Mitt i veckan ”offrandet ska upphöra” Daniel 9:27,Mitt i veckan ”offret skall upphöra” Daniel 9:27,"Mitten av veckan ""offret upphör"" Daniel 9:27",”Offret skall upphöra” i mitten av veckan – Daniel 9:27,False
-cornelius,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E., ,text,False, , , ,Cornelius döpte i slutet av 70 veckor (Daniel 9:24) år 36 v.t.,Cornelius döps vid slutet av 70 veckor (Daniel 9:24) år 36 e.v.t.,Cornelius döps vid slutet av de 70 veckorna (Daniel 9:24) år 36 v.t.,Kornelius döptes vid slutet av 70 veckor (Daniel 9:24) år 36 v.t.,Cornelius döptes vid slutet av de 70 veckorna (Daniel 9:24) år 36 e.Kr.,False
-columbus,End of the pre-columbian period in the Americas 1492,End of the pre-Columbian period in the Americas 1492, ,text,False, , , ,Slutet av den pre-columbianska perioden i Amerika 1492,Slutet på den precolumbianska perioden i Amerika 1492,Den förcolumbianska periodens slut i Amerika 1492,Den prekolumbianska periodens slut i Amerika 1492,Slutet på den prekolumbianska perioden i Amerika 1492,False
-declaration_independence,Declaration of independence of 13 colonies in America 1776,Declaration of Independence of 13 colonies in America 1776, ,text,False, , , ,Självständighetsförklaring för 13 kolonier i Amerika 1776,Självständighetsförklaringen för de 13 kolonierna i Amerika 1776,Självständighetsförklaring för 13 kolonier i Amerika 1776,Oavhängighetsförklaringen för 13 kolonier i Amerika 1776,De 13 koloniernas självständighetsförklaring i Amerika 1776,False
-tischendorf,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844, ,text,False, , , ,Tischendorf upptäcker Codex Sinaiticus från 300-talet 1844,Tischendorf upptäcker Codex Sinaiticus från 300-talet 1844,Tischendorf upptäcker Codex Sinaiticus från 300-talet år 1844,Tischendorf upptäcker Codex Sinaiticus från 400-talet år 1844,Tischendorf upptäcker Codex Sinaiticus från 300-talet år 1844,False
-dead_sea_scrolls,Dead Sea Scrolls written,Dead Sea Scrolls written, ,text,False, , , ,Dödahavsrullar skrivna,Dödahavsrullarna skrivs,Dödahavsrullarna skrivna,Dödahavsrullarna skrivna,Döda havsrullarna skrevs,False
-septuagint,Septuagint LXX translated,Septuagint LXX translated, ,text,False, , , ,Septuaginta LXX översatt,Septuaginta LXX översätts,Septuaginta (LXX) översatt,Septuaginta LXX översatt,Översatt ur Septuaginta (LXX),False
-watchtower,The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879,First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879, ,text,False, , , ,"Det första numret av ""Zion's Watch Tower and Herald of Christ's Presence"" publicerades 1879",Det första numret av ”Zion's Watch Tower and Herald of Christ's Presence” publiceras 1879,Det första numret av ”Zion’s Watch Tower and Herald of Christ’s Presence” publiceras 1879,"Det första numret av ""Zion's Watch Tower and Herald of Christ's Presence"" publiceras 1879",Det första numret av ”Zion’s Watch Tower and Herald of Christ’s Presence” ges ut 1879,False
-jehovahs_witnesses,"The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931","The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",include scripture,text,False, , , ,"Bibelstudenterna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelforskarna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelstudenterna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelforskarna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelstudenterna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931",False
-gilead_school,"Watchtower Bible School of Gilead begins on Monday, February 1, 1943","Watchtower Bible School of Gilead begins on Monday, February 1, 1943", ,text,False, , , ,Watchtower Bible School of Gilead börjar måndagen den 1 februari 1943,Watchtower Bible School of Gilead inleds måndagen den 1 februari 1943,Vakttornets bibelskola Gilead påbörjas måndagen den 1 februari 1943,Watchtower Bible School of Gilead börjar måndagen den 1 februari 1943,Vakttornets bibelskola i Gilead inleds måndagen den 1 februari 1943,False
-new_world_translation1,"“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible","“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",hightlight reintroduction of Jehovah’s name,text,False, , , ,"”New World Translation of the Holy Scriptures” som släpptes i Manchester, England den 18 juni 1960, återinför namnet Jehova i många delar av Bibeln","”New World Translation of the Holy Scriptures” släpps i Manchester, England den 18 juni 1960 och återinför namnet Jehova i många delar av Bibeln","”Nya världens översättning av Den heliga skrift” utges i Manchester, England den 18 juni 1960, återinför namnet Jehova i många delar av Bibeln","""Nya världens översättning av de heliga skrifterna"" utgiven i Manchester, England den 18 juni 1960, återinför namnet Jehova på många ställen i Bibeln","”New World Translation of the Holy Scriptures”, som gavs ut i Manchester, England, den 18 juni 1960, återinför namnet Jehova på många ställen i Bibeln",False
-new_world_translation2,"Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online","Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",new edition with digital and online in mind,text,False, , , ,"Reviderad ""New World Translation of the Holy Scriptures"" släpptes vid årsmötet 2013, optimerad för att användas digitalt och online","Reviderad ”New World Translation of the Holy Scriptures” släpps vid årsmötet 2013, optimerad för digital och online-användning","Reviderad ”Nya världens översättning av Den heliga skrift” utges vid årsmötet 2013, optimerad för digital användning och online","Reviderad ""Nya världens översättning av de heliga skrifterna"" utgiven vid årsmötet 2013, optimerad för digital och online-användning",Den reviderade utgåvan av ”New World Translation of the Holy Scriptures” presenterades vid årsmötet 2013 och är anpassad för digital användning och användning på nätet,False
-cold_war,Geopolitical situation labeled “Cold War” 1945-1991,Geopolitical situation labeled “Cold War” 1945-1991, ,text,False, , , ,"Geopolitisk situation märkt ""Kalla kriget"" 1945-1991",Geopolitisk situation kallad ”kalla kriget” 1945–1991,Geopolitisk situation kallad ”kalla kriget” 1945–1991,"Det geopolitiska läget kallat ""Kalla kriget"" 1945–1991",Den geopolitiska situationen som kallades ”kalla kriget” 1945–1991,False
-codex_sinaiticus,Codex Sinaiticus written,Codex Sinaiticus written, ,text,False, , , ,Codex Sinaiticus skriven,Codex Sinaiticus skrivs,Codex Sinaiticus skriven,Codex Sinaiticus skriven,Codex Sinaiticus skrevs,False
-codex_vaticanus,Codex Vaticanus written,Codex Vaticanus written, ,text,False, , , ,Codex Vaticanus skriven,Codex Vaticanus skrivs,Codex Vaticanus skriven,Codex Vaticanus skriven,Codex Vaticanus skrevs,False
-leningrad_codex,Leningrad Codex written in Cairo AD 1008,Leningrad Codex written in Cairo 1008 C.E., ,text,False, , , ,Leningrad Codex skriven i Kairo 1008 e.Kr,Leningradkodiken skrivs i Kairo år 1008 e.v.t.,Leningradkodexen skriven i Kairo år 1008 v.t.,Leningrad-kodexen skriven i Kairo 1008 v.t.,"Leningradkodexen, skriven i Kairo år 1008 e.Kr.",False
-john,John writes “revelation” while exiled on Patmos 96-98 C.E.,John writes “Revelation” while exiled on Patmos 96-98 C.E., ,text,False, , , ,Johannes skriver ”uppenbarelse” när han var i exil på Patmos 96–98 v.t.,Johannes skriver ”Uppenbarelseboken” medan han är i exil på Patmos 96–98 e.v.t.,Johannes skriver ”Uppenbarelseboken” under sin landsflykt på Patmos 96–98 v.t.,"Johannes skriver ""Uppenbarelsen"" under exil på Patmos 96–98 v.t.",Johannes skriver ”Uppenbarelseboken” under sin landsflykt på Patmos år 96–98 e.Kr.,False
-buddha,The Buddha – Siddhartha Gautama c.563-c.483 B.C.E,The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E., ,text,False, , , ,Buddha – Siddhartha Gautama c.563-c.483 B.C.E,Buddha – Siddhartha Gautama ca 563–ca 483 f.v.t.,Buddha – Siddhartha Gautama ca 563–ca 483 f.v.t.,Buddha – Siddharta Gautama ca 563–ca 483 f.v.t.,"Buddha – Siddhartha Gautama, ca 563–ca 483 f.v.t.",False
-buddha2,Buddha alternatively c. 480-400 B.C.E.,Buddha alternatively c. 480-400 B.C.E., ,text,False, , , ,Buddha alternativt c. 480-400 f.Kr.,Buddha alternativt ca 480–400 f.v.t.,Buddha alternativt ca 480–400 f.v.t.,Buddha alternativt ca 480–400 f.v.t.,"Buddha, alternativt ca 480–400 f.v.t.",False
-mohammed,Mohammed c. 570-632,Mohammed c. 570-632, ,text,False, , , , ,Muhammed ca 570–632,Muhammed ca 570–632,Muhammed ca 570–632,Mohammed ca 570–632,False
-confucius,Confucius c.551-c.479 B.C.E.,Confucius c. 551–c. 479 B.C.E., ,text,False, , , ,Konfucius c.551-c.479 f.Kr.,Konfucius ca 551–ca 479 f.v.t.,Konfucius ca 551–ca 479 f.v.t.,Konfucius ca 551–ca 479 f.v.t.,Konfucius ca 551–ca 479 f.v.t.,False
-hijrah,Hijrah - Journey Mecca to Medina 16 July 622,"Hijrah – Journey from Mecca to Medina, July 16, 622", ,text,False, , , ,Hijrah - Resan Mecka till Medina 16 juli 622,Hijra – resan från Mecka till Medina 16 juli 622,Hijra – resan från Mekka till Medina 16 juli 622,Hijra – Resan från Mecka till Medina den 16 juli 622,Hijrah – Resan från Mecka till Medina den 16 juli 622,False
-moses_escape,"1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23","1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23", ,text,False, , , ,"1553 f.Kr. Mose måste fly Egypten – 2 Mos 2:15, Apg 7:23","1553 f.v.t. Moses måste fly från Egypten – Andra Mosebok 2:15, Apostlagärningarna 7:23","1553 f.v.t. Mose måste fly från Egypten – 2 Moseboken 2:15, Apostlagärningarna 7:23","1553 f.v.t. Mose måste fly från Egypten – 2 Mosebok 2:15, Apostlagärningarna 7:23","1553 f.Kr. Mose tvingas fly från Egypten – 2 Mosebok 2:15, Apostlagärningarna 7:23",False
-10plagues,1513 B.C.E Egypt receives 10 plagues,1513 B.C.E. Egypt receives 10 plagues, ,text,False, , , ,1513 f.Kr. Egypten tar emot 10 plågor,1513 f.v.t. Egypten drabbas av de tio plågorna,1513 f.v.t. Egypten drabbas av de 10 plågorna,1513 f.v.t. Egypten drabbas av 10 plågor,1513 f.Kr. drabbas Egypten av tio plågor,False
-joseph_sold,Joseph sold as slave at the age of 17 – Gen 37:2,Joseph sold as a slave at the age of 17 – Gen 37:2, ,text,False, , , ,Josef såldes som slav vid 17 års ålder – 1 Mos 37:2,Josef säljs som slav vid 17 års ålder – Första Mosebok 37:2,Josef såld som slav vid 17 års ålder – 1 Moseboken 37:2,Josef säljs som slav vid 17 års ålder – 1 Mosebok 37:2,Josef såldes som slav när han var 17 år – 1 Mos 37:2,False
-affliction,400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E,400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E., ,text,False, , , ,400 år till följd (Apg 7:6) – Ismael 1913 f.v.t.,400-årigt förtryck (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400 år av förtryck (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400 års plåga (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400 års lidande (Apg 7:6) – Ismael 1913 f.Kr.,False
-Alexander,Alexander the Great (Daniel 11:3),Alexander the Great (Daniel 11:3), ,text,False, , , ,Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),False
-persia,"Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)","Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)", ,text,False, , , ,"Kyros den store, Kambyses II, Dareios I 490 fvt, Xerxes I 480 fvt (Esters make, Daniel 11:2)","Cyrus den store, Kambyses II, Darius I 490 f.v.t., Xerxes I 480 f.v.t. (Esters make, Daniel 11:2)","Kyros den store, Kambyses II, Dareios I 490 f.Kr., Xerxes I 480 f.Kr. (Esters make, Daniel 11:2)","Kyros den store, Kambyses II, Dareios I 490 f.v.t., Xerxes I 480 f.v.t. (Esters man, Daniel 11:2)","Kyros den store, Kambyses II, Darius I 490 f.Kr., Xerxes I 480 f.Kr. (Esters make, Daniel 11:2)",False
-king_north,"Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)","Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)", ,text,False, , , ,"Seleucus I Nicator (v5) Syrien till Antiochus III (v10) och Seleucus IV (v18, 19) ner till Octavianus (v20) och Tiberius (v21-24)","Seleukos I Nikator (v.5) Syrien till Antiochus III (v.10) och Seleukos IV (v.18, 19) fram till Octavianus (v.20) och Tiberius (v.21–24)","Seleukos I Nikator (v. 5) Syrien till Antiochos III (v. 10) och Seleukos IV (v. 18, 19) fram till Octavianus (v. 20) och Tiberius (v. 21–24)","Seleukos I Nikator (v5) Syrien till Antiokos III (v10) och Seleukos IV (v18, 19) ner till Octavianus (v20) och Tiberius (v21–24)","Seleukos I Nikator (v5) från Syrien till Antiochos III (v10) och Seleukos IV (v18, 19) ända fram till Octavianus (v20) och Tiberius (v21–24)",False
-king_north1,King of the North,King of the North, ,text,False, , , ,Nordens kung,Kung i norr,Nordens kung,Nordkungen,Nordens kung,False
-king_south,"Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.", ,text,False, , , ,"Ptolemaios I, II, III, IV (v11, 12), V (v15, 16) till slaget Actium 31 B.C.E.","Ptolemaios I, II, III, IV (v.11, 12), V (v.15, 16) fram till slaget vid Actium 31 f.v.t.","Ptolemaios I, II, III, IV (v. 11, 12), V (v. 15, 16) fram till slaget vid Actium 31 f.Kr.","Ptolemaios I, II, III, IV (v11, 12), V (v15, 16) till slaget vid Actium 31 f.v.t.","Ptolemaios I, II, III, IV (v. 11, 12), V (v. 15, 16) fram till slaget vid Actium år 31 f.Kr.",False
-king_south1,King of the South,King of the South, ,text,False, , , ,Kung av södern,Kung i söder,Söderns kung,Sydkungen,Söderns kung,False
-king_south2,"British Empire 1870, Anglo-American World Power since 1914","British Empire 1870, Anglo-American World Power since 1914", ,text,False, , , ,"Brittiska imperiet 1870, angloamerikansk världsmakt sedan 1914","Brittiska imperiet 1870, anglosaxiska världsmakten sedan 1914","Brittiska imperiet 1870, anglo-amerikansk världsmakt sedan 1914","Brittiska imperiet 1870, angloamerikansk världsmakt sedan 1914","Brittiska imperiet 1870, angloamerikansk världsmakt sedan 1914",False
-king_south3,King of the South,King of the South, ,text,False, , , ,Kung av södern,Kung i söder,Söderns kung,Sydkungen,Söderns kung,False
-king_north2,"Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,text,False, , , ,"Tyskland med kejsar Vilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Tyskland med kejsar Vilhelm I 1871 (v.28), 1914 (v.29), 1935 (v.30b), 1939 (v.31a)","Tyskland med kejsar Vilhelm I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)","Tyskland med kejsar Wilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Tyskland med kejsar Vilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",False
-king_north3,North,North, ,text,False, , , ,Norr,Norr,Norr,Norr,Norr,False
-king_north4,"Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)","Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)", ,text,False, , , ,"Sovjetunionen 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)",False
-king_north5,Russia since 2017 (w20 May),Russia since 2017 (w20 May), ,text,False, , , ,Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (vecka 20 i maj),False
-time_of_end,"Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)","Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",scriptures written out,text,False, , , ,"Kristi närvaro, avslutningen av tingens ordning (Matt 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, slutet på tingens system (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, avslutningen på tingens ordning (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, avslutningen av tingen (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, slutet på denna tidsålder (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)",False
-time_of_end2,Last days,Last days, ,text,False, , , ,Sista dagarna,Sista dagarna,De sista dagarna,De sista dagarna,De senaste dagarna,False
-suryavarman2,King Suryavarman II builds Angkor Wat 1113-1150,King Suryavarman II builds Angkor Wat 1113-1150, ,text,False, , , ,Kung Suryavarman II bygger Angkor Wat 1113-1150,Kung Suryavarman II bygger Angkor Wat 1113–1150,Kung Suryavarman II bygger Angkor Wat 1113–1150,Kung Suryavarman II bygger Angkor Wat 1113–1150,Kung Suryavarman II uppför Angkor Wat 1113–1150,False
-notre-dame,Notre-Dame de Paris built 1163-1260,Notre-Dame de Paris built 1163-1260, ,text,False, , , ,Notre-Dame de Paris byggd 1163-1260,Notre-Dame de Paris byggs 1163–1260,Notre-Dame de Paris byggs 1163–1260,Notre-Dame de Paris byggd 1163–1260,"Notre-Dame de Paris, uppförd 1163–1260",False
-babel,Tower of Babel built,Tower of Babel built, ,text,False, , , ,Babels torn byggt,Babels torn byggs,Babels torn byggs,Babels torn byggt,Babels torn uppfördes,False
-affliction1,400 year infliction,400-year affliction,Acts 7:6,text,False, , , ,400 år påföljd,400-årigt förtryck,400 år av lidande,400 års plåga,400 års lidande,False
-Lots_wife,Lot’s wife,Lot’s wife, ,text,False, , , ,Lots fru,Lots hustru,Lots hustru,Lots hustru,Lots hustru,False
-Lots_daughters,Daughters of Lot,Daughters of Lot, ,text,False, , , ,Lots döttrar,Lots döttrar,Lots döttrar,Lots döttrar,Lots döttrar,False
-Moab,Moab (older daughter),Moab (older daughter),Genesis 19:37,text,False, , , ,Moab (äldre dotter),Moab (äldre dottern),Moab (den äldre dottern),Moab (den äldre dottern),Moab (den äldre dottern),False
-rosetta,Rosetta stone 196 B.C.E.,Rosetta stone 196 B.C.E., ,text,False, , , ,Rosettasten 196 f.Kr.,Rosettastenen 196 f.v.t.,Rosettastenen 196 f.Kr.,Rosettastenen 196 f.v.t.,Rosettastenen 196 f.Kr.,False
-Herodotus,"Herodotus c. 484 – c. 425 BC, writes The Histories","Herodotus c. 484–425 B.C.E., writes The Histories",Father of History,text,False, , , ,"Herodotus c. 484 – c. 425 f.Kr., skriver The Histories","Herodotos ca 484 – ca 425 f.Kr., skriver Historie","Herodotos ca 484 – ca 425 f.Kr., skriver Historia","Herodotos ca 484 – ca 425 f.Kr., skriver Historierna","Herodotos, ca 484–ca 425 f.Kr., författar verket ”Historierna”",False
-Aristotle,Aristotle 384 – 322 BC,Aristotle 384 – 322 B.C.E.,"The First Teacher, The Philosopher",text,False, , , ,Aristoteles 384 – 322 f.Kr,Aristoteles 384 – 322 f.Kr.,Aristoteles 384 – 322 f.Kr.,Aristoteles 384 – 322 f.Kr.,Aristoteles 384–322 f.Kr.,False
-Ptolemy,Ptolemy c 100 – c. 170 C.E.,Ptolemy c. 100 – c. 170 C.E., ,text,False, , , ,Ptolemaios c 100 – c. 170 C.E.,Ptolemaios ca 100 – ca 170 e.Kr.,Ptolemaios ca 100 – ca 170 e.Kr.,Ptolemaios ca 100 – ca 170 v.t.,"Ptolemaios, ca 100 – ca 170 e.Kr.",False
-Pythagoras,Pythagoras c. 570 – c. 495 BC,Pythagoras c. 570 – c. 495 B.C.E., ,text,False, , , ,Pythagoras c. 570 – c. 495 f.Kr,Pythagoras ca 570 – ca 495 f.Kr.,Pythagoras ca 570 – ca 495 f.Kr.,Pythagoras ca 570 – ca 495 f.Kr.,Pythagoras ca 570 – ca 495 f.Kr.,False
-Plato,Plato c. 427 – c. 348 BC,Plato c. 427 – c. 348 B.C.E., ,text,False, , , ,Platon c. 427 – c. 348 f.Kr,Platon ca 427 – ca 348 f.Kr.,Platon ca 427 – ca 348 f.Kr.,Platon ca 427 – ca 348 f.Kr.,Platon ca 427 – ca 348 f.Kr.,False
-Socrates,Socrates c. 470 – c. 399 BC,Socrates c. 470 – c. 399 B.C.E., ,text,False, , , ,Sokrates c. 470 – c. 399 f.Kr,Sokrates ca 470 – ca 399 f.Kr.,Sokrates ca 470 – ca 399 f.Kr.,Sokrates ca 470 – ca 399 f.Kr.,Sokrates ca 470 – ca 399 f.Kr.,False
-Josephus,Josephus c. 37 – c. 100 C.E.,Josephus c. 37 – c. 100 C.E., ,text,False, , , ,Josefus c. 37 – c. 100 C.E.,Josefus ca 37 – ca 100 e.Kr.,Josefus ca 37 – ca 100 e.Kr.,Josefus ca 37 – ca 100 v.t.,"Josephus, ca 37 – ca 100 e.Kr.",False
-Cicero,Cicero 106–43 BC,Cicero 106–43 BC,"influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",text,False, , , ,Cicero 106–43 f.Kr,Cicero 106–43 f.Kr.,Cicero 106–43 f.Kr.,Cicero 106–43 f.Kr.,Cicero 106–43 f.Kr.,False
-lachish_letters,Lachish letters c. 590 B.C.E.,Lachish letters c. 590 B.C.E., ,text,False, , , ,Lachish bokstäver c. 590 f.Kr.,Lakisbreven ca 590 f.Kr.,Lakishbreven ca 590 f.Kr.,Lakisbreven ca 590 f.v.t.,"Breven från Lakis, ca 590 f.Kr.",False
-lachish_reliefs,Lachish reliefs c. 681 B.C.E.,Lachish reliefs c. 681 B.C.E., ,text,False, , , ,Lachish-reliefer c. 681 f.Kr.,Lakisrelief ca 681 f.Kr.,Lakishrelieferna ca 681 f.Kr.,Lakisrelieferna ca 681 f.v.t.,"Reliefer från Lakis, ca 681 f.v.t.",False
-mesha_stele,Mesha Stele (Moabite stone) c. 840 B.C.E.,Mesha Stele (Moabite stone) c. 840 B.C.E.,w25/12 study article 50 paragraph 6,text,False, , , ,Mesha Stele (moabitisk sten) ca. 840 f.Kr.,Mesastelen (moabitiska stenen) ca 840 f.Kr.,Meshas sten (moabitstenen) ca 840 f.Kr.,Mesastelen (Moabitiska stenen) ca 840 f.v.t.,Mesha-stelen (den moabitiska stenen) ca 840 f.v.t.,False
-gilgamesh,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,text,False, , , ,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesj och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,False
-epic_gilgamesh,Epic of Gilgamesh (Sîn-lēqi-unninni),Epic of Gilgamesh (Sîn-lēqi-unninni), ,text,False, , , ,Gilgamesh-epos (Sîn-lēqi-unninni),Gilgamesj-eposet (Sîn-lēqi-unninni),Gilgamesheposet (Sîn-lēqi-unninni),Gilgamesh-eposet (Sîn-lēqi-unninni),Gilgamesh-eposet (Sîn-lēqi-unninni),False
-gregorian,Gregorian calendar 1582,Gregorian calendar 1582, ,text,False, , , ,gregorianska kalendern 1582,Gregorianska kalendern 1582,Gregorianska kalendern 1582,Gregorianska kalendern 1582,Den gregorianska kalendern 1582,False
-shang-dynasty,c. 1600-1046 BC,c. 1600-1046 B.C.E., ,text,False, , , ,c. 1600-1046 f.Kr,ca 1600-1046 f.Kr.,ca 1600–1046 f.Kr.,ca 1600–1046 f.Kr.,ca 1600–1046 f.Kr.,False
-western-zhou,c. 1046-771 BC,c. 1046-771 B.C.E., ,text,False, , , ,c. 1046-771 f.Kr,ca 1046-771 f.Kr.,ca 1046–771 f.Kr.,ca 1046–771 f.Kr.,ca 1046–771 f.Kr.,False
-qin-dynasty,Qin 221-207 BC,Qin 221-207 B.C.E., ,text,False, , , ,Qin 221-207 f.Kr,Qin 221-207 f.Kr.,Qin 221–207 f.Kr.,Qin 221–207 f.Kr.,Qin 221–207 f.Kr.,False
-western-han,207 BC – 9 CE,207 BC – 9 CE, ,text,False, , , , ,207 f.Kr. – 9 e.Kr.,207 f.Kr. – 9 e.Kr.,207 f.Kr. – 9 v.t.,207 f.Kr. – 9 e.Kr.,False
-three-kingdoms,Three kingdoms 220-280 CE,Three kingdoms 220-280 C.E., ,text,False, , , ,Tre riken 220-280 e.Kr,Tre kungadömen 220-280 e.Kr.,De tre kungadömena 220–280 v.t.,Tre kungadömen 220–280 v.t.,De tre riken 220–280 e.Kr.,False
-sixteen-kingdoms,Sixteen kingdoms 304-439 CE,Sixteen kingdoms 304-439 C.E., ,text,False, , , ,Sexton riken 304-439 e.Kr,De sexton kungadömena 304-439 e.Kr.,De sexton kungadömena 304–439 v.t.,Sexton kungadömen 304–439 v.t.,De sexton kungarikena 304–439 e.Kr.,False
-tang-dynasty2,"618-690, 705-907","618-690, 705-907", ,text,False, , , , , ,"618–690, 705–907","618–690, 705–907","618–690, 705–907",False
-wu-zhou,690-705 Wu Zhou,690-705 Wu Zhou, ,text,False, , , , , ,690–705 Wu Zhou,690–705 Wu Zhou,690–705 Wu Zhou,False
+vulgate,Vulgata färdigställd av Hieronymus (latinsk bibelöversättning) ca 405 v.t.,Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E., ,text,False, , , ,Vulgata fullbordad av Hieronymus (latinsk översättning av bibeln) c. 405 C.E.,Vulgata slutförd av Hieronymus (latinsk översättning av bibeln) ca 405 e.Kr.,Vulgata färdigställd av Hieronymus (latinsk bibelöversättning) ca 405 v.t.,Vulgata färdigställd av Hieronymus (latinsk bibelöversättning) ca 405 v.t.,"Vulgata, fullbordad av Hieronymus (latinsk översättning av Bibeln) omkring år 405 e.Kr.",False
+gutenberg,Gutenbergbibeln tryckt 1455,Gutenberg Bible printed 1455, ,text,False, , , ,Gutenberg Bibeln tryckt 1455,Gutenbergbibeln tryckt 1455,Gutenbergbibeln tryckt 1455,Gutenbergbibeln tryckt 1455,"Gutenbergbibeln, tryckt 1455",False
+erasmus,Grekisk text av de kristna grekiska skrifterna utgiven av Desiderius Erasmus från Rotterdam 1516,Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516, ,text,False, , , ,Grekisk text av kristna grekiska skrifter publicerad av Desiderius Erasmus från Rotterdam 1516,Grekisk text av de kristna grekiska skrifterna publicerad av Desiderius Erasmus från Rotterdam 1516,Grekisk text av de kristna grekiska skrifterna utgiven av Desiderius Erasmus från Rotterdam 1516,Grekisk text av de kristna grekiska skrifterna utgiven av Desiderius Erasmus av Rotterdam 1516,"Den grekiska texten till de kristna grekiska skrifterna, utgiven av Desiderius Erasmus från Rotterdam 1516",False
+luther,Lutherbibeln översatt i september 1522,Luther Bible translation in September 1522, ,text,False, , , ,Luther bibelöversättning i september 1522,Lutherbibelns översättning i september 1522,Lutherbibeln översatt i september 1522,Lutherbibeln översatt i september 1522,Luthers bibelöversättning i september 1522,False
+tyndale,Engelsk bibelöversättning av Tyndale 1536,English Bible translation by Tyndale 1536, ,text,False, , , ,Engelsk bibelöversättning av Tyndale 1536,Engelsk bibelöversättning av Tyndale 1536,Engelsk bibelöversättning av Tyndale 1536,Engelsk bibelöversättning av Tyndale 1536,Den engelska bibelöversättningen av Tyndale från 1536,False
+king_james,King James bibel 1611,King James Bible 1611, ,text,False, , , , ,King James Bibel 1611,King James Bible 1611,King James-bibeln 1611,King James-bibeln 1611,False
+69weeks3,"Jesus påbörjar sin tjänst 29 v.t. (Lukas 3:1, 21)","Jesus starts his service 29 C.E. (Luke 3:1, 21)", ,text,False, , , ,"Jesus inleder sin tjänst år 29 e.Kr. (Luk 3:1, 21)","Jesus inleder sin tjänst 29 e.v.t. (Lukas 3:1, 21)","Jesus påbörjar sin tjänst 29 v.t. (Lukas 3:1, 21)","Jesus inleder sin tjänst 29 v.t. (Lukas 3:1, 21)","Jesus inleder sin verksamhet år 29 e.Kr. (Lukas 3:1, 21)",False
+ransom,Mitt i veckan ”offret skall upphöra” Daniel 9:27,Middle of week “sacrifice to cease” Daniel 9:27, ,text,False, , , ,"Mitt i veckan ""offret upphör"" Daniel 9:27",Mitt i veckan ”offrandet ska upphöra” Daniel 9:27,Mitt i veckan ”offret skall upphöra” Daniel 9:27,"Mitten av veckan ""offret upphör"" Daniel 9:27",”Offret skall upphöra” i mitten av veckan – Daniel 9:27,False
+cornelius,Cornelius döps vid slutet av de 70 veckorna (Daniel 9:24) år 36 v.t.,Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E., ,text,False, , , ,Cornelius döpte i slutet av 70 veckor (Daniel 9:24) år 36 v.t.,Cornelius döps vid slutet av 70 veckor (Daniel 9:24) år 36 e.v.t.,Cornelius döps vid slutet av de 70 veckorna (Daniel 9:24) år 36 v.t.,Kornelius döptes vid slutet av 70 veckor (Daniel 9:24) år 36 v.t.,Cornelius döptes vid slutet av de 70 veckorna (Daniel 9:24) år 36 e.Kr.,False
+columbus,Den förcolumbianska periodens slut i Amerika 1492,End of the pre-Columbian period in the Americas 1492, ,text,False, , , ,Slutet av den pre-columbianska perioden i Amerika 1492,Slutet på den precolumbianska perioden i Amerika 1492,Den förcolumbianska periodens slut i Amerika 1492,Den prekolumbianska periodens slut i Amerika 1492,Slutet på den prekolumbianska perioden i Amerika 1492,False
+declaration_independence,Självständighetsförklaring för 13 kolonier i Amerika 1776,Declaration of Independence of 13 colonies in America 1776, ,text,False, , , ,Självständighetsförklaring för 13 kolonier i Amerika 1776,Självständighetsförklaringen för de 13 kolonierna i Amerika 1776,Självständighetsförklaring för 13 kolonier i Amerika 1776,Oavhängighetsförklaringen för 13 kolonier i Amerika 1776,De 13 koloniernas självständighetsförklaring i Amerika 1776,False
+tischendorf,Tischendorf upptäcker Codex Sinaiticus från 300-talet år 1844,Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844, ,text,False, , , ,Tischendorf upptäcker Codex Sinaiticus från 300-talet 1844,Tischendorf upptäcker Codex Sinaiticus från 300-talet 1844,Tischendorf upptäcker Codex Sinaiticus från 300-talet år 1844,Tischendorf upptäcker Codex Sinaiticus från 400-talet år 1844,Tischendorf upptäcker Codex Sinaiticus från 300-talet år 1844,False
+dead_sea_scrolls,Dödahavsrullarna skrivna,Dead Sea Scrolls written, ,text,False, , , ,Dödahavsrullar skrivna,Dödahavsrullarna skrivs,Dödahavsrullarna skrivna,Dödahavsrullarna skrivna,Döda havsrullarna skrevs,False
+septuagint,Septuaginta (LXX) översatt,Septuagint LXX translated, ,text,False, , , ,Septuaginta LXX översatt,Septuaginta LXX översätts,Septuaginta (LXX) översatt,Septuaginta LXX översatt,Översatt ur Septuaginta (LXX),False
+watchtower,Det första numret av ”Zion’s Watch Tower and Herald of Christ’s Presence” publiceras 1879,First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879, ,text,False, , , ,"Det första numret av ""Zion's Watch Tower and Herald of Christ's Presence"" publicerades 1879",Det första numret av ”Zion's Watch Tower and Herald of Christ's Presence” publiceras 1879,Det första numret av ”Zion’s Watch Tower and Herald of Christ’s Presence” publiceras 1879,"Det första numret av ""Zion's Watch Tower and Herald of Christ's Presence"" publiceras 1879",Det första numret av ”Zion’s Watch Tower and Herald of Christ’s Presence” ges ut 1879,False
+jehovahs_witnesses,"Bibelforskarna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",include scripture,text,False, , , ,"Bibelstudenterna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelforskarna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelstudenterna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelforskarna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931","Bibelstudenterna antar ett nytt namn – Jehovas vittnen (Jesaja 43:10, 12) i Columbus, Ohio, 1931",False
+gilead_school,Vakttornets bibelskola Gilead påbörjas måndagen den 1 februari 1943,"Watchtower Bible School of Gilead begins on Monday, February 1, 1943", ,text,False, , , ,Watchtower Bible School of Gilead börjar måndagen den 1 februari 1943,Watchtower Bible School of Gilead inleds måndagen den 1 februari 1943,Vakttornets bibelskola Gilead påbörjas måndagen den 1 februari 1943,Watchtower Bible School of Gilead börjar måndagen den 1 februari 1943,Vakttornets bibelskola i Gilead inleds måndagen den 1 februari 1943,False
+new_world_translation1,"”Nya världens översättning av Den heliga skrift” utges i Manchester, England den 18 juni 1960, återinför namnet Jehova i många delar av Bibeln","“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",hightlight reintroduction of Jehovah’s name,text,False, , , ,"”New World Translation of the Holy Scriptures” som släpptes i Manchester, England den 18 juni 1960, återinför namnet Jehova i många delar av Bibeln","”New World Translation of the Holy Scriptures” släpps i Manchester, England den 18 juni 1960 och återinför namnet Jehova i många delar av Bibeln","”Nya världens översättning av Den heliga skrift” utges i Manchester, England den 18 juni 1960, återinför namnet Jehova i många delar av Bibeln","""Nya världens översättning av de heliga skrifterna"" utgiven i Manchester, England den 18 juni 1960, återinför namnet Jehova på många ställen i Bibeln","”New World Translation of the Holy Scriptures”, som gavs ut i Manchester, England, den 18 juni 1960, återinför namnet Jehova på många ställen i Bibeln",False
+new_world_translation2,"Reviderad ”Nya världens översättning av Den heliga skrift” utges vid årsmötet 2013, optimerad för digital användning och online","Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",new edition with digital and online in mind,text,False, , , ,"Reviderad ""New World Translation of the Holy Scriptures"" släpptes vid årsmötet 2013, optimerad för att användas digitalt och online","Reviderad ”New World Translation of the Holy Scriptures” släpps vid årsmötet 2013, optimerad för digital och online-användning","Reviderad ”Nya världens översättning av Den heliga skrift” utges vid årsmötet 2013, optimerad för digital användning och online","Reviderad ""Nya världens översättning av de heliga skrifterna"" utgiven vid årsmötet 2013, optimerad för digital och online-användning",Den reviderade utgåvan av ”New World Translation of the Holy Scriptures” presenterades vid årsmötet 2013 och är anpassad för digital användning och användning på nätet,False
+cold_war,Geopolitisk situation kallad ”kalla kriget” 1945–1991,Geopolitical situation labeled “Cold War” 1945-1991, ,text,False, , , ,"Geopolitisk situation märkt ""Kalla kriget"" 1945-1991",Geopolitisk situation kallad ”kalla kriget” 1945–1991,Geopolitisk situation kallad ”kalla kriget” 1945–1991,"Det geopolitiska läget kallat ""Kalla kriget"" 1945–1991",Den geopolitiska situationen som kallades ”kalla kriget” 1945–1991,False
+codex_sinaiticus,Codex Sinaiticus skriven,Codex Sinaiticus written, ,text,False, , , ,Codex Sinaiticus skriven,Codex Sinaiticus skrivs,Codex Sinaiticus skriven,Codex Sinaiticus skriven,Codex Sinaiticus skrevs,False
+codex_vaticanus,Codex Vaticanus skriven,Codex Vaticanus written, ,text,False, , , ,Codex Vaticanus skriven,Codex Vaticanus skrivs,Codex Vaticanus skriven,Codex Vaticanus skriven,Codex Vaticanus skrevs,False
+leningrad_codex,Leningradkodexen skriven i Kairo år 1008 v.t.,Leningrad Codex written in Cairo 1008 C.E., ,text,False, , , ,Leningrad Codex skriven i Kairo 1008 e.Kr,Leningradkodiken skrivs i Kairo år 1008 e.v.t.,Leningradkodexen skriven i Kairo år 1008 v.t.,Leningrad-kodexen skriven i Kairo 1008 v.t.,"Leningradkodexen, skriven i Kairo år 1008 e.Kr.",False
+john,Johannes skriver ”Uppenbarelseboken” under sin landsflykt på Patmos 96–98 v.t.,John writes “Revelation” while exiled on Patmos 96-98 C.E., ,text,False, , , ,Johannes skriver ”uppenbarelse” när han var i exil på Patmos 96–98 v.t.,Johannes skriver ”Uppenbarelseboken” medan han är i exil på Patmos 96–98 e.v.t.,Johannes skriver ”Uppenbarelseboken” under sin landsflykt på Patmos 96–98 v.t.,"Johannes skriver ""Uppenbarelsen"" under exil på Patmos 96–98 v.t.",Johannes skriver ”Uppenbarelseboken” under sin landsflykt på Patmos år 96–98 e.Kr.,False
+buddha,Buddha – Siddhartha Gautama ca 563–ca 483 f.v.t.,The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E., ,text,False, , , ,Buddha – Siddhartha Gautama c.563-c.483 B.C.E,Buddha – Siddhartha Gautama ca 563–ca 483 f.v.t.,Buddha – Siddhartha Gautama ca 563–ca 483 f.v.t.,Buddha – Siddharta Gautama ca 563–ca 483 f.v.t.,"Buddha – Siddhartha Gautama, ca 563–ca 483 f.v.t.",False
+buddha2,Buddha alternativt ca 480–400 f.v.t.,Buddha alternatively c. 480-400 B.C.E., ,text,False, , , ,Buddha alternativt c. 480-400 f.Kr.,Buddha alternativt ca 480–400 f.v.t.,Buddha alternativt ca 480–400 f.v.t.,Buddha alternativt ca 480–400 f.v.t.,"Buddha, alternativt ca 480–400 f.v.t.",False
+mohammed,Muhammed ca 570–632,Mohammed c. 570-632, ,text,False, , , , ,Muhammed ca 570–632,Muhammed ca 570–632,Muhammed ca 570–632,Mohammed ca 570–632,False
+confucius,Konfucius ca 551–ca 479 f.v.t.,Confucius c. 551–c. 479 B.C.E., ,text,False, , , ,Konfucius c.551-c.479 f.Kr.,Konfucius ca 551–ca 479 f.v.t.,Konfucius ca 551–ca 479 f.v.t.,Konfucius ca 551–ca 479 f.v.t.,Konfucius ca 551–ca 479 f.v.t.,False
+hijrah,Hijra – resan från Mekka till Medina 16 juli 622,"Hijrah – Journey from Mecca to Medina, July 16, 622", ,text,False, , , ,Hijrah - Resan Mecka till Medina 16 juli 622,Hijra – resan från Mecka till Medina 16 juli 622,Hijra – resan från Mekka till Medina 16 juli 622,Hijra – Resan från Mecka till Medina den 16 juli 622,Hijrah – Resan från Mecka till Medina den 16 juli 622,False
+moses_escape,"1553 f.v.t. Mose måste fly från Egypten – 2 Moseboken 2:15, Apostlagärningarna 7:23","1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23", ,text,False, , , ,"1553 f.Kr. Mose måste fly Egypten – 2 Mos 2:15, Apg 7:23","1553 f.v.t. Moses måste fly från Egypten – Andra Mosebok 2:15, Apostlagärningarna 7:23","1553 f.v.t. Mose måste fly från Egypten – 2 Moseboken 2:15, Apostlagärningarna 7:23","1553 f.v.t. Mose måste fly från Egypten – 2 Mosebok 2:15, Apostlagärningarna 7:23","1553 f.Kr. Mose tvingas fly från Egypten – 2 Mosebok 2:15, Apostlagärningarna 7:23",False
+10plagues,1513 f.v.t. Egypten drabbas av de 10 plågorna,1513 B.C.E. Egypt receives 10 plagues, ,text,False, , , ,1513 f.Kr. Egypten tar emot 10 plågor,1513 f.v.t. Egypten drabbas av de tio plågorna,1513 f.v.t. Egypten drabbas av de 10 plågorna,1513 f.v.t. Egypten drabbas av 10 plågor,1513 f.Kr. drabbas Egypten av tio plågor,False
+joseph_sold,Josef såld som slav vid 17 års ålder – 1 Moseboken 37:2,Joseph sold as a slave at the age of 17 – Gen 37:2, ,text,False, , , ,Josef såldes som slav vid 17 års ålder – 1 Mos 37:2,Josef säljs som slav vid 17 års ålder – Första Mosebok 37:2,Josef såld som slav vid 17 års ålder – 1 Moseboken 37:2,Josef säljs som slav vid 17 års ålder – 1 Mosebok 37:2,Josef såldes som slav när han var 17 år – 1 Mos 37:2,False
+affliction,400 år av förtryck (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E., ,text,False, , , ,400 år till följd (Apg 7:6) – Ismael 1913 f.v.t.,400-årigt förtryck (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400 år av förtryck (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400 års plåga (Apostlagärningarna 7:6) – Ismael 1913 f.v.t.,400 års lidande (Apg 7:6) – Ismael 1913 f.Kr.,False
+Alexander,Alexander den store (Daniel 11:3),Alexander the Great (Daniel 11:3), ,text,False, , , ,Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),Alexander den store (Daniel 11:3),False
+persia,"Kyros den store, Kambyses II, Dareios I 490 f.v.t., Xerxes I 480 f.v.t. (Esters make, Daniel 11:2)","Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)", ,text,False, , , ,"Kyros den store, Kambyses II, Dareios I 490 fvt, Xerxes I 480 fvt (Esters make, Daniel 11:2)","Cyrus den store, Kambyses II, Darius I 490 f.v.t., Xerxes I 480 f.v.t. (Esters make, Daniel 11:2)","Kyros den store, Kambyses II, Dareios I 490 f.Kr., Xerxes I 480 f.Kr. (Esters make, Daniel 11:2)","Kyros den store, Kambyses II, Dareios I 490 f.v.t., Xerxes I 480 f.v.t. (Esters man, Daniel 11:2)","Kyros den store, Kambyses II, Darius I 490 f.Kr., Xerxes I 480 f.Kr. (Esters make, Daniel 11:2)",False
+king_north,"Seleukos I Nikator (v. 5) Syrien till Antiochos III (v. 10) och Seleukos IV (v. 18, 19) fram till Octavianus (v. 20) och Tiberius (v. 21–24)","Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)", ,text,False, , , ,"Seleucus I Nicator (v5) Syrien till Antiochus III (v10) och Seleucus IV (v18, 19) ner till Octavianus (v20) och Tiberius (v21-24)","Seleukos I Nikator (v.5) Syrien till Antiochus III (v.10) och Seleukos IV (v.18, 19) fram till Octavianus (v.20) och Tiberius (v.21–24)","Seleukos I Nikator (v. 5) Syrien till Antiochos III (v. 10) och Seleukos IV (v. 18, 19) fram till Octavianus (v. 20) och Tiberius (v. 21–24)","Seleukos I Nikator (v5) Syrien till Antiokos III (v10) och Seleukos IV (v18, 19) ner till Octavianus (v20) och Tiberius (v21–24)","Seleukos I Nikator (v5) från Syrien till Antiochos III (v10) och Seleukos IV (v18, 19) ända fram till Octavianus (v20) och Tiberius (v21–24)",False
+king_north1,Nordens kung,King of the North, ,text,False, , , ,Nordens kung,Kung i norr,Nordens kung,Nordkungen,Nordens kung,False
+king_south,"Ptolemaios I, II, III, IV (v. 11, 12), V (v. 15, 16) fram till slaget vid Actium 31 f.v.t.","Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.", ,text,False, , , ,"Ptolemaios I, II, III, IV (v11, 12), V (v15, 16) till slaget Actium 31 B.C.E.","Ptolemaios I, II, III, IV (v.11, 12), V (v.15, 16) fram till slaget vid Actium 31 f.v.t.","Ptolemaios I, II, III, IV (v. 11, 12), V (v. 15, 16) fram till slaget vid Actium 31 f.Kr.","Ptolemaios I, II, III, IV (v11, 12), V (v15, 16) till slaget vid Actium 31 f.v.t.","Ptolemaios I, II, III, IV (v. 11, 12), V (v. 15, 16) fram till slaget vid Actium år 31 f.Kr.",False
+king_south1,Söderns kung,King of the South, ,text,False, , , ,Kung av södern,Kung i söder,Söderns kung,Sydkungen,Söderns kung,False
+king_south2,"Brittiska imperiet 1870, det anglo-amerikanska världsväldet sedan 1914","British Empire 1870, Anglo-American World Power since 1914", ,text,False, , , ,"Brittiska imperiet 1870, angloamerikansk världsmakt sedan 1914","Brittiska imperiet 1870, anglosaxiska världsmakten sedan 1914","Brittiska imperiet 1870, anglo-amerikansk världsmakt sedan 1914","Brittiska imperiet 1870, angloamerikansk världsmakt sedan 1914","Brittiska imperiet 1870, angloamerikansk världsmakt sedan 1914",False
+king_south3,Söderns kung,King of the South, ,text,False, , , ,Kung av södern,Kung i söder,Söderns kung,Sydkungen,Söderns kung,False
+king_north2,"Tyskland med kejsar Vilhelm I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)","Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)", ,text,False, , , ,"Tyskland med kejsar Vilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Tyskland med kejsar Vilhelm I 1871 (v.28), 1914 (v.29), 1935 (v.30b), 1939 (v.31a)","Tyskland med kejsar Vilhelm I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)","Tyskland med kejsar Wilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)","Tyskland med kejsar Vilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",False
+king_north3,Norr,North, ,text,False, , , ,Norr,Norr,Norr,Norr,Norr,False
+king_north4,"Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)", ,text,False, , , ,"Sovjetunionen 1945-1991 (Daniel 11:32-39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)","Sovjetunionen 1945–1991 (Daniel 11:32–39, 40b, 41)",False
+king_north5,Ryssland sedan 2017 (w20 maj),Russia since 2017 (w20 May), ,text,False, , , ,Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (w20 maj),Ryssland sedan 2017 (vecka 20 i maj),False
+time_of_end,"Kristi närvaro, avslutningen på världsordningen (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",scriptures written out,text,False, , , ,"Kristi närvaro, avslutningen av tingens ordning (Matt 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, slutet på tingens system (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, avslutningen på tingens ordning (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, avslutningen av tingen (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)","Kristi närvaro, slutet på denna tidsålder (Matteus 24:3), de sista dagarna (2 Timoteus 3:1)",False
+time_of_end2,De sista dagarna,Last days, ,text,False, , , ,Sista dagarna,Sista dagarna,De sista dagarna,De sista dagarna,De senaste dagarna,False
+suryavarman2,Kung Suryavarman II bygger Angkor Wat 1113–1150,King Suryavarman II builds Angkor Wat 1113-1150, ,text,False, , , ,Kung Suryavarman II bygger Angkor Wat 1113-1150,Kung Suryavarman II bygger Angkor Wat 1113–1150,Kung Suryavarman II bygger Angkor Wat 1113–1150,Kung Suryavarman II bygger Angkor Wat 1113–1150,Kung Suryavarman II uppför Angkor Wat 1113–1150,False
+notre-dame,Notre-Dame de Paris byggs 1163–1260,Notre-Dame de Paris built 1163-1260, ,text,False, , , ,Notre-Dame de Paris byggd 1163-1260,Notre-Dame de Paris byggs 1163–1260,Notre-Dame de Paris byggs 1163–1260,Notre-Dame de Paris byggd 1163–1260,"Notre-Dame de Paris, uppförd 1163–1260",False
+babel,Babels torn byggs,Tower of Babel built, ,text,False, , , ,Babels torn byggt,Babels torn byggs,Babels torn byggs,Babels torn byggt,Babels torn uppfördes,False
+affliction1,400 år av lidande,400-year affliction,Acts 7:6,text,False, , , ,400 år påföljd,400-årigt förtryck,400 år av lidande,400 års plåga,400 års lidande,False
+Lots_wife,Lots hustru,Lot’s wife, ,text,False, , , ,Lots fru,Lots hustru,Lots hustru,Lots hustru,Lots hustru,False
+Lots_daughters,Lots döttrar,Daughters of Lot, ,text,False, , , ,Lots döttrar,Lots döttrar,Lots döttrar,Lots döttrar,Lots döttrar,False
+Moab,Moab (den äldre dottern),Moab (older daughter),Genesis 19:37,text,False, , , ,Moab (äldre dotter),Moab (äldre dottern),Moab (den äldre dottern),Moab (den äldre dottern),Moab (den äldre dottern),False
+rosetta,Rosettastenen 196 f.v.t.,Rosetta stone 196 B.C.E., ,text,False, , , ,Rosettasten 196 f.Kr.,Rosettastenen 196 f.v.t.,Rosettastenen 196 f.Kr.,Rosettastenen 196 f.v.t.,Rosettastenen 196 f.Kr.,False
+Herodotus,"Herodotos ca 484 – ca 425 f.v.t., skriver Historia","Herodotus c. 484–425 B.C.E., writes The Histories",Father of History,text,False, , , ,"Herodotus c. 484 – c. 425 f.Kr., skriver The Histories","Herodotos ca 484 – ca 425 f.Kr., skriver Historie","Herodotos ca 484 – ca 425 f.Kr., skriver Historia","Herodotos ca 484 – ca 425 f.Kr., skriver Historierna","Herodotos, ca 484–ca 425 f.Kr., författar verket ”Historierna”",False
+Aristotle,Aristoteles 384 – 322 f.v.t.,Aristotle 384 – 322 B.C.E.,"The First Teacher, The Philosopher",text,False, , , ,Aristoteles 384 – 322 f.Kr,Aristoteles 384 – 322 f.Kr.,Aristoteles 384 – 322 f.Kr.,Aristoteles 384 – 322 f.Kr.,Aristoteles 384–322 f.Kr.,False
+Ptolemy,Ptolemaios ca 100 – ca 170 v.t.,Ptolemy c. 100 – c. 170 C.E., ,text,False, , , ,Ptolemaios c 100 – c. 170 C.E.,Ptolemaios ca 100 – ca 170 e.Kr.,Ptolemaios ca 100 – ca 170 e.Kr.,Ptolemaios ca 100 – ca 170 v.t.,"Ptolemaios, ca 100 – ca 170 e.Kr.",False
+Pythagoras,Pythagoras ca 570 – ca 495 f.v.t.,Pythagoras c. 570 – c. 495 B.C.E., ,text,False, , , ,Pythagoras c. 570 – c. 495 f.Kr,Pythagoras ca 570 – ca 495 f.Kr.,Pythagoras ca 570 – ca 495 f.Kr.,Pythagoras ca 570 – ca 495 f.Kr.,Pythagoras ca 570 – ca 495 f.Kr.,False
+Plato,Platon ca 427 – ca 348 f.v.t.,Plato c. 427 – c. 348 B.C.E., ,text,False, , , ,Platon c. 427 – c. 348 f.Kr,Platon ca 427 – ca 348 f.Kr.,Platon ca 427 – ca 348 f.Kr.,Platon ca 427 – ca 348 f.Kr.,Platon ca 427 – ca 348 f.Kr.,False
+Socrates,Sokrates ca 470 – ca 399 f.v.t.,Socrates c. 470 – c. 399 B.C.E., ,text,False, , , ,Sokrates c. 470 – c. 399 f.Kr,Sokrates ca 470 – ca 399 f.Kr.,Sokrates ca 470 – ca 399 f.Kr.,Sokrates ca 470 – ca 399 f.Kr.,Sokrates ca 470 – ca 399 f.Kr.,False
+Josephus,Josefus ca 37 – ca 100 v.t.,Josephus c. 37 – c. 100 C.E., ,text,False, , , ,Josefus c. 37 – c. 100 C.E.,Josefus ca 37 – ca 100 e.Kr.,Josefus ca 37 – ca 100 e.Kr.,Josefus ca 37 – ca 100 v.t.,"Josephus, ca 37 – ca 100 e.Kr.",False
+Cicero,Cicero 106–43 f.v.t.,Cicero 106–43 BC,"influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",text,False, , , ,Cicero 106–43 f.Kr,Cicero 106–43 f.Kr.,Cicero 106–43 f.Kr.,Cicero 106–43 f.Kr.,Cicero 106–43 f.Kr.,False
+lachish_letters,Lakisbreven ca 590 f.v.t.,Lachish letters c. 590 B.C.E., ,text,False, , , ,Lachish bokstäver c. 590 f.Kr.,Lakisbreven ca 590 f.Kr.,Lakishbreven ca 590 f.Kr.,Lakisbreven ca 590 f.v.t.,"Breven från Lakis, ca 590 f.Kr.",False
+lachish_reliefs,Lakisrelieferna ca 681 f.v.t.,Lachish reliefs c. 681 B.C.E., ,text,False, , , ,Lachish-reliefer c. 681 f.Kr.,Lakisrelief ca 681 f.Kr.,Lakishrelieferna ca 681 f.Kr.,Lakisrelieferna ca 681 f.v.t.,"Reliefer från Lakis, ca 681 f.v.t.",False
+mesha_stele,Meshas sten (moabitstenen) ca 840 f.v.t.,Mesha Stele (Moabite stone) c. 840 B.C.E.,w25/12 study article 50 paragraph 6,text,False, , , ,Mesha Stele (moabitisk sten) ca. 840 f.Kr.,Mesastelen (moabitiska stenen) ca 840 f.Kr.,Meshas sten (moabitstenen) ca 840 f.Kr.,Mesastelen (Moabitiska stenen) ca 840 f.v.t.,Mesha-stelen (den moabitiska stenen) ca 840 f.v.t.,False
+gilgamesh,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵, ,text,False, , , ,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesj och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,Gilgamesh och Aga 𒇽𒆥𒄄𒀀𒀝𒂵,False
+epic_gilgamesh,Gilgamesheposet (Sîn-lēqi-unninni),Epic of Gilgamesh (Sîn-lēqi-unninni), ,text,False, , , ,Gilgamesh-epos (Sîn-lēqi-unninni),Gilgamesj-eposet (Sîn-lēqi-unninni),Gilgamesheposet (Sîn-lēqi-unninni),Gilgamesh-eposet (Sîn-lēqi-unninni),Gilgamesh-eposet (Sîn-lēqi-unninni),False
+gregorian,Gregorianska kalendern 1582,Gregorian calendar 1582, ,text,False, , , ,gregorianska kalendern 1582,Gregorianska kalendern 1582,Gregorianska kalendern 1582,Gregorianska kalendern 1582,Den gregorianska kalendern 1582,False
+shang-dynasty,ca 1600–1046 f.v.t.,c. 1600-1046 B.C.E., ,text,False, , , ,c. 1600-1046 f.Kr,ca 1600-1046 f.Kr.,ca 1600–1046 f.Kr.,ca 1600–1046 f.Kr.,ca 1600–1046 f.Kr.,False
+western-zhou,ca 1046–771 f.v.t.,c. 1046-771 B.C.E., ,text,False, , , ,c. 1046-771 f.Kr,ca 1046-771 f.Kr.,ca 1046–771 f.Kr.,ca 1046–771 f.Kr.,ca 1046–771 f.Kr.,False
+qin-dynasty,Qin 221–207 f.v.t.,Qin 221-207 B.C.E., ,text,False, , , ,Qin 221-207 f.Kr,Qin 221-207 f.Kr.,Qin 221–207 f.Kr.,Qin 221–207 f.Kr.,Qin 221–207 f.Kr.,False
+western-han,207 f.v.t. – 9 v.t.,207 BC – 9 CE, ,text,False, , , , ,207 f.Kr. – 9 e.Kr.,207 f.Kr. – 9 e.Kr.,207 f.Kr. – 9 v.t.,207 f.Kr. – 9 e.Kr.,False
+three-kingdoms,De tre kungadömena 220–280 v.t.,Three kingdoms 220-280 C.E., ,text,False, , , ,Tre riken 220-280 e.Kr,Tre kungadömen 220-280 e.Kr.,De tre kungadömena 220–280 v.t.,Tre kungadömen 220–280 v.t.,De tre riken 220–280 e.Kr.,False
+sixteen-kingdoms,De sexton kungadömena 304–439 v.t.,Sixteen kingdoms 304-439 C.E., ,text,False, , , ,Sexton riken 304-439 e.Kr,De sexton kungadömena 304-439 e.Kr.,De sexton kungadömena 304–439 v.t.,Sexton kungadömen 304–439 v.t.,De sexton kungarikena 304–439 e.Kr.,False
+tang-dynasty2,"618–690, 705–907","618-690, 705-907", ,text,False, , , , , ,"618–690, 705–907","618–690, 705–907","618–690, 705–907",False
+wu-zhou,690–705 Wu Zhou,690-705 Wu Zhou, ,text,False, , , , , ,690–705 Wu Zhou,690–705 Wu Zhou,690–705 Wu Zhou,False
 tang-dynasty1_c,Tang,Tang, ,text,False, , , , , ,Tang,Tang, ,False
-gonghe,Gonghe Regency 841-828 BC,Gonghe Regency 841-828 B.C.E., ,text,False, , , ,Gonghe Regency 841-828 f.Kr,Gonghe-regenten 841-828 f.Kr.,Gonghe-regentskapet 841–828 f.v.t.,Gonghe-regentskapet 841–828 f.Kr.,Gonghe-distriktet 841–828 f.Kr.,False
-Ashoka,Ashoka (c. 304-232 BC) promotes Buddhism,Ashoka (c. 304-232 B.C.E.) promotes Buddhism, ,text,False, , , ,Ashoka (ca 304-232 f.Kr.) främjar buddhismen,Ashoka (ca 304-232 f.Kr.) främjar buddhismen,Ashoka (ca 304–232 f.v.t.) främjar buddhismen,Ashoka (ca 304–232 f.Kr.) sprider buddhismen,Ashoka (ca 304–232 f.Kr.) främjar buddhismen,False
-siloam-tunnel,Hezekiah extends Siloam tunnel,Hezekiah extends Siloam tunnel,c. 742-732 BC,text,False, , , ,Hiskia förlänger Siloam-tunneln,Hiskija förlänger Siloamtunneln,Hiskia förlänger Siloamdammen,Hiskia anlägger Siloa-tunneln,Hiskia förlänger Siloam-tunneln,False
-Angloamerica2,"Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43","The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43", ,text,False, , , ,"Anglo-amerikansk symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41-43","Anglo-amerikansk symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41-43","Anglosaxisk-amerikanska världsväldet symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43","Det angloamerikanska riket symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43","Det angloamerikanska imperiet symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43",False
-Manetho,Manetho writes Aegyptiaca,Manetho writes Aegyptiaca, ,text,False, , , ,Manetho skriver Aegyptiaca,Manetho skriver Aegyptiaca,Manetho skriver Aegyptiaca,Manetho skriver Aegyptiaca,Manetho skriver *Aegyptiaca*,False
-destruction_babylon,"Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)","Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",beginning of great tribulation (GT),text,False, , , ,"Förstörelse av Babylon den stora (Uppenbarelseboken 17:3, 15-18; 18:9, 10)","Förstörelsen av Babylon den store (Uppenbarelseboken 17:3, 15-18; 18:9, 10)","Det stora Babylon tillintetgörs (Uppenbarelseboken 17:3, 15–18; 18:9, 10)","Förstörelsen av det stora Babylon (Uppenbarelseboken 17:3, 15–18; 18:9, 10)","Förstörelsen av det stora Babylon (Uppenbarelseboken 17:3, 15–18; 18:9, 10)",False
-peace_security,"“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","one possibility, see Questions from Readers",text,False, , , ,"""Fred och säkerhet!"" (1 Tessalonikerbrevet 5:3, detta är en möjlighet, QfR 26/2, 25/11)","""Fred och säkerhet!"" (1 Thessalonikerbrevet 5:3, detta är en möjlighet, Vakttornet 26/2, 25/11)","”Fred och säkerhet!” (1 Thessalonikerbrevet 5:3, detta är en möjlighet, QfR 26/2, 25/11)","""Fred och säkerhet!"" (1 Tessalonikerna 5:3, detta är en möjlighet, Frågor från läsare 26/2, 25/11)","”Fred och säkerhet!” (1 Tessalonikerbrevet 5:3, detta är en möjlighet, QfR 26/2, 25/11)",False
-gog_of_magog,"Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)","Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",end of GT,text,False, , , ,"Attack av Gog av Magog (Hesekiel 38:1, 2, 9-12, 18-23)","Anfall av Gog från Magog (Hesekiel 38:1, 2, 9-12, 18-23)","Gog av Magogs angrepp (Hesekiel 38:1, 2, 9–12, 18–23)","Gogs angrepp från Magog (Hesekiel 38:1, 2, 9–12, 18–23)","Gog från Magogs angrepp (Hesekiel 38:1, 2, 9–12, 18–23)",False
-sheep_goat,"Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)","Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",end of GT,text,False, , , ,Jordens invånare döms och skiljer får och getter åt (Matt 25:31-33),"Jordens invånare döms, med att skilja får och getter (Matteus 25:31-33)","Jordens invånare döms, fåren skiljs från getterna (Matteusevangeliet 25:31–33)","Jordens invånare döms, fårens och geternas åtskiljande (Matteus 25:31–33)","Jordens invånare döms, och de goda skiljs från de onda (Matteus 25:31–33)",False
-anointed,Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),end of GT,text,False, , , ,Insamling av Rikets härskare (Matteus 24:31; 1 Kor 15:50–53; 1 Tessalonikerna 4:15–17),Samling av Kungarikets härskare (Matteus 24:31; 1 Korinthierbrevet 15:50-53; 1 Thessalonikerbrevet 4:15-17),Insamlandet av de övriga kungadömets arvingar (Matteusevangeliet 24:31; 1 Korinthierbrevet 15:50–53; 1 Thessalonikerbrevet 4:15–17),Insamling av rikets härskare (Matteus 24:31; 1 Korinthierna 15:50–53; 1 Tessalonikerna 4:15–17),Sammanträde för rikets härskare (Matteus 24:31; 1 Korinthierbrevet 15:50–53; 1 Tessalonikerbrevet 4:15–17),False
-armageddon,"Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)","Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",end of system of things,text,False, , , ,"Slaget vid Harmagedon (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrus 3:12)","Harmagedonslaget (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrusbrevet 3:12)","Harmageddonkriget (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrusbrevet 3:12)","Slaget vid Harmagedon (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrus 3:12)","Slaget vid Harmagedon (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrusbrevet 3:12)",False
-millennium,"God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)","God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)", ,text,False, , , ,"Guds kungarike börjar sin 1000-åriga regeringstid (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds kungarike inleder sitt 1000-åriga herravälde (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds kungarike inleder sitt 1000-åriga styre (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds rike inleder sin 1 000-åriga regering (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds rike inleder sin 1 000-åriga regeringstid (Uppenbarelseboken 5:9, 10; 20:4, 6)",False
-great_crowd,"A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)","A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)", ,text,False, , , ,"En stor skara överlever Harmagedon (Uppenbarelseboken 7:9, 14; Psalm 37:9-11)","En stor skara överlever Harmageddon (Uppenbarelseboken 7:9, 14; Psalm 37:9-11)","En stor skara överlever Harmageddon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)","En stor skara överlever Harmagedon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)","En stor skara överlever Harmagedon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)",False
-world_population,World population in billions in the last 2000 years,World population in billions in the last 2000 years, ,text,False, , , ,Världens befolkning i miljarder under de senaste 2000 åren,Världens befolkning i miljarder under de senaste 2000 åren,Världsbefolkningen i miljarder under de senaste 2000 åren,Världsbefolkning i miljarder under de senaste 2 000 åren,Världens befolkning i miljarder under de senaste 2000 åren,False
-khmer_empire_c,Khmer Empire - Angkor period,Khmer Empire - Angkor period, ,text,False, , , ,Khmerriket - Angkor-perioden,Khmerriket – Angkorperioden,Khmerriket – Angkorperioden,Khmerriket – Angkorperioden,Khmerriket – Angkor-perioden,False
-holy_roman_empire_c,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512, ,text,False, , , ,Heliga romerska riket - känt som heliga romerska riket av den tyska nationen efter 1512,Heliga romerska riket – känt som Heliga romerska riket av den tyska nationen efter 1512,Heliga romerska riket – känt som Heliga romerska riket av tysk nation efter 1512,Det heliga romerska riket – känt som Det heliga romerska riket av den tyska nationen efter 1512,Det heliga romerska riket – känt som Det heliga romerska riket av den tyska nationen efter 1512,False
-mongol_empire,Mongol Empire 1206 – 1294,Mongol Empire 1206 – 1294, ,text,False, , , ,Mongoliska riket 1206-1294,Mongolväldet 1206 – 1294,Mongolväldet 1206–1294,Mongoliska riket 1206 – 1294,Mongolväldet 1206–1294,False
-maya_classic_c,Maya civilization – Classic period,Maya civilization – Classic period, ,text,False, , , ,Maya civilisation – Klassisk period,Mayacivilisationen – klassisk period,Mayacivilisationen – klassisk period,Mayakulturen – Klassisk period,Maya-civilisationen – Den klassiska perioden,False
-maya_postclassic_c,Maya civilization – Postclassic period,Maya civilization – Postclassic period, ,text,False, , , ,Maya-civilisationen – postklassisk period,Mayacivilisationen – postklassisk period,Mayacivilisationen – postklassisk period,Mayakulturen – Postklassisk period,Maya-civilisationen – den postklassiska perioden,False
-Teotihuacan,"Largest city in the Americas, pyramids build c. 200 C.E.","Largest city in the Americas, pyramids built c. 200 C.E.", ,text,False, , , ,"Största staden i Amerika, pyramider bygger ca. 200 C.E.","Största staden i Amerika, pyramider byggda ca 200 e.Kr.","Största staden i Amerika, pyramider byggda ca 200 v.t.","Största stad i Amerika, pyramider byggda ca 200 v.t.","Amerikas största stad, med pyramider uppförda omkring år 200 e.Kr.",False
-Dionysius_Exiguus,"Dionysius Exiguus, inventor of Anno Domini","Dionysius Exiguus, inventor of Anno Domini", ,text,False, , , ,"Dionysius Exiguus, uppfinnare av Anno Domini","Dionysius Exiguus, uppfinnare av Anno Domini","Dionysius Exiguus, uppfinnare av Anno Domini","Dionysius Exiguus, uppfinnaren av Anno Domini","Dionysius Exiguus, upphovsmannen till årtalsräkningen ”Anno Domini”",False
-Umayyad_c,Umayyad,Umayyad, ,text,False, , , , ,Umayyader,Umayyaddynastin,Umayyaderna, ,False
-ur3,Ur III Dynasty 𒋀𒀕𒆠,Ur III Dynasty 𒋀𒀕𒆠, ,text,False, , , ,Ur III-dynastin 𒋀𒀕𒆠,Ur III-dynastin 𒋀𒀕𒆠,Tredje dynastin i Ur 𒋀𒀕𒆠,Ur III-dynastin 𒋀𒀕𒆠,Ur III-dynastin 𒋀𒀕𒆠,False
+gonghe,Gonghe-regentskapet 841–828 f.v.t.,Gonghe Regency 841-828 B.C.E., ,text,False, , , ,Gonghe Regency 841-828 f.Kr,Gonghe-regenten 841-828 f.Kr.,Gonghe-regentskapet 841–828 f.v.t.,Gonghe-regentskapet 841–828 f.Kr.,Gonghe-distriktet 841–828 f.Kr.,False
+Ashoka,Ashoka (ca 304–232 f.v.t.) främjar buddhismen,Ashoka (c. 304-232 B.C.E.) promotes Buddhism, ,text,False, , , ,Ashoka (ca 304-232 f.Kr.) främjar buddhismen,Ashoka (ca 304-232 f.Kr.) främjar buddhismen,Ashoka (ca 304–232 f.v.t.) främjar buddhismen,Ashoka (ca 304–232 f.Kr.) sprider buddhismen,Ashoka (ca 304–232 f.Kr.) främjar buddhismen,False
+siloam-tunnel,Hiskia förlänger Siloamtunneln,Hezekiah extends Siloam tunnel,c. 742-732 BC,text,False, , , ,Hiskia förlänger Siloam-tunneln,Hiskija förlänger Siloamtunneln,Hiskia förlänger Siloamdammen,Hiskia anlägger Siloa-tunneln,Hiskia förlänger Siloam-tunneln,False
+Angloamerica2,"Det anglo-amerikanska världsväldet symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43","The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43", ,text,False, , , ,"Anglo-amerikansk symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41-43","Anglo-amerikansk symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41-43","Anglosaxisk-amerikanska världsväldet symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43","Det angloamerikanska riket symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43","Det angloamerikanska imperiet symboliseras av fötterna av järn blandat med lera i profetian i Daniel 2:33, 41–43",False
+Manetho,Manetho skriver Aegyptiaca,Manetho writes Aegyptiaca, ,text,False, , , ,Manetho skriver Aegyptiaca,Manetho skriver Aegyptiaca,Manetho skriver Aegyptiaca,Manetho skriver Aegyptiaca,Manetho skriver *Aegyptiaca*,False
+destruction_babylon,"Det stora Babylon tillintetgörs (Uppenbarelseboken 17:3, 15–18; 18:9, 10)","Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",beginning of great tribulation (GT),text,False, , , ,"Förstörelse av Babylon den stora (Uppenbarelseboken 17:3, 15-18; 18:9, 10)","Förstörelsen av Babylon den store (Uppenbarelseboken 17:3, 15-18; 18:9, 10)","Det stora Babylon tillintetgörs (Uppenbarelseboken 17:3, 15–18; 18:9, 10)","Förstörelsen av det stora Babylon (Uppenbarelseboken 17:3, 15–18; 18:9, 10)","Förstörelsen av det stora Babylon (Uppenbarelseboken 17:3, 15–18; 18:9, 10)",False
+peace_security,"”Fred och säkerhet!” (1 Thessalonikerna 5:3, detta är en möjlighet, QfR 26/2, 25/11)","“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)","one possibility, see Questions from Readers",text,False, , , ,"""Fred och säkerhet!"" (1 Tessalonikerbrevet 5:3, detta är en möjlighet, QfR 26/2, 25/11)","""Fred och säkerhet!"" (1 Thessalonikerbrevet 5:3, detta är en möjlighet, Vakttornet 26/2, 25/11)","”Fred och säkerhet!” (1 Thessalonikerbrevet 5:3, detta är en möjlighet, QfR 26/2, 25/11)","""Fred och säkerhet!"" (1 Tessalonikerna 5:3, detta är en möjlighet, Frågor från läsare 26/2, 25/11)","”Fred och säkerhet!” (1 Tessalonikerbrevet 5:3, detta är en möjlighet, QfR 26/2, 25/11)",False
+gog_of_magog,"Gog i Magogs angrepp (Hesekiel 38:1, 2, 9–12, 18–23)","Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",end of GT,text,False, , , ,"Attack av Gog av Magog (Hesekiel 38:1, 2, 9-12, 18-23)","Anfall av Gog från Magog (Hesekiel 38:1, 2, 9-12, 18-23)","Gog av Magogs angrepp (Hesekiel 38:1, 2, 9–12, 18–23)","Gogs angrepp från Magog (Hesekiel 38:1, 2, 9–12, 18–23)","Gog från Magogs angrepp (Hesekiel 38:1, 2, 9–12, 18–23)",False
+sheep_goat,"Jordens invånare döms, fåren skiljs från getterna (Matteus 25:31–33)","Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",end of GT,text,False, , , ,Jordens invånare döms och skiljer får och getter åt (Matt 25:31-33),"Jordens invånare döms, med att skilja får och getter (Matteus 25:31-33)","Jordens invånare döms, fåren skiljs från getterna (Matteusevangeliet 25:31–33)","Jordens invånare döms, fårens och geternas åtskiljande (Matteus 25:31–33)","Jordens invånare döms, och de goda skiljs från de onda (Matteus 25:31–33)",False
+anointed,Insamlandet av rikets härskare (Matteus 24:31; 1 Korinthierna 15:50–53; 1 Thessalonikerna 4:15–17),Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17),end of GT,text,False, , , ,Insamling av Rikets härskare (Matteus 24:31; 1 Kor 15:50–53; 1 Tessalonikerna 4:15–17),Samling av Kungarikets härskare (Matteus 24:31; 1 Korinthierbrevet 15:50-53; 1 Thessalonikerbrevet 4:15-17),Insamlandet av de övriga kungadömets arvingar (Matteusevangeliet 24:31; 1 Korinthierbrevet 15:50–53; 1 Thessalonikerbrevet 4:15–17),Insamling av rikets härskare (Matteus 24:31; 1 Korinthierna 15:50–53; 1 Tessalonikerna 4:15–17),Sammanträde för rikets härskare (Matteus 24:31; 1 Korinthierbrevet 15:50–53; 1 Tessalonikerbrevet 4:15–17),False
+armageddon,"Harmageddonkriget (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrus 3:12)","Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",end of system of things,text,False, , , ,"Slaget vid Harmagedon (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrus 3:12)","Harmagedonslaget (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrusbrevet 3:12)","Harmageddonkriget (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrusbrevet 3:12)","Slaget vid Harmagedon (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrus 3:12)","Slaget vid Harmagedon (Uppenbarelseboken 16:14, 16; Jesaja 13:9; 2 Petrusbrevet 3:12)",False
+millennium,"Guds rike inleder sitt 1 000-åriga styre (Uppenbarelseboken 5:9, 10; 20:4, 6)","God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)", ,text,False, , , ,"Guds kungarike börjar sin 1000-åriga regeringstid (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds kungarike inleder sitt 1000-åriga herravälde (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds kungarike inleder sitt 1000-åriga styre (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds rike inleder sin 1 000-åriga regering (Uppenbarelseboken 5:9, 10; 20:4, 6)","Guds rike inleder sin 1 000-åriga regeringstid (Uppenbarelseboken 5:9, 10; 20:4, 6)",False
+great_crowd,"En stor skara överlever Harmageddon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)","A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)", ,text,False, , , ,"En stor skara överlever Harmagedon (Uppenbarelseboken 7:9, 14; Psalm 37:9-11)","En stor skara överlever Harmageddon (Uppenbarelseboken 7:9, 14; Psalm 37:9-11)","En stor skara överlever Harmageddon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)","En stor skara överlever Harmagedon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)","En stor skara överlever Harmagedon (Uppenbarelseboken 7:9, 14; Psaltaren 37:9–11)",False
+world_population,Världsbefolkningen i miljarder under de senaste 2 000 åren,World population in billions in the last 2000 years, ,text,False, , , ,Världens befolkning i miljarder under de senaste 2000 åren,Världens befolkning i miljarder under de senaste 2000 åren,Världsbefolkningen i miljarder under de senaste 2000 åren,Världsbefolkning i miljarder under de senaste 2 000 åren,Världens befolkning i miljarder under de senaste 2000 åren,False
+khmer_empire_c,Khmerriket – Angkorperioden,Khmer Empire - Angkor period, ,text,False, , , ,Khmerriket - Angkor-perioden,Khmerriket – Angkorperioden,Khmerriket – Angkorperioden,Khmerriket – Angkorperioden,Khmerriket – Angkor-perioden,False
+holy_roman_empire_c,Heliga romerska riket – känt som Heliga romerska riket av tysk nation efter 1512,Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512, ,text,False, , , ,Heliga romerska riket - känt som heliga romerska riket av den tyska nationen efter 1512,Heliga romerska riket – känt som Heliga romerska riket av den tyska nationen efter 1512,Heliga romerska riket – känt som Heliga romerska riket av tysk nation efter 1512,Det heliga romerska riket – känt som Det heliga romerska riket av den tyska nationen efter 1512,Det heliga romerska riket – känt som Det heliga romerska riket av den tyska nationen efter 1512,False
+mongol_empire,Mongolväldet 1206–1294,Mongol Empire 1206 – 1294, ,text,False, , , ,Mongoliska riket 1206-1294,Mongolväldet 1206 – 1294,Mongolväldet 1206–1294,Mongoliska riket 1206 – 1294,Mongolväldet 1206–1294,False
+maya_classic_c,Mayacivilisationen – klassisk period,Maya civilization – Classic period, ,text,False, , , ,Maya civilisation – Klassisk period,Mayacivilisationen – klassisk period,Mayacivilisationen – klassisk period,Mayakulturen – Klassisk period,Maya-civilisationen – Den klassiska perioden,False
+maya_postclassic_c,Mayacivilisationen – postklassisk period,Maya civilization – Postclassic period, ,text,False, , , ,Maya-civilisationen – postklassisk period,Mayacivilisationen – postklassisk period,Mayacivilisationen – postklassisk period,Mayakulturen – Postklassisk period,Maya-civilisationen – den postklassiska perioden,False
+Teotihuacan,"Största staden i Amerika, pyramider byggda ca 200 v.t.","Largest city in the Americas, pyramids built c. 200 C.E.", ,text,False, , , ,"Största staden i Amerika, pyramider bygger ca. 200 C.E.","Största staden i Amerika, pyramider byggda ca 200 e.Kr.","Största staden i Amerika, pyramider byggda ca 200 v.t.","Största stad i Amerika, pyramider byggda ca 200 v.t.","Amerikas största stad, med pyramider uppförda omkring år 200 e.Kr.",False
+Dionysius_Exiguus,"Dionysius Exiguus, upphovsman till Anno Domini","Dionysius Exiguus, inventor of Anno Domini", ,text,False, , , ,"Dionysius Exiguus, uppfinnare av Anno Domini","Dionysius Exiguus, uppfinnare av Anno Domini","Dionysius Exiguus, uppfinnare av Anno Domini","Dionysius Exiguus, uppfinnaren av Anno Domini","Dionysius Exiguus, upphovsmannen till årtalsräkningen ”Anno Domini”",False
+Umayyad_c,Umayyaddynastin,Umayyad, ,text,False, , , , ,Umayyader,Umayyaddynastin,Umayyaderna, ,False
+ur3,Tredje dynastin i Ur 𒋀𒀕𒆠,Ur III Dynasty 𒋀𒀕𒆠, ,text,False, , , ,Ur III-dynastin 𒋀𒀕𒆠,Ur III-dynastin 𒋀𒀕𒆠,Tredje dynastin i Ur 𒋀𒀕𒆠,Ur III-dynastin 𒋀𒀕𒆠,Ur III-dynastin 𒋀𒀕𒆠,False
 hammurabi,Hammurabi 𒄩𒄠𒈬𒊏𒁉,Hammurabi 𒄩𒄠𒈬𒊏𒁉, ,text,False, , , , , ,Hammurabi 𒄩𒄠𒈬𒊏𒁉,Hammurabi 𒄩𒄠𒈬𒊏𒁉, ,False
-Al-Khwarizmi,al-Khwarizmi writes Al-Jabr (Algebra),al-Khwarizmi writes Al-Jabr (Algebra), ,text,False, , , ,al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),False
-al-azhar,Al-Azhar University is established in Cairo,Al-Azhar University established in Cairo, ,text,False, , , ,Al-Azhar University är etablerat i Kairo,Al-Azhar-universitetet grundas i Kairo,Al-Azharuniversitetet grundas i Kairo,Al-Azhar-universitetet grundas i Kairo,Al-Azhar-universitetet grundades i Kairo,False
-Ibn-Sina,Ibn Sina or Avicenna,Ibn Sina or Avicenna, ,text,False, , , ,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,False
-life-expectancy,Life expectancy 75 years,Life expectancy 75 years, ,text,False, , , ,Förväntad livslängd 75 år,Livslängd 75 år,Medellivslängd 75 år,Medellivslängd 75 år,Förväntad livslängd: 75 år,False
-430years_c,"430 years: Exodus 12:41, Galatians 3:17","430 years: Exodus 12:41, Galatians 3:17",2024-12-24,text,False, , , ,"430 år: 2 Mosebok 12:41, Galaterbrevet 3:17","430 år: Andra Moseboken 12:41, Galaterna 3:17","430 år: 2 Moseboken 12:41, Galaterbrevet 3:17","430 år: 2 Mosebok 12:41, Galaterbrevet 3:17","430 år: 2 Mosebok 12:41, Galaterbrevet 3:17",False
-maya_calendar,"Calculated beginning of Maya calendar August 11, 3114 B.C.E.","Calculated beginning of Maya calendar August 11, 3114 B.C.E.",2024-12-25,text,False, , , ,Beräknad början av Maya-kalendern 11 augusti 3114 f.Kr.,Beräknad början av mayakalendern 11 augusti 3114 f.Kr.,Beräknad början på mayakalendern 11 augusti 3114 f.v.t.,Beräknad början av Mayakalendern den 11 augusti 3114 f.v.t.,Den beräknade början av mayakalendern inföll den 11 augusti 3114 f.v.t.,False
-xia-dynasty2,c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period,c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period,2025-01-02,text,False, , , ,c. 2070 – c. 1600 f.Kr.; Era anspelades först under den västra Zhou-perioden,ca 2070 – ca 1600 f.Kr; eran omnämns först under Västra Zhou-perioden,Ca 2070 – ca 1600 f.v.t.; eran omnämndes först under den västra Zhoudynastin,ca 2070 – ca 1600 f.Kr.; Epoken omtalas första gången under Västra Zhou-perioden,ca 2070 – ca 1600 f.Kr.; tidsperiod som först omnämns under den västra Zhou-perioden,False
-xia-dynasty2_c,Xia dynasty in China,Xia dynasty in China, ,text,False, , , ,Xia-dynastin i Kina,Xia-dynastin i Kina,Xiadynastin i Kina,Xiadynastin i Kina,Xia-dynastin i Kina,False
-tres_zapotes,"September 3rd, 32 B.C.E.","September 3rd, 32 B.C.E.",2024-12-31,text,False, , , ,"3 september, 32 f.Kr.",3 september 32 f.Kr.,3 september 32 f.v.t.,Den 3 september 32 f.v.t.,3 september 32 f.Kr.,False
-joseph_jacob_reunited,Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),2025-01-01,text,False, , , ,Josef och Jakob återförenades i Egypten – 1728 f.Kr. (1 Mos 45:11; 47:9),Josef och Jakob återförenade i Egypten – 1728 f.Kr. (1 Mos 45:11; 47:9),Josef och Jakob återförenas i Egypten – 1728 f.v.t. (1 Moseboken 45:11; 47:9),Josef och Jakob återförenas i Egypten – 1728 f.v.t. (1 Mosebok 45:11; 47:9),Josef och Jakob återförenades i Egypten – 1728 f.v.t. (1 Mos 45:11; 47:9),False
-king_south_light_c,King of the South from Daniel 11,King of the South from Daniel 11,2025-02-05,text,False, , , ,King of the South från Daniel 11,Kungen av söder i Daniel 11,Söderns kung från Daniel 11,Sydkungen från Daniel 11,Kungen i söder från Daniel 11,False
-king_north_light_c,King of the North from Daniel 11,King of the North from Daniel 11,2025-02-05,text,False, , , ,Nordens kung från Daniel 11,Kungen av norr i Daniel 11,Nordens kung enligt Daniel 11,Nordkungen från Daniel 11,Kungen i norr från Daniel 11,False
-daniel2_iron_c,Iron legs from Daniel 2,Iron legs from Daniel 2,2025-02-05,text,False, , , ,Järnben från Daniel 2,Järnbenen i Daniel 2,Ben av järn enligt Daniel 2,Järnben från Daniel 2,Järnben från Daniel 2,False
-argenteus,Codex Argenteus c. 505,Codex Argenteus c. 505,written copy of Wulfila Bible,text,False, , , , ,Codex Argenteus ca 505,Codex Argenteus ca 505,Codex Argenteus ca 505,"Codex Argenteus, ca 505",False
+Al-Khwarizmi,al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi writes Al-Jabr (Algebra), ,text,False, , , ,al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),al-Khwarizmi skriver Al-Jabr (Algebra),False
+al-azhar,Al-Azharuniversitetet grundas i Kairo,Al-Azhar University established in Cairo, ,text,False, , , ,Al-Azhar University är etablerat i Kairo,Al-Azhar-universitetet grundas i Kairo,Al-Azharuniversitetet grundas i Kairo,Al-Azhar-universitetet grundas i Kairo,Al-Azhar-universitetet grundades i Kairo,False
+Ibn-Sina,Ibn Sina eller Avicenna,Ibn Sina or Avicenna, ,text,False, , , ,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,Ibn Sina eller Avicenna,False
+life-expectancy,Medellivslängd 75 år,Life expectancy 75 years, ,text,False, , , ,Förväntad livslängd 75 år,Livslängd 75 år,Medellivslängd 75 år,Medellivslängd 75 år,Förväntad livslängd: 75 år,False
+430years_c,"430 år: 2 Moseboken 12:41, Galaterna 3:17","430 years: Exodus 12:41, Galatians 3:17",2024-12-24,text,False, , , ,"430 år: 2 Mosebok 12:41, Galaterbrevet 3:17","430 år: Andra Moseboken 12:41, Galaterna 3:17","430 år: 2 Moseboken 12:41, Galaterbrevet 3:17","430 år: 2 Mosebok 12:41, Galaterbrevet 3:17","430 år: 2 Mosebok 12:41, Galaterbrevet 3:17",False
+maya_calendar,Beräknad början på mayakalendern 11 augusti 3114 f.v.t.,"Calculated beginning of Maya calendar August 11, 3114 B.C.E.",2024-12-25,text,False, , , ,Beräknad början av Maya-kalendern 11 augusti 3114 f.Kr.,Beräknad början av mayakalendern 11 augusti 3114 f.Kr.,Beräknad början på mayakalendern 11 augusti 3114 f.v.t.,Beräknad början av Mayakalendern den 11 augusti 3114 f.v.t.,Den beräknade början av mayakalendern inföll den 11 augusti 3114 f.v.t.,False
+xia-dynasty2,ca 2070 – ca 1600 f.v.t.; eran omnämndes först under den västra Zhoudynastin,c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period,2025-01-02,text,False, , , ,c. 2070 – c. 1600 f.Kr.; Era anspelades först under den västra Zhou-perioden,ca 2070 – ca 1600 f.Kr; eran omnämns först under Västra Zhou-perioden,Ca 2070 – ca 1600 f.v.t.; eran omnämndes först under den västra Zhoudynastin,ca 2070 – ca 1600 f.Kr.; Epoken omtalas första gången under Västra Zhou-perioden,ca 2070 – ca 1600 f.Kr.; tidsperiod som först omnämns under den västra Zhou-perioden,False
+xia-dynasty2_c,Xiadynastin i Kina,Xia dynasty in China, ,text,False, , , ,Xia-dynastin i Kina,Xia-dynastin i Kina,Xiadynastin i Kina,Xiadynastin i Kina,Xia-dynastin i Kina,False
+tres_zapotes,3 september 32 f.v.t.,"September 3rd, 32 B.C.E.",2024-12-31,text,False, , , ,"3 september, 32 f.Kr.",3 september 32 f.Kr.,3 september 32 f.v.t.,Den 3 september 32 f.v.t.,3 september 32 f.Kr.,False
+joseph_jacob_reunited,Josef och Jakob återförenas i Egypten – 1728 f.v.t. (1 Moseboken 45:11; 47:9),Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9),2025-01-01,text,False, , , ,Josef och Jakob återförenades i Egypten – 1728 f.Kr. (1 Mos 45:11; 47:9),Josef och Jakob återförenade i Egypten – 1728 f.Kr. (1 Mos 45:11; 47:9),Josef och Jakob återförenas i Egypten – 1728 f.v.t. (1 Moseboken 45:11; 47:9),Josef och Jakob återförenas i Egypten – 1728 f.v.t. (1 Mosebok 45:11; 47:9),Josef och Jakob återförenades i Egypten – 1728 f.v.t. (1 Mos 45:11; 47:9),False
+king_south_light_c,Söderns kung från Daniel 11,King of the South from Daniel 11,2025-02-05,text,False, , , ,King of the South från Daniel 11,Kungen av söder i Daniel 11,Söderns kung från Daniel 11,Sydkungen från Daniel 11,Kungen i söder från Daniel 11,False
+king_north_light_c,Nordens kung enligt Daniel 11,King of the North from Daniel 11,2025-02-05,text,False, , , ,Nordens kung från Daniel 11,Kungen av norr i Daniel 11,Nordens kung enligt Daniel 11,Nordkungen från Daniel 11,Kungen i norr från Daniel 11,False
+daniel2_iron_c,Ben av järn enligt Daniel 2,Iron legs from Daniel 2,2025-02-05,text,False, , , ,Järnben från Daniel 2,Järnbenen i Daniel 2,Ben av järn enligt Daniel 2,Järnben från Daniel 2,Järnben från Daniel 2,False
+argenteus,Codex Argenteus ca 505,Codex Argenteus c. 505,written copy of Wulfila Bible,text,False, , , , ,Codex Argenteus ca 505,Codex Argenteus ca 505,Codex Argenteus ca 505,"Codex Argenteus, ca 505",False
 nguyen_dynasty_c,Nguyễn,Nguyễn,2025-09-20,text,False, , , , , ,Nguyễn,Nguyễn, ,False
-edo_c,Edo period in Japan,Edo period in Japan,Edo period (Tokugawa shogunate),text,False, , , ,Edo-period i Japan,Edo-perioden i Japan,Edoperioden i Japan,Edoperioden i Japan,Edo-perioden i Japan,False
+edo_c,Edoperioden i Japan,Edo period in Japan,Edo period (Tokugawa shogunate),text,False, , , ,Edo-period i Japan,Edo-perioden i Japan,Edoperioden i Japan,Edoperioden i Japan,Edo-perioden i Japan,False
 meiji_c,Meiji,Meiji,2025-09-20,text,False, , , , , ,Meiji,Meiji, ,False
-american_civil_war,American Civil War 1861-1865,American Civil War 1861-1865,"April 12, 1861 to May 26, 1865",text,False, , , ,Amerikanska inbördeskriget 1861-1865,Amerikanska inbördeskriget 1861–1865,Amerikanska inbördeskriget 1861–1865,Amerikanska inbördeskriget 1861–1865,Amerikanska inbördeskriget 1861–1865,False
-aleppo_codex,Aleppo Codex c. 920,Aleppo Codex c. 920,2025-10-03,text,False, , , , ,Aleppo-codex ca 920,Aleppo-kodexen ca 920,Aleppo-kodexen ca 920,"Aleppo-kodexen, ca 920",False
-vandals,Kingdom of the Vandals and Alans 435 – 534,Kingdom of the Vandals and Alans 435 – 534,Vandals 435-534 C.E.,text,False, , , ,Vandalernas och Alanernas kungarike 435 – 534,Vandalernas och Alanernas rike 435 – 534,Vandalernas och alanernas rike 435–534,Vandalkungariket och alanernas rike 435 – 534,Vandalernas och alanernas rike 435–534,False
-francia,"c. 481/509 – 843, Merovingian till 751, then Carolingian","c. 481/509 – 843, Merovingian until 751, then Carolingian",Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun,text,False, , , ,"c. 481/509 – 843, merovinger till 751, sedan karolinska","ca 481/509 – 843, merovingisk tid till 751, därefter karolingisk","Ca 481/509–843, merovingerna till 751, därefter karolingerna","ca 481/509 – 843, Merovingerna till 751, sedan Karolingerna","ca 481/509 – 843, merovingisk fram till 751, därefter karolingisk",False
-francia_c,Kingdom of the Franks,Kingdom of the Franks, ,text,False, , , ,Frankernas kungarike,Frankernas rike,Frankerriket,Frankiska riket,Frankernas kungarike,False
-100_years_war,Hundred Years’ War 1337 – 1453,Hundred Years’ War 1337 – 1453,1337–1453,text,False, , , ,Hundraåriga kriget 1337-1453,Hundraårskriget 1337 – 1453,Hundraårskriget 1337–1453,Hundraårskriget 1337 – 1453,Hundraårskriget 1337–1453,False
-black_death,Black death 1346-1353,Black Death 1346-1353,1346-1353,text,False, , , ,Svartedöden 1346-1353,Digerdöden 1346–1353,Digerdöden 1346–1353,Digerdöden 1346–1353,Den svarta döden 1346–1353,False
-sui_dynasty,581-618 Sui dynasty,581-618 Sui dynasty,2025-11-09,text,False, , , ,581-618 Sui dynastin,581–618 Sui-dynastin,581–618 Suidynastin,581–618 Suidynastin,"581–618, Suidynastin",False
+american_civil_war,Amerikanska inbördeskriget 1861–1865,American Civil War 1861-1865,"April 12, 1861 to May 26, 1865",text,False, , , ,Amerikanska inbördeskriget 1861-1865,Amerikanska inbördeskriget 1861–1865,Amerikanska inbördeskriget 1861–1865,Amerikanska inbördeskriget 1861–1865,Amerikanska inbördeskriget 1861–1865,False
+aleppo_codex,Aleppo-kodexen ca 920,Aleppo Codex c. 920,2025-10-03,text,False, , , , ,Aleppo-codex ca 920,Aleppo-kodexen ca 920,Aleppo-kodexen ca 920,"Aleppo-kodexen, ca 920",False
+vandals,Vandalernas och alanernas rike 435–534,Kingdom of the Vandals and Alans 435 – 534,Vandals 435-534 C.E.,text,False, , , ,Vandalernas och Alanernas kungarike 435 – 534,Vandalernas och Alanernas rike 435 – 534,Vandalernas och alanernas rike 435–534,Vandalkungariket och alanernas rike 435 – 534,Vandalernas och alanernas rike 435–534,False
+francia,"ca 481/509–843, merovingerna till 751, därefter karolingerna","c. 481/509 – 843, Merovingian until 751, then Carolingian",Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun,text,False, , , ,"c. 481/509 – 843, merovinger till 751, sedan karolinska","ca 481/509 – 843, merovingisk tid till 751, därefter karolingisk","Ca 481/509–843, merovingerna till 751, därefter karolingerna","ca 481/509 – 843, Merovingerna till 751, sedan Karolingerna","ca 481/509 – 843, merovingisk fram till 751, därefter karolingisk",False
+francia_c,Frankerriket,Kingdom of the Franks, ,text,False, , , ,Frankernas kungarike,Frankernas rike,Frankerriket,Frankiska riket,Frankernas kungarike,False
+100_years_war,Hundraårskriget 1337–1453,Hundred Years’ War 1337 – 1453,1337–1453,text,False, , , ,Hundraåriga kriget 1337-1453,Hundraårskriget 1337 – 1453,Hundraårskriget 1337–1453,Hundraårskriget 1337 – 1453,Hundraårskriget 1337–1453,False
+black_death,Digerdöden 1346–1353,Black Death 1346-1353,1346-1353,text,False, , , ,Svartedöden 1346-1353,Digerdöden 1346–1353,Digerdöden 1346–1353,Digerdöden 1346–1353,Den svarta döden 1346–1353,False
+sui_dynasty,581–618 Suidynastin,581-618 Sui dynasty,2025-11-09,text,False, , , ,581-618 Sui dynastin,581–618 Sui-dynastin,581–618 Suidynastin,581–618 Suidynastin,"581–618, Suidynastin",False
 sui_dynasty_c,Sui,Sui,2025-11-09,text,False, , , , , ,Sui,Sui, ,False
-tribulation,"The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)","The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)", ,text,False, , , ,"Den stora vedermödan (Mark 13:19; Daniel 12:1; Matt 24:21, 22)","Den stora vedermödan (Mark 13:19; Daniel 12:1; Matt 24:21, 22)","Den stora vedermödan (Mark 13:19; Dan 12:1; Matt 24:21, 22)","Den stora vedermödan (Markus 13:19; Daniel 12:1; Matteus 24:21, 22)","Den stora vedermödan (Markus 13:19; Daniel 12:1; Matt 24:21, 22)",False
-timeline_created,"This timeline is created in 2023, the hottest year in human history and the last 125,000 years","This timeline was created in 2023, the hottest year in human history and the last 125,000 years",2026-06-07,text,False, , , ,"Denna tidslinje skapades 2023, det hetaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje är skapad 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje skapades 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje skapades 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje har skapats år 2023, det varmaste året i mänsklighetens historia och under de senaste 125 000 åren",False
+tribulation,"Den stora vedermödan (Markus 13:19; Daniel 12:1; Matteus 24:21, 22)","The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)", ,text,False, , , ,"Den stora vedermödan (Mark 13:19; Daniel 12:1; Matt 24:21, 22)","Den stora vedermödan (Mark 13:19; Daniel 12:1; Matt 24:21, 22)","Den stora vedermödan (Mark 13:19; Dan 12:1; Matt 24:21, 22)","Den stora vedermödan (Markus 13:19; Daniel 12:1; Matteus 24:21, 22)","Den stora vedermödan (Markus 13:19; Daniel 12:1; Matt 24:21, 22)",False
+timeline_created,"Denna tidslinje skapades 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","This timeline was created in 2023, the hottest year in human history and the last 125,000 years",2026-06-07,text,False, , , ,"Denna tidslinje skapades 2023, det hetaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje är skapad 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje skapades 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje skapades 2023, det varmaste året i mänsklighetens historia och de senaste 125 000 åren","Denna tidslinje har skapats år 2023, det varmaste året i mänsklighetens historia och under de senaste 125 000 åren",False
 Adam,Adam,Adam,Luke 3:38,bible,False, , , , , ,Adam,Adam, ,False
-Seth,Seth,Seth,Luke 3:38,bible,False, , , , , ,Set,Set, ,False
-Enosh,Enosh,Enosh,Luke 3:38,bible,False, , , , , ,Enos,Enosh, ,False
-Kenan,Kenan (Cainan),Kenan (Cainan),"Genesis 5:12, Luke 3:37",bible,False, , , , , ,Kenan,Kenan (Kainan), ,False
+Seth,Set,Seth,Luke 3:38,bible,False, , , , , ,Set,Set, ,False
+Enosh,Enos,Enosh,Luke 3:38,bible,False, , , , , ,Enos,Enosh, ,False
+Kenan,Kenan (Kainan),Kenan (Cainan),"Genesis 5:12, Luke 3:37",bible,False, , , , , ,Kenan,Kenan (Kainan), ,False
 Mahalalel,Mahalalel (Mahalaleel),Mahalalel (Mahalaleel),"Genesis 5:15, Luke 3:37",bible,False, , , , , ,Mahalalel,Mahalalel (Mahalaleel), ,False
-Jared,Jared,Jared,Luke 3:37,bible,False, , , , , ,Jered,Jered, ,False
-Enoch,Enoch,Enoch,Luke 3:37,bible,False, , , , , ,Enok,Enok, ,False
-Methuselah,Methuselah,Methuselah,Luke 3:37,bible,False, , , , , ,Metusela,Metusela, ,False
-Lamech,Lamech,Lamech,Luke 3:36,bible,False, , , , , ,Lemek,Lemek, ,False
-Noah,Noah,Noah,Luke 3:36,bible,False, , , , , ,Noa,Noa, ,False
-Shem,Shem,Shem,Luke 3:36,bible,False, , , , , ,Sem,Sem, ,False
-Arpachshad,Arpachshad,Arpachshad,Luke 3:36,bible,False, , , , , ,Arpaksad,Arpakshad, ,False
-Shelah,Shelah,Shelah,Luke 3:35,bible,False, , , , , ,Sela,Shela, ,False
+Jared,Jered,Jared,Luke 3:37,bible,False, , , , , ,Jered,Jered, ,False
+Enoch,Enok,Enoch,Luke 3:37,bible,False, , , , , ,Enok,Enok, ,False
+Methuselah,Metusela,Methuselah,Luke 3:37,bible,False, , , , , ,Metusela,Metusela, ,False
+Lamech,Lemek,Lamech,Luke 3:36,bible,False, , , , , ,Lemek,Lemek, ,False
+Noah,Noa,Noah,Luke 3:36,bible,False, , , , , ,Noa,Noa, ,False
+Shem,Sem,Shem,Luke 3:36,bible,False, , , , , ,Sem,Sem, ,False
+Arpachshad,Arpaksad,Arpachshad,Luke 3:36,bible,False, , , , , ,Arpaksad,Arpakshad, ,False
+Shelah,Shela,Shelah,Luke 3:35,bible,False, , , , , ,Sela,Shela, ,False
 Eber,Eber,Eber,Luke 3:35,bible,False, , , , , ,Eber,Eber, ,False
 Peleg,Peleg,Peleg,Luke 3:35,bible,False, , , , , ,Peleg,Peleg, ,False
-Reu,Reu,Reu,Luke 3:35,bible,False, , , , , ,Regu,Reu, ,False
+Reu,Regu,Reu,Luke 3:35,bible,False, , , , , ,Regu,Reu, ,False
 Serug,Serug,Serug,Luke 3:35,bible,False, , , , , ,Serug,Serug, ,False
 Nahor,Nahor,Nahor,"Luke 3:34, Genesis 11:24",bible,False, , , , , ,Nahor,Nahor, ,False
-Terah,Terah,Terah,Luke 3:34,bible,False, , , , , ,Tera,Tera, ,False
+Terah,Tera,Terah,Luke 3:34,bible,False, , , , , ,Tera,Tera, ,False
 Abraham,Abraham,Abraham,Luke 3:34,bible,False, , , , , ,Abraham,Abraham, ,False
-Isaac,Isaac,Isaac,Luke 3:34,bible,False, , , , , ,Isak,Isak, ,False
-Jacob,Jacob,Jacob,Luke 3:34,bible,False, , , , , ,Jakob,Jakob, ,False
-Joseph,Joseph,Joseph,Genesis 37,bible,False, , , , , ,Josef,Josef, ,False
-Moses,Moses,Moses,Exodus 2:10,bible,False, , , , , ,Mose,Mose, ,False
-Othniel,Othniel,Othniel,Judges 3:9-11,bible,False, , , , , ,Otniel,Otniel, ,False
+Isaac,Isak,Isaac,Luke 3:34,bible,False, , , , , ,Isak,Isak, ,False
+Jacob,Jakob,Jacob,Luke 3:34,bible,False, , , , , ,Jakob,Jakob, ,False
+Joseph,Josef,Joseph,Genesis 37,bible,False, , , , , ,Josef,Josef, ,False
+Moses,Mose,Moses,Exodus 2:10,bible,False, , , , , ,Mose,Mose, ,False
+Othniel,Otniel,Othniel,Judges 3:9-11,bible,False, , , , , ,Otniel,Otniel, ,False
 Ehud,Ehud,Ehud,Judges 3:15-18,bible,False, , , , , ,Ehud,Ehud, ,False
-Shamgar,Shamgar,Shamgar,Judges 3:31,bible,False, , , , , ,Samgar,Shamgar, ,False
-Barak,"Barak, Deborah, Jael","Barak, Deborah, Jael",Judges 4:6,bible,False, , , , , ,"Barak, Debora, Jael","Barak, Debora, Jael", ,False
+Shamgar,Samgar,Shamgar,Judges 3:31,bible,False, , , , , ,Samgar,Shamgar, ,False
+Barak,"Barak, Debora, Jael","Barak, Deborah, Jael",Judges 4:6,bible,False, , , , , ,"Barak, Debora, Jael","Barak, Debora, Jael", ,False
 Gideon,Gideon,Gideon,Judges 7:1,bible,False, , , , , ,Gideon,Gideon, ,False
 Tola,Tola,Tola,Judges 10:1,bible,False, , , , , ,Tola,Tola, ,False
 Jair,Jair,Jair,Judges 10:3,bible,False, , , , , ,Jair,Jair, ,False
-Jephthah,Jephthah,Jephthah,Judges 11:1,bible,False, , , , , ,Jefta,Jefta, ,False
-Ibzan,Ibzan,Ibzan,Judges 12:8,bible,False, , , , , ,Ibsan,Ibsan, ,False
+Jephthah,Jefta,Jephthah,Judges 11:1,bible,False, , , , , ,Jefta,Jefta, ,False
+Ibzan,Ibsan,Ibzan,Judges 12:8,bible,False, , , , , ,Ibsan,Ibsan, ,False
 Elon,Elon,Elon,Judges 12:11,bible,False, , , , , ,Elon,Elon, ,False
 Abdon,Abdon,Abdon,Judges 12:13,bible,False, , , , , ,Abdon,Abdon, ,False
-Samson,Samson,Samson,Judges 13:24,bible,False, , , , , ,Simson,Simson, ,False
+Samson,Simson,Samson,Judges 13:24,bible,False, , , , , ,Simson,Simson, ,False
 Samuel,Samuel,Samuel,1 Samuel 1:20,bible,False, , , , , ,Samuel,Samuel, ,False
 Saul,Saul,Saul,1 Samuel 9:2,bible,False, , , , , ,Saul,Saul, ,False
 David,David,David,1 Samuel 16:13,bible,False, , , , , ,David,David, ,False
-Solomon,Solomon,Solomon,1 Kings 2:1,bible,False, , , , , ,Salomo,Salomo, ,False
-Malachi,Malachi,Malachi,bible book,bible,False, , , , , ,Malaki,Malaki, ,False
-Ruth,Ruth,Ruth,bible book,bible,False, , , , , ,Rut,Rut, ,False
-Ezra,Ezra,Ezra,bible book,bible,False, , , , , ,Esra,Esra, ,False
-Nehemiah,Nehemiah,Nehemiah,bible book,bible,False, , , , , ,Nehemja,Nehemja, ,False
-Esther,Esther,Esther,bible book,bible,False, , , , , ,Ester,Ester, ,False
+Solomon,Salomo,Solomon,1 Kings 2:1,bible,False, , , , , ,Salomo,Salomo, ,False
+Malachi,Malaki,Malachi,bible book,bible,False, , , , , ,Malaki,Malaki, ,False
+Ruth,Rut,Ruth,bible book,bible,False, , , , , ,Rut,Rut, ,False
+Ezra,Esra,Ezra,bible book,bible,False, , , , , ,Esra,Esra, ,False
+Nehemiah,Nehemja,Nehemiah,bible book,bible,False, , , , , ,Nehemja,Nehemja, ,False
+Esther,Ester,Esther,bible book,bible,False, , , , , ,Ester,Ester, ,False
 Job,Job,Job,bible book,bible,False, , , , , ,Job,Job, ,False
-moses3,Moses,Moses,Exodus 2:10,bible,False, , , , , ,Mose,Mose, ,False
-joshua2,Joshua,Joshua,Exodus 17:14,bible,False, , , , , ,Josua,Josua, ,False
-caleb2,Caleb,Caleb,Numbers 13:30,bible,False, , , , , ,Kaleb,Kaleb, ,False
+moses3,Mose,Moses,Exodus 2:10,bible,False, , , , , ,Mose,Mose, ,False
+joshua2,Josua,Joshua,Exodus 17:14,bible,False, , , , , ,Josua,Josua, ,False
+caleb2,Kaleb,Caleb,Numbers 13:30,bible,False, , , , , ,Kaleb,Kaleb, ,False
 Augustus,Augustus,Augustus,Luke 2:1,bible,False, , , , , ,Augustus,Augustus, ,False
 Tiberius,Tiberius,Tiberius,Luke 3:1,bible,False, , , , , ,Tiberius,Tiberius, ,False
 Claudius,Claudius,Claudius,Acts 11:28,bible,False, , , , , ,Claudius,Klaudius, ,False
-persia2,Persia,Persia,Esther 1:3,bible,False, , , , , ,Persien,Persien, ,False
-jehoiada,Jehoiada,Jehoiada,2 Kings 11:4,bible,False, , , , , ,Jojada,Jojada, ,False
-Haggai,Haggai,Haggai,bible book,bible,False, , , , , ,Haggaj,Haggai, ,False
-Zerubbabel,Zerubbabel (Luke 3:27),Zerubbabel (Luke 3:27),Luke 3:27,bible,False, , , , , ,Serubbabel (Luk 3:27),Serubbabel (Lukas 3:27), ,False
-Jacob2,Jacob/,Jacob/,Jacob/Israel 1858-1711 – 147 years,bible,False, , , , , ,Jakob,Jakob/, ,False
+persia2,Persien,Persia,Esther 1:3,bible,False, , , , , ,Persien,Persien, ,False
+jehoiada,Jojada,Jehoiada,2 Kings 11:4,bible,False, , , , , ,Jojada,Jojada, ,False
+Haggai,Haggaj,Haggai,bible book,bible,False, , , , , ,Haggaj,Haggai, ,False
+Zerubbabel,Serubbabel (Lukas 3:27),Zerubbabel (Luke 3:27),Luke 3:27,bible,False, , , , , ,Serubbabel (Luk 3:27),Serubbabel (Lukas 3:27), ,False
+Jacob2,Jakob/,Jacob/,Jacob/Israel 1858-1711 – 147 years,bible,False, , , , , ,Jakob,Jakob/, ,False
 Israel,Israel,Israel,Genesis 35:10,bible,False, , , , , ,Israel,Israel, ,False
-Sarah,Sarah,Sarah,"2008-1881 BCE – 127 years, Isaiah 51:2",bible,False, , , , , ,Sara,Sara, ,False
+Sarah,Sara,Sarah,"2008-1881 BCE – 127 years, Isaiah 51:2",bible,False, , , , , ,Sara,Sara, ,False
 Hagar,Hagar,Hagar,Genesis 21:14,bible,False, , , , , ,Hagar,Hagar, ,False
 Haran,Haran,Haran,Genesis 11:26,bible,False, , , , , ,Haran,Haran, ,False
-Reumah,Reumah,Reumah,Genesis 22:24 Concubine – 4 sons,bible,False, , , , , ,Reuma,Reuma, ,False
-Milcah,Milcah,Milcah,Genesis 22:20 - 8 sons (Bethuel and 7 more),bible,False, , , , , ,Milka,Milka, ,False
+Reumah,Reuma,Reumah,Genesis 22:24 Concubine – 4 sons,bible,False, , , , , ,Reuma,Reuma, ,False
+Milcah,Milka,Milcah,Genesis 22:20 - 8 sons (Bethuel and 7 more),bible,False, , , , , ,Milka,Milka, ,False
 Lot,Lot,Lot,Genesis 11:27,bible,False, , , , , ,Lot,Lot, ,False
-Ammon,Ben-ammi (Ammon),Ben-ammi (Ammon),Genesis 19:38,bible,False, , , , , ,Ben-Ammi (Ammon),Ben-Ammi (Ammon), ,False
-Bethuel,Bethuel,Bethuel,Genesis 22:23,bible,False, , , , , ,Betuel,Betuel, ,False
-Rebekah,Rebekah,Rebekah,Genesis 22:23,bible,False, , , , , ,Rebecka,Rebecka, ,False
+Ammon,Ben-Ammi (Ammon),Ben-ammi (Ammon),Genesis 19:38,bible,False, , , , , ,Ben-Ammi (Ammon),Ben-Ammi (Ammon), ,False
+Bethuel,Betuel,Bethuel,Genesis 22:23,bible,False, , , , , ,Betuel,Betuel, ,False
+Rebekah,Rebecka,Rebekah,Genesis 22:23,bible,False, , , , , ,Rebecka,Rebecka, ,False
 Laban,Laban,Laban,Genesis 24:29,bible,False, , , , , ,Laban,Laban, ,False
-Leah,Leah,Leah,Genesis 35:23,bible,False, , , , , ,Lea,Lea, ,False
-Rachel,Rachel,Rachel,Genesis 35:24,bible,False, , , , , ,Rakel,Rakel, ,False
-Bilhah,Bilhah,Bilhah,Genesis 35:25,bible,False, , , , , ,Bilha,Bilha, ,False
-Zilpah,Zilpah,Zilpah,Genesis 35:26,bible,False, , , , , ,Silpa,Silpa, ,False
-Reuben,Reuben,Reuben,Genesis 35:23,bible,False, , , , , ,Ruben,Ruben, ,False
+Leah,Lea,Leah,Genesis 35:23,bible,False, , , , , ,Lea,Lea, ,False
+Rachel,Rakel,Rachel,Genesis 35:24,bible,False, , , , , ,Rakel,Rakel, ,False
+Bilhah,Bilha,Bilhah,Genesis 35:25,bible,False, , , , , ,Bilha,Bilha, ,False
+Zilpah,Silpa,Zilpah,Genesis 35:26,bible,False, , , , , ,Silpa,Silpa, ,False
+Reuben,Ruben,Reuben,Genesis 35:23,bible,False, , , , , ,Ruben,Ruben, ,False
 Simeon,Simeon,Simeon,Genesis 35:23,bible,False, , , , , ,Simon,Simeon, ,False
 Levi,Levi,Levi,Genesis 35:23,bible,False, , , , , ,Levi,Levi, ,False
-Judah,Judah,Judah,Genesis 35:23,bible,False, , , , , ,Juda,Juda, ,False
-Issachar,Issachar,Issachar,Genesis 35:23,bible,False, , , , , ,Isaskar,Isaskar, ,False
-Zebulun,Zebulun,Zebulun,Genesis 35:23,bible,False, , , , , ,Sebulon,Sebulon, ,False
-Dinah,Dinah,Dinah,Genesis 34:1,bible,False, , , , , ,Dina,Dina, ,False
+Judah,Juda,Judah,Genesis 35:23,bible,False, , , , , ,Juda,Juda, ,False
+Issachar,Isaskar,Issachar,Genesis 35:23,bible,False, , , , , ,Isaskar,Isaskar, ,False
+Zebulun,Sebulon,Zebulun,Genesis 35:23,bible,False, , , , , ,Sebulon,Sebulon, ,False
+Dinah,Dina,Dinah,Genesis 34:1,bible,False, , , , , ,Dina,Dina, ,False
 Esau,Esau/,Esau/,Genesis 36:1,bible,False, , , , , ,Esau/,Esau/, ,False
 Edom,Edom,Edom,Genesis 36:1,bible,False, , , , , ,Edom,Edom, ,False
-Ishmael,Ishmael,Ishmael,Genesis 16:16,bible,False, , , , , ,Ismael,Ismael, ,False
-Manasseh2,(Manasseh,(Manasseh,Genesis 41:51,bible,False, , , , , ,(Manasse,(Manasse, ,False
-Ephraim,and Ephraim),and Ephraim),Genesis 41:52,bible,False, , , , , ,och Efraim),och Efraim), ,False
+Ishmael,Ismael,Ishmael,Genesis 16:16,bible,False, , , , , ,Ismael,Ismael, ,False
+Manasseh2,(Manasse,(Manasseh,Genesis 41:51,bible,False, , , , , ,(Manasse,(Manasse, ,False
+Ephraim,och Efraim),and Ephraim),Genesis 41:52,bible,False, , , , , ,och Efraim),och Efraim), ,False
 Benjamin,Benjamin,Benjamin,Genesis 35:24,bible,False, , , , , ,Benjamin,Benjamin, ,False
 Dan,Dan,Dan,Genesis 35:25,bible,False, , , , , ,Dan,Dan, ,False
-Naphtali,Naphtali,Naphtali,Genesis 35:25,bible,False, , , , , ,Naftali,Naftali, ,False
+Naphtali,Naftali,Naphtali,Genesis 35:25,bible,False, , , , , ,Naftali,Naftali, ,False
 Gad,Gad,Gad,Genesis 35:26,bible,False, , , , , ,Gad,Gad, ,False
-Asher,Asher,Asher,Genesis 35:26,bible,False, , , , , ,Aser,Asher, ,False
-Milcah1,"Uz, Buz, Kemuel,","Uz, Buz, Kemuel,",Genesis 22:21,bible,False, , , , , ,"Us, Bus, Kemuel,","Us, Bus, Kemuel,", ,False
-Milcah2,"Chesed, Hazo,","Chesed, Hazo,",Genesis 22:22,bible,False, , , , , ,"Kesed, Haso,","Kesed, Hazo,", ,False
-Milcah3,"Pildash, Jidlaph","Pildash, Jidlaph",Genesis 22:22,bible,False, , , , , ,"Pildas, Jidlaf","Pildash, Jidlaph", ,False
-Tebah,Tebah,Tebah,Genesis 22:24,bible,False, , , , , ,Teba,Tebah, ,False
+Asher,Aser,Asher,Genesis 35:26,bible,False, , , , , ,Aser,Asher, ,False
+Milcah1,"Us, Bus, Kemuel,","Uz, Buz, Kemuel,",Genesis 22:21,bible,False, , , , , ,"Us, Bus, Kemuel,","Us, Bus, Kemuel,", ,False
+Milcah2,"Kesed, Haso,","Chesed, Hazo,",Genesis 22:22,bible,False, , , , , ,"Kesed, Haso,","Kesed, Hazo,", ,False
+Milcah3,"Pildas, Jidlaf","Pildash, Jidlaph",Genesis 22:22,bible,False, , , , , ,"Pildas, Jidlaf","Pildash, Jidlaph", ,False
+Tebah,Teba,Tebah,Genesis 22:24,bible,False, , , , , ,Teba,Tebah, ,False
 Gaham,Gaham,Gaham,Genesis 22:24,bible,False, , , , , ,Gaham,Gaham, ,False
-Tahash,Tahash,Tahash,Genesis 22:24,bible,False, , , , , ,Tahas,Tahash, ,False
-Maacah,Maacah,Maacah,Genesis 22:24,bible,False, , , , , ,Maaka,Maaka, ,False
-Mahalath,Mahalath/,Mahalath/,"Genesis 28:8, 9",bible,False, , , , , ,Mahalát/,Mahalat/, ,False
-Basemath,Basemath,Basemath,"Genesis 36:3, 4",bible,False, , , , , ,Basemat,Basemat, ,False
-Reuel,Reuel,Reuel,"Genesis 36:13, 17",bible,False, , , , , ,Reuel,Reuel, ,False
-Nahath,Nahath,Nahath,Genesis 36:13,bible,False, , , , , ,Nahat,Nahat, ,False
-Zerah,Zerah,Zerah,Genesis 36:13,bible,False, , , , , ,Sera,Serah, ,False
-Shammah,Schammah,Shammah,Genesis 36:13,bible,False, , , , , ,Samma,Samma, ,False
-Mizzah,Mizzah,Mizzah,Genesis 36:13,bible,False, , , , , ,Missa,Missa, ,False
-Adah,Adah,Adah,"Genesis 36:11, 12, 15, 16",bible,False, , , , , ,Ada,Ada, ,False
-Eliphaz,Eliphaz,Eliphaz,Genesis 36:11,bible,False, , , , , ,Elifas,Elifas, ,False
+Tahash,Tahas,Tahash,Genesis 22:24,bible,False, , , , , ,Tahas,Tahash, ,False
+Maacah,Maaka,Maacah,Genesis 22:24,bible,False, , , , , ,Maaka,Maaka, ,False
+Mahalath,Mahalat/,Mahalath/,"Genesis 28:8, 9",bible,False, , , , , ,Mahalát/,Mahalat/, ,False
+Basemath,Basemat,Basemath,"Genesis 36:3, 4",bible,False, , , , , ,Basemat,Basemat, ,False
+Reuel,Reguel,Reuel,"Genesis 36:13, 17",bible,False, , , , , ,Reuel,Reuel, ,False
+Nahath,Nahat,Nahath,Genesis 36:13,bible,False, , , , , ,Nahat,Nahat, ,False
+Zerah,Sera,Zerah,Genesis 36:13,bible,False, , , , , ,Sera,Serah, ,False
+Shammah,Sammah,Shammah,Genesis 36:13,bible,False, , , , , ,Samma,Samma, ,False
+Mizzah,Missa,Mizzah,Genesis 36:13,bible,False, , , , , ,Missa,Missa, ,False
+Adah,Ada,Adah,"Genesis 36:11, 12, 15, 16",bible,False, , , , , ,Ada,Ada, ,False
+Eliphaz,Elifas,Eliphaz,Genesis 36:11,bible,False, , , , , ,Elifas,Elifas, ,False
 Teman,Teman,Teman,Genesis 36:11,bible,False, , , , , ,Teman,Teman, ,False
 Omar,Omar,Omar,Genesis 36:11,bible,False, , , , , ,Omar,Omar, ,False
-Zepho,Zepho,Zepho,Genesis 36:11,bible,False, , , , , ,Sefo,Sefo, ,False
-Kenaz,Kenaz,Kenaz,Genesis 36:11,bible,False, , , , , ,Kenas,Kenas, ,False
-Korah,Korah,Korah,Genesis 36:16,bible,False, , , , , ,Kora,Kora, ,False
-Korah_Gatam,"Korah, Gatam","Korah, Gatam","Genesis 36:11, 16",bible,False, , , , , ,"Kora, Gatam","Kora, Gatam", ,False
+Zepho,Sefo,Zepho,Genesis 36:11,bible,False, , , , , ,Sefo,Sefo, ,False
+Kenaz,Kenas,Kenaz,Genesis 36:11,bible,False, , , , , ,Kenas,Kenas, ,False
+Korah,Kora,Korah,Genesis 36:16,bible,False, , , , , ,Kora,Kora, ,False
+Korah_Gatam,"Kora, Gatam","Korah, Gatam","Genesis 36:11, 16",bible,False, , , , , ,"Kora, Gatam","Kora, Gatam", ,False
 Amalek,Amalek,Amalek,Genesis 36:12,bible,False, , , , , ,Amalek,Amalek, ,False
-Oholibamah,Oholibamah,Oholibamah,"Genesis 36:14, 18",bible,False, , , , , ,Oholibama,Oholibama, ,False
-Jeush,Jeush,Jeush,Genesis 36:14,bible,False, , , , , ,Jeus,Jeus, ,False
+Oholibamah,Oholibama,Oholibamah,"Genesis 36:14, 18",bible,False, , , , , ,Oholibama,Oholibama, ,False
+Jeush,Jeus,Jeush,Genesis 36:14,bible,False, , , , , ,Jeus,Jeus, ,False
 Jalam,Jalam,Jalam,Genesis 36:14,bible,False, , , , , ,Jalam,Jalam, ,False
-Nebaioth,Nebaioth,Nebaioth,Genesis 25:13,bible,False, , , , , ,Nebajot,Nebajot, ,False
+Nebaioth,Nebajot,Nebaioth,Genesis 25:13,bible,False, , , , , ,Nebajot,Nebajot, ,False
 Kedar,Kedar,Kedar,Genesis 25:13,bible,False, , , , , ,Kedar,Kedar, ,False
-Mishma,Mishma,Mishma,Genesis 25:14,bible,False, , , , , ,Misma,Mishma, ,False
+Mishma,Misma,Mishma,Genesis 25:14,bible,False, , , , , ,Misma,Mishma, ,False
 Adbeel_Mibsam,"Adbeel, Mibsam","Adbeel, Mibsam",Genesis 25:13,bible,False, , , , , ,"Adbeel, Mibsam","Adbeel, Mibsam", ,False
-Dumah_Massa,"Dumah, Massa","Dumah, Massa",Genesis 25:14,bible,False, , , , , ,"Duma, Massa","Duma, Massa", ,False
+Dumah_Massa,"Duma, Massa","Dumah, Massa",Genesis 25:14,bible,False, , , , , ,"Duma, Massa","Duma, Massa", ,False
 Hadad,Hadad,Hadad,Genesis 25:15,bible,False, , , , , ,Hadad,Hadad, ,False
 Tema,Tema,Tema,Genesis 25:15,bible,False, , , , , ,Tema,Tema, ,False
 Jetur,Jetur,Jetur,Genesis 25:15,bible,False, , , , , ,Jetur,Jetur, ,False
-Naphish,Naphish,Naphish,Genesis 25:15,bible,False, , , , , ,Nafis,Nefisch, ,False
-Kedemah,Kedemah,Kedemah,Genesis 25:15,bible,False, , , , , ,Kedma,Kedemah, ,False
-Keturah,Keturah,Keturah,Genesis 25:1,bible,False, , , , , ,Ketura,Ketura, ,False
-Zimran,Zimran,Zimran,Genesis 25:1,bible,False, , , , , ,Simran,Simran, ,False
-Jokshan,Jokshan,Jokshan,Genesis 25:1,bible,False, , , , , ,Joksan,Jokshan, ,False
+Naphish,Nafis,Naphish,Genesis 25:15,bible,False, , , , , ,Nafis,Nefisch, ,False
+Kedemah,Kedma,Kedemah,Genesis 25:15,bible,False, , , , , ,Kedma,Kedemah, ,False
+Keturah,Ketura,Keturah,Genesis 25:1,bible,False, , , , , ,Ketura,Ketura, ,False
+Zimran,Simran,Zimran,Genesis 25:1,bible,False, , , , , ,Simran,Simran, ,False
+Jokshan,Joksan,Jokshan,Genesis 25:1,bible,False, , , , , ,Joksan,Jokshan, ,False
 Medan,Medan,Medan,Genesis 25:1,bible,False, , , , , ,Medan,Medan, ,False
-Midian,Midian,Midian,Genesis 25:1,bible,False, , , , , ,Midjan,Midjan, ,False
-Ishbak,Ishbak,Ishbak,Genesis 25:1,bible,False, , , , , ,Jisbak,Jishbak, ,False
-Shuah,Shuah,Shuah,Genesis 25:1,bible,False, , , , , ,Sua,Shuah, ,False
+Midian,Midjan,Midian,Genesis 25:1,bible,False, , , , , ,Midjan,Midjan, ,False
+Ishbak,Jisbak,Ishbak,Genesis 25:1,bible,False, , , , , ,Jisbak,Jishbak, ,False
+Shuah,Sua,Shuah,Genesis 25:1,bible,False, , , , , ,Sua,Shuah, ,False
 Timna,Timna,Timna,"Genesis 36:12, 1 Chr 1:36",bible,False, , , , , ,Timna,Timna, ,False
-life-expectancy2,(Psalm 90:10),(Psalm 90:10),2024-11-29,bible,False, , , , , ,(Psaltaren 90:10),(Psaltaren 90:10), ,False
+life-expectancy2,(Psaltaren 90:10),(Psalm 90:10),2024-11-29,bible,False, , , , , ,(Psaltaren 90:10),(Psaltaren 90:10), ,False
 Ham,Ham,Ham,Gen 10:1,bible,False, , , , , ,Ham,Ham, ,False
-Canaan,Canaan,Canaan,Gen 10:6,bible,False, , , , , ,Kanaan,Kanaan, ,False
+Canaan,Kanaan,Canaan,Gen 10:6,bible,False, , , , , ,Kanaan,Kanaan, ,False
 Sidon,Sidon,Sidon,Gen 10:15,bible,False, , , , , ,Sidon,Sidon, ,False
-Heth,Heth,Heth,Gen 10:15,bible,False, , , , , ,Het,Het, ,False
-Jebusite,Jebusite,Jebusite,Gen 10:16,bible,False, , , , , ,Jebusén,Jebusiten, ,False
-Amorite,Amorite,Amorite,Gen 10:16,bible,False, , , , , ,Amorén,Amoriten, ,False
-Girgashite,Girgashite,Girgashite,Gen 10:16,bible,False, , , , , ,Girgasén,Girgashiten, ,False
-Hivite,Hivite,Hivite,Gen 10:17,bible,False, , , , , ,Hivén,Hiviten, ,False
-Arkite,Arkite,Arkite,Gen 10:17,bible,False, , , , , ,Arkén,Arkiten, ,False
-Sinite,Sinite,Sinite,Gen 10:17,bible,False, , , , , ,Siniterna,Siniten, ,False
-Arvadite,Arvadite,Arvadite,Gen 10:18,bible,False, , , , , ,Arvaditerna,Arvaditen, ,False
-Zemarite,Zemarite,Zemarite,Gen 10:18,bible,False, , , , , ,Semariterna,Zemariten, ,False
-Hamathite,Hamathite,Hamathite,Gen 10:18,bible,False, , , , , ,Hamatiterna,Hamathiten, ,False
-Cush,Cush,Cush,Gen 10:6,bible,False, , , , , ,Kush,Kush, ,False
+Heth,Het,Heth,Gen 10:15,bible,False, , , , , ,Het,Het, ,False
+Jebusite,Jebusé,Jebusite,Gen 10:16,bible,False, , , , , ,Jebusén,Jebusiten, ,False
+Amorite,Amoré,Amorite,Gen 10:16,bible,False, , , , , ,Amorén,Amoriten, ,False
+Girgashite,Girgasé,Girgashite,Gen 10:16,bible,False, , , , , ,Girgasén,Girgashiten, ,False
+Hivite,Hivé,Hivite,Gen 10:17,bible,False, , , , , ,Hivén,Hiviten, ,False
+Arkite,Arké,Arkite,Gen 10:17,bible,False, , , , , ,Arkén,Arkiten, ,False
+Sinite,Siné,Sinite,Gen 10:17,bible,False, , , , , ,Siniterna,Siniten, ,False
+Arvadite,Arvadé,Arvadite,Gen 10:18,bible,False, , , , , ,Arvaditerna,Arvaditen, ,False
+Zemarite,Semaré,Zemarite,Gen 10:18,bible,False, , , , , ,Semariterna,Zemariten, ,False
+Hamathite,Hamaté,Hamathite,Gen 10:18,bible,False, , , , , ,Hamatiterna,Hamathiten, ,False
+Cush,Kush,Cush,Gen 10:6,bible,False, , , , , ,Kush,Kush, ,False
 Nimrod,Nimrod,Nimrod,Gen 10:8,bible,False, , , , , ,Nimrod,Nimrod, ,False
-Mizraim,Mizraim,Mizraim,Gen 10:14,bible,False, , , , , ,Misrajim,Misrajim, ,False
-Casluh,Casluh,Casluh,1 Chronicles 1:12 (Philistines),bible,False, , , , , ,Kasluh,Kasluh, ,False
-Japheth,Japheth,Japheth,Gen 10:1,bible,False, , , , , ,Jafet,Jafet, ,False
-Asshur,Asshur,Asshur,Gen 10:22,bible,False, , , , , ,Assur,Assur, ,False
+Mizraim,Misrajim,Mizraim,Gen 10:14,bible,False, , , , , ,Misrajim,Misrajim, ,False
+Casluh,Kasluh,Casluh,1 Chronicles 1:12 (Philistines),bible,False, , , , , ,Kasluh,Kasluh, ,False
+Japheth,Jafet,Japheth,Gen 10:1,bible,False, , , , , ,Jafet,Jafet, ,False
+Asshur,Assur,Asshur,Gen 10:22,bible,False, , , , , ,Assur,Assur, ,False
 Lud,Lud,Lud,Gen 10:22,bible,False, , , , , ,Lud,Lud, ,False
 Aram,Aram,Aram,Gen 10:22,bible,False, , , , , ,Aram,Aram, ,False
 Elam,Elam,Elam,Gen 10:22,bible,False, , , , , ,Elam,Elam, ,False
 Joktan,Joktan,Joktan,Gen 10:26,bible,False, , , , , ,Joktan,Joktan, ,False
 Almodad,Almodad,Almodad,Gen 10:26,bible,False, , , , , ,Almodad,Almodad, ,False
-Sheleph,Sheleph,Sheleph,Gen 10:26,bible,False, , , , , ,Selef,Shelef, ,False
-Hazarmaveth,Hazarmaveth,Hazarmaveth,Gen 10:26,bible,False, , , , , ,Hasarmavet,Hasarmavет, ,False
+Sheleph,Selef,Sheleph,Gen 10:26,bible,False, , , , , ,Selef,Shelef, ,False
+Hazarmaveth,Hasarmavet,Hazarmaveth,Gen 10:26,bible,False, , , , , ,Hasarmavet,Hasarmavет, ,False
 Jerah,Jerah,Jerah,Gen 10:26,bible,False, , , , , ,Jerah,Jerah, ,False
 Hadoram,Hadoram,Hadoram,Gen 10:27,bible,False, , , , , ,Hadoram,Hadoram, ,False
-Uzal,Uzal,Uzal,Gen 10:27,bible,False, , , , , ,Usal,Uzal, ,False
-Diklah_Obal,"Diklah, Obal","Diklah, Obal",Gen 10:27,bible,False, , , , , ,"Dikla, Obal","Diklah, Obal", ,False
+Uzal,Usal,Uzal,Gen 10:27,bible,False, , , , , ,Usal,Uzal, ,False
+Diklah_Obal,"Dikla, Obal","Diklah, Obal",Gen 10:27,bible,False, , , , , ,"Dikla, Obal","Diklah, Obal", ,False
 Abimael,Abimael,Abimael,Gen 10:28,bible,False, , , , , ,Abimael,Abimael, ,False
-Sheba_Ophir,"Sheba, Ophir","Sheba, Ophir","Gen 10:28, 29",bible,False, , , , , ,"Saba, Ofir","Sheba, Ofir", ,False
-Havilah,Havilah,Havilah,Gen 10:29,bible,False, , , , , ,Havila,Havila, ,False
+Sheba_Ophir,"Saba, Ofir","Sheba, Ophir","Gen 10:28, 29",bible,False, , , , , ,"Saba, Ofir","Sheba, Ofir", ,False
+Havilah,Havila,Havilah,Gen 10:29,bible,False, , , , , ,Havila,Havila, ,False
 Jobab,Jobab,Jobab,Gen 10:29,bible,False, , , , , ,Jobab,Jobab, ,False
-Ham_fn,1) Egyptians: Psalms 105:23,1) Egyptians: Psalm 105:23,2025-09-22,bible,False, , , , , ,1) Egyptier: Psaltaren 105:23,1) Egyptierna: Psaltaren 105:23, ,False
-Canaan_fn,2) Canaanites: Joshua 13:3,2) Canaanites: Joshua 13:3,2025-09-22,bible,False, , , , , ,2) Kanaanéer: Josua 13:3,2) Kanaaneerna: Josua 13:3, ,False
-Aram_fn,3) Arameans: Hosea 12:12,3) Arameans: Hosea 12:12,2025-09-22,bible,False, , , , , ,3) Araméer: Hosea 12:12,3) Araméerna: Hosea 12:12, ,False
-Elam_fn,4) Elamites: Ezra 4:9,4) Elamites: Ezra 4:9,2025-09-22,bible,False, , , , , ,4) Elamiter: Esra 4:9,4) Elamiterna: Esra 4:9, ,False
-Asshur_fn,5) Assyrians: Ezekiel 27:23,5) Assyrians: Ezekiel 27:23,2025-09-22,bible,False, , , , , ,5) Assyrier: Hesekiel 27:23,5) Assyrierna: Hesekiel 27:23, ,False
-Casluh_fn,6) Philistines: 1 Chronicles 1:12,6) Philistines: 1 Chronicles 1:12,2025-09-22,bible,False, , , , , ,6) Filistéer: 1 Krönikeboken 1:12,6) Filisteerna: 1 Krönikeboken 1:12, ,False
-Cush_fn,7) Ethiopian [Cushite]: 2 Kings 19:9,7) Ethiopians [Cushites]: 2 Kings 19:9,2025-09-22,bible,False, , , , , ,7) Etioper [kushiter]: 2 Konungaboken 19:9,7) Etiopierna [Kushiterna]: 2 Kungaboken 19:9, ,False
-Edom_fn,8) Edomites: Numbers 20:14-17,8) Edomites: Numbers 20:14-17,2025-09-22,bible,False, , , , , ,8) Edoméer: 4 Moseboken 20:14-17,8) Edomiterna: 4 Mosebok 20:14–17, ,False
-Moab_fn,"9) Moabites: Deuteronomy 23:3, 4","9) Moabites: Deuteronomy 23:3, 4",2025-09-22,bible,False, , , , , ,"9) Moabiter: 5 Moseboken 23:3, 4","9) Moabiterna: 5 Mosebok 23:3, 4", ,False
-Ammon_fn,10) Ammonites: Joshua 12:2,10) Ammonites: Joshua 12:2,2025-09-22,bible,False, , , , , ,10) Ammoniter: Josua 12:2,10) Ammoniterna: Josua 12:2, ,False
-Midian_fn,"11) Midianites: Numbers 31:2, 3","11) Midianites: Numbers 31:2, 3",2025-09-22,bible,False, , , , , ,"11) Midjaniter: 4 Moseboken 31:2, 3","11) Midjanterna: 4 Mosebok 31:2, 3", ,False
-Amalek_fn,12) Amalekites: 1 Samuel 15:2,12) Amalekites: 1 Samuel 15:2,2025-09-22,bible,False, , , , , ,12) Amalekiter: 1 Samuelsboken 15:2,12) Amalekiterna: 1 Samuelsboken 15:2, ,False
-Teman_fn,13) Temanites: Job 42:7,13) Temanites: Job 42:7,2025-09-22,bible,False, , , , , ,13) Temaniter: Job 42:7,13) Temaniterna: Job 42:7, ,False
-Sidon_fn,14) Sidonians: Zechariah 9:2,14) Sidonians: Zechariah 9:2,2025-09-22,bible,False, , , , , ,14) Sidonier: Sakarja 9:2,14) Sidonierna: Sakarja 9:2, ,False
-Heth_fn,15) Hittites: Genesis 15:20,15) Hittites: Genesis 15:20,2025-09-22,bible,False, , , , , ,15) Hetiter: 1 Moseboken 15:20,15) Hetiterna: 1 Mosebok 15:20, ,False
-Jebusite_fn,16) Jebusites: Joshua 15:63,16) Jebusites: Joshua 15:63,2025-09-22,bible,False, , , , , ,16) Jebuséer: Josua 15:63,16) Jebusiterna: Josua 15:63, ,False
-Judith,Judith?,Judith?,"Genesis 26:34, 35",bible,False, , , , , ,Judit?,Judit?, ,False
-Lud_fn,17) Lydians: 1 Chronicles 1:17,17) Lydians: 1 Chronicles 1:17,"Jewish Antiquities, I, 143, 144 [vi, 4]",bible,False, , , , , ,17) Lydier: 1 Krönikeboken 1:17,17) Lydierna: 1 Krönikeboken 1:17, ,False
-Ishmael_fn,18) Ishmaelites: Genesis 37:27,18) Ishmaelites: Genesis 37:27,2025-09-22,bible,False, , , , , ,18) Ismaeliter: Första Moseboken 37:27,18) Ismaelerna: 1 Mosebok 37:27, ,False
-Amorite_fn,19) Amorites: Judges 6:10,19) Amorites: Judges 6:10,2025-09-22,bible,False, , , , , ,19) Amoréer: Domarboken 6:10,19) Amoriterna: Domarboken 6:10, ,False
-Hivite_fn,"20) Hivites [Gibeon]: Joshua 9:3, 7","20) Hivites [Gibeon]: Joshua 9:3, 7",Gibeonites,bible,False, , , , , ,"20) Hivéer [Gibeon]: Josua 9:3, 7","20) Hiviterna [Gibeon]: Josua 9:3, 7", ,False
-Cain,Cain,Cain,"Genesis 4:1, son Enoch same name as other",bible,False, , , , , ,Kain,Kain, ,False
+Ham_fn,1) Egyptier: Psaltaren 105:23,1) Egyptians: Psalm 105:23,2025-09-22,bible,False, , , , , ,1) Egyptier: Psaltaren 105:23,1) Egyptierna: Psaltaren 105:23, ,False
+Canaan_fn,2) Kanaanéer: Josua 13:3,2) Canaanites: Joshua 13:3,2025-09-22,bible,False, , , , , ,2) Kanaanéer: Josua 13:3,2) Kanaaneerna: Josua 13:3, ,False
+Aram_fn,3) Araméer: Hosea 12:12,3) Arameans: Hosea 12:12,2025-09-22,bible,False, , , , , ,3) Araméer: Hosea 12:12,3) Araméerna: Hosea 12:12, ,False
+Elam_fn,4) Elamiter: Esra 4:9,4) Elamites: Ezra 4:9,2025-09-22,bible,False, , , , , ,4) Elamiter: Esra 4:9,4) Elamiterna: Esra 4:9, ,False
+Asshur_fn,5) Assyrier: Hesekiel 27:23,5) Assyrians: Ezekiel 27:23,2025-09-22,bible,False, , , , , ,5) Assyrier: Hesekiel 27:23,5) Assyrierna: Hesekiel 27:23, ,False
+Casluh_fn,6) Filistéer: 1 Krönikeboken 1:12,6) Philistines: 1 Chronicles 1:12,2025-09-22,bible,False, , , , , ,6) Filistéer: 1 Krönikeboken 1:12,6) Filisteerna: 1 Krönikeboken 1:12, ,False
+Cush_fn,7) Etioper [kushiter]: 2 Kungaboken 19:9,7) Ethiopians [Cushites]: 2 Kings 19:9,2025-09-22,bible,False, , , , , ,7) Etioper [kushiter]: 2 Konungaboken 19:9,7) Etiopierna [Kushiterna]: 2 Kungaboken 19:9, ,False
+Edom_fn,8) Edomiter: 4 Moseboken 20:14–17,8) Edomites: Numbers 20:14-17,2025-09-22,bible,False, , , , , ,8) Edoméer: 4 Moseboken 20:14-17,8) Edomiterna: 4 Mosebok 20:14–17, ,False
+Moab_fn,"9) Moabiter: 5 Moseboken 23:3, 4","9) Moabites: Deuteronomy 23:3, 4",2025-09-22,bible,False, , , , , ,"9) Moabiter: 5 Moseboken 23:3, 4","9) Moabiterna: 5 Mosebok 23:3, 4", ,False
+Ammon_fn,10) Ammoniter: Josua 12:2,10) Ammonites: Joshua 12:2,2025-09-22,bible,False, , , , , ,10) Ammoniter: Josua 12:2,10) Ammoniterna: Josua 12:2, ,False
+Midian_fn,"11) Midjaniter: 4 Moseboken 31:2, 3","11) Midianites: Numbers 31:2, 3",2025-09-22,bible,False, , , , , ,"11) Midjaniter: 4 Moseboken 31:2, 3","11) Midjanterna: 4 Mosebok 31:2, 3", ,False
+Amalek_fn,12) Amalekiter: 1 Samuelsboken 15:2,12) Amalekites: 1 Samuel 15:2,2025-09-22,bible,False, , , , , ,12) Amalekiter: 1 Samuelsboken 15:2,12) Amalekiterna: 1 Samuelsboken 15:2, ,False
+Teman_fn,13) Temaniter: Job 42:7,13) Temanites: Job 42:7,2025-09-22,bible,False, , , , , ,13) Temaniter: Job 42:7,13) Temaniterna: Job 42:7, ,False
+Sidon_fn,14) Sidonier: Sakarja 9:2,14) Sidonians: Zechariah 9:2,2025-09-22,bible,False, , , , , ,14) Sidonier: Sakarja 9:2,14) Sidonierna: Sakarja 9:2, ,False
+Heth_fn,15) Hetiter: 1 Moseboken 15:20,15) Hittites: Genesis 15:20,2025-09-22,bible,False, , , , , ,15) Hetiter: 1 Moseboken 15:20,15) Hetiterna: 1 Mosebok 15:20, ,False
+Jebusite_fn,16) Jebuséer: Josua 15:63,16) Jebusites: Joshua 15:63,2025-09-22,bible,False, , , , , ,16) Jebuséer: Josua 15:63,16) Jebusiterna: Josua 15:63, ,False
+Judith,Judit?,Judith?,"Genesis 26:34, 35",bible,False, , , , , ,Judit?,Judit?, ,False
+Lud_fn,17) Lydier: 1 Krönikeboken 1:17,17) Lydians: 1 Chronicles 1:17,"Jewish Antiquities, I, 143, 144 [vi, 4]",bible,False, , , , , ,17) Lydier: 1 Krönikeboken 1:17,17) Lydierna: 1 Krönikeboken 1:17, ,False
+Ishmael_fn,18) Ismaeliter: 1 Moseboken 37:27,18) Ishmaelites: Genesis 37:27,2025-09-22,bible,False, , , , , ,18) Ismaeliter: Första Moseboken 37:27,18) Ismaelerna: 1 Mosebok 37:27, ,False
+Amorite_fn,19) Amoréer: Domarboken 6:10,19) Amorites: Judges 6:10,2025-09-22,bible,False, , , , , ,19) Amoréer: Domarboken 6:10,19) Amoriterna: Domarboken 6:10, ,False
+Hivite_fn,"20) Hivéer [Gibeon]: Josua 9:3, 7","20) Hivites [Gibeon]: Joshua 9:3, 7",Gibeonites,bible,False, , , , , ,"20) Hivéer [Gibeon]: Josua 9:3, 7","20) Hiviterna [Gibeon]: Josua 9:3, 7", ,False
+Cain,Kain,Cain,"Genesis 4:1, son Enoch same name as other",bible,False, , , , , ,Kain,Kain, ,False
 Abel,Abel,Abel,Genesis 4:2,bible,False, , , , , ,Abel,Abel, ,False
 Irad,Irad,Irad,Genesis 4:18,bible,False, , , , , ,Irad,Irad, ,False
 Mehujael,Mehujael,Mehujael,Genesis 4:18,bible,False, , , , , ,Mehujael,Mehujael, ,False
-Methushael,Methushael,Methushael,"Genesis 4:18, son Lamech same as other",bible,False, , , , , ,Metusael,Metushael, ,False
+Methushael,Metusael,Methushael,"Genesis 4:18, son Lamech same as other",bible,False, , , , , ,Metusael,Metushael, ,False
 Jabal,Jabal,Jabal,"Genesis 4:20 living in tents, have livestock",bible,False, , , , , ,Jabal,Jabal, ,False
 Jubal,Jubal,Jubal,Genesis 4:21 play harp and pipe,bible,False, , , , , ,Jubal,Jubal, ,False
-Zillah,Zillah,Zillah,"Genesis 4:19, Adah is also a wife of Esau",bible,False, , , , , ,Silla,Silla, ,False
-Tubal-cain,Tubal-cain,Tubal-cain,Genesis 4:22 tool of copper and iron,bible,False, , , , , ,Tubal-Kain,Tubal-Kain, ,False
-Naamah,Naamah,Naamah,Genesis 4:22 his sister,bible,False, , , , , ,Naama,Naama, ,False
-Rehoboam,Rehoboam,Rehoboam,first king of southern kingdom of Juda,A6-A,False, , , , , ,Rehabeam,Rehobeam, ,False
-Abijah,Abijah (Abijam),Abijah (Abijam),"3 years, also Abijam",A6-A,False, , , , , ,Abia (Abiam),Abija (Abijam), ,False
+Zillah,Silla,Zillah,"Genesis 4:19, Adah is also a wife of Esau",bible,False, , , , , ,Silla,Silla, ,False
+Tubal-cain,Tubal-Kain,Tubal-cain,Genesis 4:22 tool of copper and iron,bible,False, , , , , ,Tubal-Kain,Tubal-Kain, ,False
+Naamah,Naama,Naamah,Genesis 4:22 his sister,bible,False, , , , , ,Naama,Naama, ,False
+Rehoboam,Rehabeam,Rehoboam,first king of southern kingdom of Juda,A6-A,False, , , , , ,Rehabeam,Rehobeam, ,False
+Abijah,Abia (Abiam),Abijah (Abijam),"3 years, also Abijam",A6-A,False, , , , , ,Abia (Abiam),Abija (Abijam), ,False
 Asa,Asa,Asa,A6-A,A6-A,False, , , , , ,Asa,Asa, ,False
-Jehoshaphat,Jehoshaphat,Jehoshaphat, ,A6-A,False, , , , , ,Josafat,Josafat, ,False
-Jehoram2,Jehoram,Jehoram, ,A6-A,False, , , , , ,Joram,Joram, ,False
-Ahaziah,Ahaziah,Ahaziah, ,A6-A,False, , , , , ,Ahasja,Ahasja, ,False
-Athaliah,Queen Athaliah,Queen Athaliah,Queen Athaliah,A6-A,False, , , , , ,Drottning Atalja,Drottning Atalja, ,False
-Jehoash,Jehoash,Jehoash, ,A6-A,False, , , , , ,Joas,Joas, ,False
-Amaziah,Amaziah,Amaziah, ,A6-A,False, , , , , ,Amasja,Amasja, ,False
-Uzziah,Uzziah (Azariah),Uzziah (Azariah),also Azariah,A6-A,False, , , , , ,Ussia (Asarja),Ussia (Asarja), ,False
-Jeroboam,Jeroboam,Jeroboam,first king of northern 10-tribe kingdom,A6-A,False, , , , , ,Jerobeam,Jerobeam, ,False
+Jehoshaphat,Josafat,Jehoshaphat, ,A6-A,False, , , , , ,Josafat,Josafat, ,False
+Jehoram2,Joram,Jehoram, ,A6-A,False, , , , , ,Joram,Joram, ,False
+Ahaziah,Ahasja,Ahaziah, ,A6-A,False, , , , , ,Ahasja,Ahasja, ,False
+Athaliah,Drottning Atalja,Queen Athaliah,Queen Athaliah,A6-A,False, , , , , ,Drottning Atalja,Drottning Atalja, ,False
+Jehoash,Joas,Jehoash, ,A6-A,False, , , , , ,Joas,Joas, ,False
+Amaziah,Amasja,Amaziah, ,A6-A,False, , , , , ,Amasja,Amasja, ,False
+Uzziah,Ussia (Asarja),Uzziah (Azariah),also Azariah,A6-A,False, , , , , ,Ussia (Asarja),Ussia (Asarja), ,False
+Jeroboam,Jerobeam,Jeroboam,first king of northern 10-tribe kingdom,A6-A,False, , , , , ,Jerobeam,Jerobeam, ,False
 Nadab,Nadab,Nadab,less than 2,A6-A,False, , , , , ,Nadab,Nadab, ,False
-Baasha,Baasha,Baasha, ,A6-A,False, , , , , ,Basa,Baesa, ,False
-Elah,Elah,Elah, ,A6-A,False, , , , , ,Ela,Ela, ,False
-Zimri,Zimri,Zimri,Only 7 days in ca. 751 BCE,A6-A,False, , , , , ,Simri,Simri, ,False
-OmriTibni,Omri and Tibni together,Omri and Tibni together,4 years Omri and Tibni,A6-A,False, , , , , ,Omri och Tibni tillsammans,Omri och Tibni tillsammans, ,False
-Omri,Omri (alone),Omri (alone),from 947 Omri alone,A6-A,False, , , , , ,Omri (ensam),Omri (ensam), ,False
+Baasha,Basa,Baasha, ,A6-A,False, , , , , ,Basa,Baesa, ,False
+Elah,Ela,Elah, ,A6-A,False, , , , , ,Ela,Ela, ,False
+Zimri,Simri,Zimri,Only 7 days in ca. 751 BCE,A6-A,False, , , , , ,Simri,Simri, ,False
+OmriTibni,Omri och Tibni tillsammans,Omri and Tibni together,4 years Omri and Tibni,A6-A,False, , , , , ,Omri och Tibni tillsammans,Omri och Tibni tillsammans, ,False
+Omri,Omri (ensam),Omri (alone),from 947 Omri alone,A6-A,False, , , , , ,Omri (ensam),Omri (ensam), ,False
 Ahab,Ahab,Ahab, ,A6-A,False, , , , , ,Ahab,Ahab, ,False
-Jehoram,Jehoram,Jehoram, ,A6-A,False, , , , , ,Joram,Joram, ,False
+Jehoram,Joram,Jehoram, ,A6-A,False, , , , , ,Joram,Joram, ,False
 Jehu,Jehu,Jehu, ,A6-A,False, , , , , ,Jehu,Jehu, ,False
-Jehoahaz2,Jeoahaz,Jehoahaz, ,A6-A,False, , , , , ,Joahas,Joahas, ,False
-JehoahazJehoash,Jeoahaz and Jehoash,Jehoahaz and Jehoash,For 3 years Jeoahaz and Jeoash reigned together,A6-A,False, , , , , ,Joahas och Joas,Joahas och Joas, ,False
-Jehoash2,Jehoash (alone),Jehoash (alone),Jehoash (alone),A6-A,False, , , , , ,Joas (ensam),Joas (ensam), ,False
-Jeroboam2,Jeroboam II,Jeroboam II, ,A6-A,False, , , , , ,Jerobeam II,Jerobeam II, ,False
-Elijah,Elijah,Elijah, ,A6-A,False, , , , , ,Elia,Elia, ,False
-Elisha,Elisha,Elisha, ,A6-A,False, , , , , ,Elisha,Elisa, ,False
-Jonah,Jonah,Jonah, ,A6-A,False, , , , , ,Jona,Jona, ,False
+Jehoahaz2,Joahas,Jehoahaz, ,A6-A,False, , , , , ,Joahas,Joahas, ,False
+JehoahazJehoash,Joahas och Joas,Jehoahaz and Jehoash,For 3 years Jeoahaz and Jeoash reigned together,A6-A,False, , , , , ,Joahas och Joas,Joahas och Joas, ,False
+Jehoash2,Joas (ensam),Jehoash (alone),Jehoash (alone),A6-A,False, , , , , ,Joas (ensam),Joas (ensam), ,False
+Jeroboam2,Jerobeam II,Jeroboam II, ,A6-A,False, , , , , ,Jerobeam II,Jerobeam II, ,False
+Elijah,Elia,Elijah, ,A6-A,False, , , , , ,Elia,Elia, ,False
+Elisha,Elisa,Elisha, ,A6-A,False, , , , , ,Elisha,Elisa, ,False
+Jonah,Jona,Jonah, ,A6-A,False, , , , , ,Jona,Jona, ,False
 Amos,Amos,Amos, ,A6-A,False, , , , , ,Amos,Amos, ,False
 Joel,Joel,Joel, ,A6-A,False, , , , , ,Joel,Joel, ,False
-Jotham,Jotham,Jotham,A6-B,A6-B,False, , , , , ,Jotam,Jotam, ,False
-Ahaz,Ahaz,Ahaz, ,A6-B,False, , , , , ,Ahas,Ahas, ,False
-Hezekiah,Hezekiah,Hezekiah, ,A6-B,False, , , , , ,Hiskia,Hiskia, ,False
-Manasseh,Manasseh,Manasseh, ,A6-B,False, , , , , ,Manasse,Manasse, ,False
+Jotham,Jotam,Jotham,A6-B,A6-B,False, , , , , ,Jotam,Jotam, ,False
+Ahaz,Ahas,Ahaz, ,A6-B,False, , , , , ,Ahas,Ahas, ,False
+Hezekiah,Hiskia,Hezekiah, ,A6-B,False, , , , , ,Hiskia,Hiskia, ,False
+Manasseh,Manasse,Manasseh, ,A6-B,False, , , , , ,Manasse,Manasse, ,False
 Amon,Amon,Amon, ,A6-B,False, , , , , ,Amon,Amon, ,False
-Josiah,Josiah,Josiah, ,A6-B,False, , , , , ,Josia,Josia, ,False
-Jehoahaz,Jehoahaz,Jehoahaz,Only 3 months,A6-B,False, , , , , ,Joahas,Joahas, ,False
-Jehoiakim,Jehoiakim,Jehoiakim, ,A6-B,False, , , , , ,Jojakim,Jojakim, ,False
-Jehoiachin,Jehoiachin,Jehoiachin,Only 3 months 10 days,A6-B,False, , , , , ,Jojakin,Jojakin, ,False
-Zedekiah,Zedekiah,Zedekiah, ,A6-B,False, , , , , ,Sidkia,Sidkia, ,False
-Zechariah,Zechariah,Zechariah,"reign only recorded 6 months, probably only established 792 BCE",A6-B,False, , , , , ,Sakarja,Sakarja, ,False
-Shallum,Schallum,Shallum,only one month,A6-B,False, , , , , ,Shallum,Schallum, ,False
+Josiah,Josia,Josiah, ,A6-B,False, , , , , ,Josia,Josia, ,False
+Jehoahaz,Joahas,Jehoahaz,Only 3 months,A6-B,False, , , , , ,Joahas,Joahas, ,False
+Jehoiakim,Jojakim,Jehoiakim, ,A6-B,False, , , , , ,Jojakim,Jojakim, ,False
+Jehoiachin,Jojakin,Jehoiachin,Only 3 months 10 days,A6-B,False, , , , , ,Jojakin,Jojakin, ,False
+Zedekiah,Sidkia,Zedekiah, ,A6-B,False, , , , , ,Sidkia,Sidkia, ,False
+Zechariah,Sakarja,Zechariah,"reign only recorded 6 months, probably only established 792 BCE",A6-B,False, , , , , ,Sakarja,Sakarja, ,False
+Shallum,Sallum,Shallum,only one month,A6-B,False, , , , , ,Shallum,Schallum, ,False
 Menahem,Menahem,Menahem, ,A6-B,False, , , , , ,Menahem,Menahem, ,False
-Pekahiah,Pekahiah,Pekahiah, ,A6-B,False, , , , , ,Pekahja,Pekahja, ,False
+Pekahiah,Pekahja,Pekahiah, ,A6-B,False, , , , , ,Pekahja,Pekahja, ,False
 Pekah,Pekah,Pekah, ,A6-B,False, , , , , ,Pekah,Pekah, ,False
-Hoshea,Hoshea,Hoshea,9 years from c. 748,A6-B,False, , , , , ,Hosea,Hoshea, ,False
+Hoshea,Hosea,Hoshea,9 years from c. 748,A6-B,False, , , , , ,Hosea,Hoshea, ,False
 Hosea,Hosea,Hosea, ,A6-B,False, , , , , ,Hosea,Hosea, ,False
-Isaiah,Isaiah,Isaiah, ,A6-B,False, , , , , ,Jesaja,Jesaja, ,False
-Micah,Micah,Micah, ,A6-B,False, , , , , ,Mika,Mika, ,False
-Zephaniah,Zephaniah,Zephaniah, ,A6-B,False, , , , , ,Sefanja,Sefanja, ,False
+Isaiah,Jesaja,Isaiah, ,A6-B,False, , , , , ,Jesaja,Jesaja, ,False
+Micah,Mika,Micah, ,A6-B,False, , , , , ,Mika,Mika, ,False
+Zephaniah,Sefanja,Zephaniah, ,A6-B,False, , , , , ,Sefanja,Sefanja, ,False
 Nahum,Nahum,Nahum, ,A6-B,False, , , , , ,Nahum,Nahum, ,False
-Jeremiah,Jeremiah,Jeremiah, ,A6-B,False, , , , , ,Jeremia,Jeremia, ,False
-Habakkuk,Habakuk,Habakkuk, ,A6-B,False, , , , , ,Habackuk,Habakuk, ,False
+Jeremiah,Jeremia,Jeremiah, ,A6-B,False, , , , , ,Jeremia,Jeremia, ,False
+Habakkuk,Habackuk,Habakkuk, ,A6-B,False, , , , , ,Habackuk,Habakuk, ,False
 Daniel,Daniel,Daniel, ,A6-B,False, , , , , ,Daniel,Daniel, ,False
-Ezekiel,Ezekiel,Ezekiel, ,A6-B,False, , , , , ,Hesekiel,Hesekiel, ,False
-Obadiah,Obadiah,Obadiah, ,A6-B,False, , , , , ,Obadja,Obadja, ,False
-Babylon,"Daniel 2:32, 36-38; 7:4","Daniel 2:32, 36-38; 7:4", ,B9,False, , , , , ,"Daniel 2:32, 36-38; 7:4","Daniel 2:32, 36–38; 7:4", ,False
+Ezekiel,Hesekiel,Ezekiel, ,A6-B,False, , , , , ,Hesekiel,Hesekiel, ,False
+Obadiah,Obadja,Obadiah, ,A6-B,False, , , , , ,Obadja,Obadja, ,False
+Babylon,"Daniel 2:32, 36–38; 7:4","Daniel 2:32, 36-38; 7:4", ,B9,False, , , , , ,"Daniel 2:32, 36-38; 7:4","Daniel 2:32, 36–38; 7:4", ,False
 Medopersia,"Daniel 2:32, 39; 7:5","Daniel 2:32, 39; 7:5", ,B9,False, , , , , ,"Daniel 2:32, 39; 7:5","Daniel 2:32, 39; 7:5", ,False
 Greece,"Daniel 2:32, 39; 7:6","Daniel 2:32, 39; 7:6", ,B9,False, , , , , ,"Daniel 2:32, 39; 7:6","Daniel 2:32, 39; 7:6", ,False
 Rome,"Daniel 2:33, 40; 7:7","Daniel 2:33, 40; 7:7", ,B9,False, , , , , ,"Daniel 2:33, 40; 7:7","Daniel 2:33, 40; 7:7", ,False
-Angloamerica,"Daniel 2:33, 41-43","Daniel 2:33, 41-43", ,B9,False, , , , , ,"Daniel 2:33, 41-43","Daniel 2:33, 41–43", ,False
+Angloamerica,"Daniel 2:33, 41–43","Daniel 2:33, 41-43", ,B9,False, , , , , ,"Daniel 2:33, 41-43","Daniel 2:33, 41–43", ,False
 Babylon_c,Babylon,Babylon, ,B9,False, , , , , ,Babylon,Babylon, ,False
-Medopersia_c,Medo-Persia,Medo-Persia, ,B9,False, , , , , ,Medo-Persien,Medo-Persien, ,False
-Greece_c,Greece,Greece, ,B9,False, , , , , ,Grekland,Grekland, ,False
-Rome_c,Rome,Rome, ,B9,False, , , , , ,Rom,Rom, ,False
-Angloamerica_c,Anglo-America,Anglo-America, ,B9,False, , , , , ,Anglo-Amerika,Angloamerika, ,False
-daniel2_1,King Nebuchadnezzar,King Nebuchadnezzar,607 BCE,B9,False, , , , , ,Kung Nebukadnessar,Kung Nebukadnessar, ,False
-daniel2_2,destroys Jerusalem,destroys Jerusalem,appendix B9,B9,False, , , , , ,förstör Jerusalem,förstör Jerusalem, ,False
-daniel2_3,Conquers Babylon,Conquers Babylon,539 BCE,B9,False, , , , , ,Erövrar Babylon,Erövrar Babylon, ,False
-daniel2_4,Cyrus decrees return,Cyrus decrees return,537 BCE,B9,False, , , , , ,Cyrus utfärdar dekret om återvändande,Kyros utfärdar tillstånd för återvändande, ,False
-daniel2_5,of Jews to Jerusalem,of Jews to Jerusalem, ,B9,False, , , , , ,för judarna till Jerusalem,av judar till Jerusalem, ,False
-daniel2_6,Alexander the Great,Alexander the Great,331 BCE,B9,False, , , , , ,Alexander den store,Alexander den store, ,False
-daniel2_7,conquers Persia,conquers Persia, ,B9,False, , , , , ,erövrar Persien,erövrar Persien, ,False
-daniel2_8,Rules over Israel,Rules over Israel,63 BCE,B9,False, , , , , ,Härskar över Israel,Regerar över Israel, ,False
-daniel2_9,Destroys Jerusalem,Destroys Jerusalem,70 CE,B9,False, , , , , ,Förstör Jerusalem,Förstör Jerusalem, ,False
-daniel2_10,"During World War I,","During World War I,",1914-1918 CE,B9,False, , , , , ,Under första världskriget,"Under första världskriget,", ,False
-daniel2_11,Anglo-American World Power,Anglo-American World Power, ,B9,False, , , , , ,Anglo-amerikansk världsmakt,den angloamerikanska världsmakten, ,False
-daniel2_12,comes into being,comes into being,End 4.2,B9,False, , , , , ,uppstår,uppstår, ,False
-607BCE,607 B.C.E.,607 B.C.E.,accommodate for language,B9,False, , , , , ,607 f.v.t.,607 f.v.t., ,False
-539BCE,539 B.C.E.,539 B.C.E.,systems in style:,B9,False, , , , , ,539 f.v.t.,539 f.v.t., ,False
-537BCE,537 B.C.E.,537 B.C.E.,>>year 537 before time<<,B9,False, , , , , ,537 f.v.t.,537 f.v.t., ,False
-331BCE,331 B.C.E.,331 B.C.E.,so they need a word,B9,False, , , , , ,331 f.v.t.,331 f.v.t., ,False
-63BCE,63 B.C.E.,63 B.C.E.,prior to the year,B9,False, , , , , ,63 f.v.t.,63 f.v.t., ,False
-70CE,70 C.E.,70 C.E.,and something,B9,False, , , , , ,70 v.t.,70 v.t., ,False
-1914CE,1914-1918 C.E.,1914-1918 C.E.,after the year,B9,False, , , , , ,1914–1918 v.t.,1914–1918 v.t., ,False
-7times,Revelation 12:9,Revelation 12:9, ,scripture,False, , , , , ,Uppenbarelseboken 12:9,Uppenbarelseboken 12:9, ,False
-affliction2,Acts 7:6,Acts 7:6, ,scripture,False, , , , , ,Apostlagärningarna 7:6,Apostlagärningarna 7:6, ,False
-eastern-zhou,770-256 BC,770-256 B.C.E., ,span_bc,False, , , , , ,770–256 f.v.t.,770–256 f.Kr., ,False
-430years,1943 – 1513 B.C.E.,1943 – 1513 B.C.E., ,span_bce,False, , , , , ,1943–1513 f.v.t.,1943 – 1513 f.v.t., ,False
-eastern-han,25-220 CE,25-220 C.E., ,span_ce,False, , , , , ,25–220 v.t.,25–220 v.t., ,False
-northern-dynasties,368-581 CE,368-581 C.E., ,span_ce,False, , , , , ,368–581 v.t.,368–581 v.t., ,False
-southern-dynasties,420-589 CE,420-589 C.E., ,span_ce,False, , , , , ,420–589 v.t.,420–589 v.t., ,False
+Medopersia_c,Medo-Persien,Medo-Persia, ,B9,False, , , , , ,Medo-Persien,Medo-Persien, ,False
+Greece_c,Grekland,Greece, ,B9,False, , , , , ,Grekland,Grekland, ,False
+Rome_c,Rom,Rome, ,B9,False, , , , , ,Rom,Rom, ,False
+Angloamerica_c,Anglo-Amerika,Anglo-America, ,B9,False, , , , , ,Anglo-Amerika,Angloamerika, ,False
+daniel2_1,Kung Nebukadnessar,King Nebuchadnezzar,607 BCE,B9,False, , , , , ,Kung Nebukadnessar,Kung Nebukadnessar, ,False
+daniel2_2,förstör Jerusalem,destroys Jerusalem,appendix B9,B9,False, , , , , ,förstör Jerusalem,förstör Jerusalem, ,False
+daniel2_3,Erövrar Babylon,Conquers Babylon,539 BCE,B9,False, , , , , ,Erövrar Babylon,Erövrar Babylon, ,False
+daniel2_4,Kyros utfärdar dekret om återvändande,Cyrus decrees return,537 BCE,B9,False, , , , , ,Cyrus utfärdar dekret om återvändande,Kyros utfärdar tillstånd för återvändande, ,False
+daniel2_5,för judarna till Jerusalem,of Jews to Jerusalem, ,B9,False, , , , , ,för judarna till Jerusalem,av judar till Jerusalem, ,False
+daniel2_6,Alexander den store,Alexander the Great,331 BCE,B9,False, , , , , ,Alexander den store,Alexander den store, ,False
+daniel2_7,erövrar Persien,conquers Persia, ,B9,False, , , , , ,erövrar Persien,erövrar Persien, ,False
+daniel2_8,Härskar över Israel,Rules over Israel,63 BCE,B9,False, , , , , ,Härskar över Israel,Regerar över Israel, ,False
+daniel2_9,Förstör Jerusalem,Destroys Jerusalem,70 CE,B9,False, , , , , ,Förstör Jerusalem,Förstör Jerusalem, ,False
+daniel2_10,Under första världskriget,"During World War I,",1914-1918 CE,B9,False, , , , , ,Under första världskriget,"Under första världskriget,", ,False
+daniel2_11,Det anglo-amerikanska världsväldet,Anglo-American World Power, ,B9,False, , , , , ,Anglo-amerikansk världsmakt,den angloamerikanska världsmakten, ,False
+daniel2_12,uppstår,comes into being,End 4.2,B9,False, , , , , ,uppstår,uppstår, ,False
+607BCE,607 f.v.t.,607 B.C.E.,accommodate for language,B9,False, , , , , ,607 f.v.t.,607 f.v.t., ,False
+539BCE,539 f.v.t.,539 B.C.E.,systems in style:,B9,False, , , , , ,539 f.v.t.,539 f.v.t., ,False
+537BCE,537 f.v.t.,537 B.C.E.,>>year 537 before time<<,B9,False, , , , , ,537 f.v.t.,537 f.v.t., ,False
+331BCE,331 f.v.t.,331 B.C.E.,so they need a word,B9,False, , , , , ,331 f.v.t.,331 f.v.t., ,False
+63BCE,63 f.v.t.,63 B.C.E.,prior to the year,B9,False, , , , , ,63 f.v.t.,63 f.v.t., ,False
+70CE,70 v.t.,70 C.E.,and something,B9,False, , , , , ,70 v.t.,70 v.t., ,False
+1914CE,1914–1918 v.t.,1914-1918 C.E.,after the year,B9,False, , , , , ,1914–1918 v.t.,1914–1918 v.t., ,False
+7times,Uppenbarelseboken 12:9,Revelation 12:9, ,scripture,False, , , , , ,Uppenbarelseboken 12:9,Uppenbarelseboken 12:9, ,False
+affliction2,Apostlagärningarna 7:6,Acts 7:6, ,scripture,False, , , , , ,Apostlagärningarna 7:6,Apostlagärningarna 7:6, ,False
+eastern-zhou,770–256 f.v.t.,770-256 B.C.E., ,span_bc,False, , , , , ,770–256 f.v.t.,770–256 f.Kr., ,False
+430years,1943–1513 f.v.t.,1943 – 1513 B.C.E., ,span_bce,False, , , , , ,1943–1513 f.v.t.,1943 – 1513 f.v.t., ,False
+eastern-han,25–220 v.t.,25-220 C.E., ,span_ce,False, , , , , ,25–220 v.t.,25–220 v.t., ,False
+northern-dynasties,368–581 v.t.,368-581 C.E., ,span_ce,False, , , , , ,368–581 v.t.,368–581 v.t., ,False
+southern-dynasties,420–589 v.t.,420-589 C.E., ,span_ce,False, , , , , ,420–589 v.t.,420–589 v.t., ,False
 khmer_empire,804 – 1431,804 – 1431, ,timespan,True, , , , , , , , ,False
 byzantine_empire,330 – 1453,330 – 1453, ,timespan,True, , , , , , , , ,False
 ottoman_empire,1299 – 1922,1299 – 1922, ,timespan,True, , , , , , , , ,False
@@ -497,47 +497,47 @@ meiji,1868 – 1912,1868 – 1912, ,timespan,True, , , , , , , , ,False
 Julius,Julius,Julius, ,wiki,False, , , , , ,Julius,Julius, ,False
 Caligula,Caligula,Caligula, ,wiki,False, , , , , ,Caligula,Caligula, ,False
 Nero,Nero,Nero, ,wiki,False, , , , , ,Nero,Nero, ,False
-Galba-Otho-Vitellius,"Galba, Otho and Vitellius (Year of the Four Emperors)","Galba, Otho and Vitellius (Year of the Four Emperors)", ,wiki,False, , , , , ,"Galba, Otho och Vitellius (de fyra kejsarnas år)","Galba, Otho och Vitellius (Fyra kejsarnas år)", ,False
-Vespasian,Vespasian,Vespasian, ,wiki,False, , , , , ,Vespasianus,Vespasianus, ,False
+Galba-Otho-Vitellius,"Galba, Otho och Vitellius (de fyra kejsarnas år)","Galba, Otho and Vitellius (Year of the Four Emperors)", ,wiki,False, , , , , ,"Galba, Otho och Vitellius (de fyra kejsarnas år)","Galba, Otho och Vitellius (Fyra kejsarnas år)", ,False
+Vespasian,Vespasianus,Vespasian, ,wiki,False, , , , , ,Vespasianus,Vespasianus, ,False
 covid19,Covid-19,Covid-19, ,wiki,False, , , , , ,Covid-19,Covid-19, ,False
-nicaea1,First Council of Nicaea,First Council of Nicaea, ,wiki,False, , , , , ,Första konciliet i Nicaea,Första kyrkomötet i Nicaea, ,False
-oxyrhynchus,Oxyrhynchus Papyri,Oxyrhynchus Papyri, ,wiki,False, , , , , ,Oxyrhynchus-papyrusarna,Oxyrhynchus-papyrerna, ,False
+nicaea1,Första konciliet i Nicaea,First Council of Nicaea, ,wiki,False, , , , , ,Första konciliet i Nicaea,Första kyrkomötet i Nicaea, ,False
+oxyrhynchus,Oxyrhynchus-papyrerna,Oxyrhynchus Papyri, ,wiki,False, , , , , ,Oxyrhynchus-papyrusarna,Oxyrhynchus-papyrerna, ,False
 p52,Papyrus P52,Papyrus P52, ,wiki,False, , , , , ,Papyrus P52,Papyrus P52, ,False
-qing-dynasty_c,Qing dynasty,Qing dynasty,1636-1912,wiki,False, , , , , ,Qingdynastin,Qing-dynastin, ,False
-ming-dynasty_c,Ming dynasty in imperial China,Ming dynasty in imperial China,1368-1644,wiki,False, , , , , ,Mingdynastin i det kejserliga Kina,Mingdynastin i kejsartidens Kina, ,False
-yuan-dynasty_c,Yuan,Yuan,1271-1368,wiki,False, , , , , ,Yuandynastin,Yuan, ,False
-southern-song_c,Southern Song,Southern Song,1127-1279,wiki,False, , , , , ,Södra Songdynastin,Södra Song, ,False
-northern-song_c,Northern Song,Northern Song,960-1127,wiki,False, , , , , ,Norra Song,Norra Song, ,False
-western-xia_c,Western Xia,Western Xia,1038-1227,wiki,False, , , , , ,Västra Xia,Västra Xia, ,False
+qing-dynasty_c,Qingdynastin,Qing dynasty,1636-1912,wiki,False, , , , , ,Qingdynastin,Qing-dynastin, ,False
+ming-dynasty_c,Mingdynastin i det kejserliga Kina,Ming dynasty in imperial China,1368-1644,wiki,False, , , , , ,Mingdynastin i det kejserliga Kina,Mingdynastin i kejsartidens Kina, ,False
+yuan-dynasty_c,Yuandynastin,Yuan,1271-1368,wiki,False, , , , , ,Yuandynastin,Yuan, ,False
+southern-song_c,Södra Song,Southern Song,1127-1279,wiki,False, , , , , ,Södra Songdynastin,Södra Song, ,False
+northern-song_c,Norra Song,Northern Song,960-1127,wiki,False, , , , , ,Norra Song,Norra Song, ,False
+western-xia_c,Västra Xia,Western Xia,1038-1227,wiki,False, , , , , ,Västra Xia,Västra Xia, ,False
 Copernicus,Nicolaus Copernicus,Nicolaus Copernicus, ,wiki,False, , , , , ,Nicolaus Copernicus,Nikolaus Kopernikus, ,False
 Galileo,Galileo Galilei,Galileo Galilei,Galileo di Vincenzo Bonaiuti de' Galilei,wiki,False, , , , , ,Galileo Galilei,Galileo Galilei, ,False
 Newton,Isaac Newton,Isaac Newton, ,wiki,False, , , , , ,Isaac Newton,Isaac Newton, ,False
-shang-dynasty_c,Shang dynasty,Shang dynasty,c. 1600-1046 BC,wiki,False, , , , , ,Shangdynastin,Shangdynastin, ,False
-western-zhou_c,Western Zhou,Western Zhou,c. 1046-771 BC,wiki,False, , , , , ,Västra Zhou,Västra Zhou, ,False
-eastern-zhou_c,Eastern Zhou,Eastern Zhou,770-256 BC,wiki,False, , , , , ,Östra Zhou,Östra Zhou, ,False
-western-han_c,Western Han,Western Han,207 BC – 9 CE,wiki,False, , , , , ,Västra Han,Västra Han, ,False
-eastern-han_c,Eastern Han,Eastern Han,25-220 CE,wiki,False, , , , , ,Östra Han,Östra Han, ,False
-three-kingdoms_c,China,China,Three kingdoms 220-280 CE,wiki,False, , , , , ,Kina,Kina, ,False
-sixteen-kingdoms_c,China,China,Sixteen kingdoms 304-439 CE,wiki,False, , , , , ,Kina,Kina, ,False
-northern-dynasties_c,Northern dynasties,Northern dynasties,368-581 CE,wiki,False, , , , , ,Norra dynastierna,Nordliga dynastier, ,False
-southern-dynasties_c,Southern dynasties,Southern dynasties,420-589 CE,wiki,False, , , , , ,Södra dynastierna,Sydliga dynastier, ,False
-tang-dynasty2_c,Tang dynasty,Tang dynasty,"618-690, 705-907",wiki,False, , , , , ,Tangdynastin,Tangdynastin, ,False
-byzantine_empire_c,Byzantine Empire,Byzantine Empire,330–1453 ,wiki,False, , , , , ,Bysantinska riket,Bysantinska riket, ,False
-ottoman_empire_c,Ottoman Empire,Ottoman Empire,1299–1922,wiki,False, , , , , ,Osmanska riket,Osmanska riket, ,False
-Genghis,Genghis Khan,Genghis Khan,c. 1162 – August 1227,wiki,False, , , , , ,Djingis khan,Djingis Khan, ,False
-inca_empire_c,Inca empire,Inca Empire, ,wiki,False, , , , , ,Inkariket,Inkariket, ,False
-gupta_empire_c,Gupta Empire,Gupta Empire, ,wiki,False, , , , , ,Guptariket,Guptariket, ,False
+shang-dynasty_c,Shangdynastin,Shang dynasty,c. 1600-1046 BC,wiki,False, , , , , ,Shangdynastin,Shangdynastin, ,False
+western-zhou_c,Västra Zhou,Western Zhou,c. 1046-771 BC,wiki,False, , , , , ,Västra Zhou,Västra Zhou, ,False
+eastern-zhou_c,Östra Zhou,Eastern Zhou,770-256 BC,wiki,False, , , , , ,Östra Zhou,Östra Zhou, ,False
+western-han_c,Västra Han,Western Han,207 BC – 9 CE,wiki,False, , , , , ,Västra Han,Västra Han, ,False
+eastern-han_c,Östra Han,Eastern Han,25-220 CE,wiki,False, , , , , ,Östra Han,Östra Han, ,False
+three-kingdoms_c,Kina,China,Three kingdoms 220-280 CE,wiki,False, , , , , ,Kina,Kina, ,False
+sixteen-kingdoms_c,Kina,China,Sixteen kingdoms 304-439 CE,wiki,False, , , , , ,Kina,Kina, ,False
+northern-dynasties_c,Norra dynastierna,Northern dynasties,368-581 CE,wiki,False, , , , , ,Norra dynastierna,Nordliga dynastier, ,False
+southern-dynasties_c,Södra dynastierna,Southern dynasties,420-589 CE,wiki,False, , , , , ,Södra dynastierna,Sydliga dynastier, ,False
+tang-dynasty2_c,Tangdynastin,Tang dynasty,"618-690, 705-907",wiki,False, , , , , ,Tangdynastin,Tangdynastin, ,False
+byzantine_empire_c,Bysantinska riket,Byzantine Empire,330–1453 ,wiki,False, , , , , ,Bysantinska riket,Bysantinska riket, ,False
+ottoman_empire_c,Osmanska riket,Ottoman Empire,1299–1922,wiki,False, , , , , ,Osmanska riket,Osmanska riket, ,False
+Genghis,Djingis khan,Genghis Khan,c. 1162 – August 1227,wiki,False, , , , , ,Djingis khan,Djingis Khan, ,False
+inca_empire_c,Inkariket,Inca Empire, ,wiki,False, , , , , ,Inkariket,Inkariket, ,False
+gupta_empire_c,Guptariket,Gupta Empire, ,wiki,False, , , , , ,Guptariket,Guptariket, ,False
 Teotihuacan_c,Teotihuacan,Teotihuacan, ,wiki,False, , , , , ,Teotihuacan,Teotihuacan, ,False
-Abbasid_c,Abbasid Caliphate,Abbasid Caliphate, ,wiki,False, , , , , ,Abbasidkalifatet,Abbasidkalifatet, ,False
-Mamluk_c,Mamluk Sultanate,Mamluk Sultanate, ,wiki,False, , , , , ,Mamluksultanatet,Mamluksultanatet, ,False
+Abbasid_c,Abbasidkalifatet,Abbasid Caliphate, ,wiki,False, , , , , ,Abbasidkalifatet,Abbasidkalifatet, ,False
+Mamluk_c,Mamluksultanatet,Mamluk Sultanate, ,wiki,False, , , , , ,Mamluksultanatet,Mamluksultanatet, ,False
 Al-Ghazali,Al-Ghazali,Al-Ghazali,2024-07-30,wiki,False, , , , , ,Al-Ghazali,Al-Ghazali, ,False
-wulfila,Wulfila Bible,Wulfila Bible,2025-09-20,wiki,False, , , , , ,Wulfilabibeln,Wulfilabibeln, ,False
-tran_dynasty_c,Trần dynasty,Trần dynasty,1225–1400,wiki,False, , , , , ,Trândynastin,Trần-dynastin, ,False
-le_dynasty_c,Lê dynasty,Lê dynasty,1428-1527,wiki,False, , , , , ,Lêdynastin,Lê-dynastin, ,False
-revival_le_dynasty_c,Trịnh lords and Nguyễn lords,Trịnh lords and Nguyễn lords,"Nhà Lê trung hưng, Revival Lê dynasty 1533–1789 ",wiki,False, , , , , ,Trịnh-herrarna och Nguyễnherrarna,Trịnh-herrarna och Nguyễn-herrarna, ,False
-seljuk_empire_c,Seljuk empire,Seljuk Empire, ,wiki,False, , , , , ,Seldjukiska riket,Seljukiska riket, ,False
-vandals_c,Vandals,Vandals, ,wiki,False, , , , , ,Vandaler,Vandalerna, ,False
-lombard_c,Lombard Kingdom,Lombard Kingdom,2025-10-13,wiki,False, , , , , ,Langobardiska kungariket,Lombardernas rike, ,False
+wulfila,Wulfilabibeln,Wulfila Bible,2025-09-20,wiki,False, , , , , ,Wulfilabibeln,Wulfilabibeln, ,False
+tran_dynasty_c,Trần-dynastin,Trần dynasty,1225–1400,wiki,False, , , , , ,Trândynastin,Trần-dynastin, ,False
+le_dynasty_c,Lêdynastin,Lê dynasty,1428-1527,wiki,False, , , , , ,Lêdynastin,Lê-dynastin, ,False
+revival_le_dynasty_c,Trịnh-herrarna och Nguyễn-herrarna,Trịnh lords and Nguyễn lords,"Nhà Lê trung hưng, Revival Lê dynasty 1533–1789 ",wiki,False, , , , , ,Trịnh-herrarna och Nguyễnherrarna,Trịnh-herrarna och Nguyễn-herrarna, ,False
+seljuk_empire_c,Seldjukiska riket,Seljuk Empire, ,wiki,False, , , , , ,Seldjukiska riket,Seljukiska riket, ,False
+vandals_c,Vandaler,Vandals, ,wiki,False, , , , , ,Vandaler,Vandalerna, ,False
+lombard_c,Langobardiska kungariket,Lombard Kingdom,2025-10-13,wiki,False, , , , , ,Langobardiska kungariket,Lombardernas rike, ,False
 people,people,people, ,deprecated,False, , , , , , , , ,False
 judges,judges,judges, ,deprecated,False, , , , , , , , ,False
 prophets,prophets,prophets, ,deprecated,False, , , , , , , , ,False
