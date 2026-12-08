@@ -2,6 +2,8 @@
 
 This folder tracks the 2026 quality audit of translation dictionaries (`db/dictionary_<lang>.csv`) and the English source (`db/dictionary_en.csv` + `db/dictionary_reference.csv`) on branch `6.12`, plus reusable review instructions distilled from Batch 1 so future batches can follow the same methodology.
 
+> **Completion Status:** **56 / 56** language dictionaries (**Batches 1–4** + English reference source) have now been audited, applied, structurally/Unicode-verified, and PDF-rendered cleanly on branch `6.12`.
+
 ---
 
 ## 1. Review Status (Batch 1 — 8 Languages + Reference Source)
@@ -71,6 +73,30 @@ Every dictionary on `6.12` has **572 data rows** (**539 active**, 33 `deprecated
 - **Base populations (`be`, `sv`, `ha`, `tr`):** Populated untranslated English `text` rows from audited `claude` (`be`, `ha`, `tr`) and `gemini` (`sv`) bases with JW NWT overrides, preserving intentional SOV/layout rows (`L19`/`L50`).
 - **Kikongo (`kg`):** Replaced 247 Swahili-copied rows and populated all 89 blank active rows from verified `jw.org/kg` Kikongo.
 - **RTL & typography:** Converted active numeric digits to native Eastern Arabic-Indic (`٠–٩`) in `ar` and native Persian (`۰–۹`) in `fa` (keeping `L2 version = '6.12'` and `L505 P52` ASCII), preserved valid Hebrew nikud in `he` and intentional ZWNJ (`\u200c`) in `ur`/`fa`, applied Hungarian phonetic Chinese dynasties in `hu`, restored cuneiform signs in `pl` (0/3 → 3/3) and `hu` (2/3 → 3/3), and fixed pre-existing blank `daniel2_shift` (`' '` → `'0'`) in `bg` and `pl` so all 34 Batch 3 PDFs render cleanly.
+
+## Batch 4 Review Status (16 Languages — South Asian, East/SE Asian & Pacific)
+
+| Language | File | `checked=True` (before audit) | Status | Rows Changed | Commit | Review Log |
+|---|---|---:|---|---:|---|---|
+| **Bengali** (`bn`) | [dictionary_bn.csv](../dictionary_bn.csv) | 26 / 539 | **Applied & Pushed** | 216 updated | `0394e91` | [dictionary_bn_review.md](./dictionary_bn_review.md) |
+| **Hindi** (`hi`) | [dictionary_hi.csv](../dictionary_hi.csv) | 26 / 539 | **Applied & Pushed** | 188 updated | `141dfbf` | [dictionary_hi_review.md](./dictionary_hi_review.md) |
+| **Punjabi** (`pa`) | [dictionary_pa.csv](../dictionary_pa.csv) | 27 / 539 | **Applied & Pushed** | 325 updated | `aee062a` | [dictionary_pa_review.md](./dictionary_pa_review.md) |
+| **Kannada** (`kn`) | [dictionary_kn.csv](../dictionary_kn.csv) | 26 / 539 | **Applied & Pushed** | 509 updated | `4043a11` | [dictionary_kn_review.md](./dictionary_kn_review.md) |
+| **Malayalam** (`ml`) | [dictionary_ml.csv](../dictionary_ml.csv) | 26 / 539 | **Applied & Pushed** | 509 updated | `f7d87ec` | [dictionary_ml_review.md](./dictionary_ml_review.md) |
+| **Marathi** (`mr`) | [dictionary_mr.csv](../dictionary_mr.csv) | 26 / 539 | **Applied & Pushed** | 536 updated | `342f61b` | [dictionary_mr_review.md](./dictionary_mr_review.md) |
+| **Tamil** (`ta`) | [dictionary_ta.csv](../dictionary_ta.csv) | 26 / 539 | **Applied & Pushed** | 509 updated | `ebe411f` | [dictionary_ta_review.md](./dictionary_ta_review.md) |
+| **Telugu** (`te`) | [dictionary_te.csv](../dictionary_te.csv) | 26 / 539 | **Applied & Pushed** | 509 updated | `804f7c3` | [dictionary_te_review.md](./dictionary_te_review.md) |
+| **Mongolian** (`mn`) | [dictionary_mn.csv](../dictionary_mn.csv) | 33 / 539 | **Applied & Pushed** | 180 updated | `1400dba` | [dictionary_mn_review.md](./dictionary_mn_review.md) |
+| **Cantonese** (`yue`) | [dictionary_yue.csv](../dictionary_yue.csv) | 28 / 539 | **Applied & Pushed** | 350 updated | `568300d` | [dictionary_yue_review.md](./dictionary_yue_review.md) |
+| **Indonesian** (`id`) | [dictionary_id.csv](../dictionary_id.csv) | 38 / 539 | **Applied & Pushed** | 190 updated | `c2cd121` | [dictionary_id_review.md](./dictionary_id_review.md) |
+| **Malay** (`ms`) | [dictionary_ms.csv](../dictionary_ms.csv) | 192 / 539 | **Applied & Pushed** | 230 updated | `c281ff0` | [dictionary_ms_review.md](./dictionary_ms_review.md) |
+| **Thai** (`th`) | [dictionary_th.csv](../dictionary_th.csv) | 56 / 539 | **Applied & Pushed** | 219 updated | `bed459c` | [dictionary_th_review.md](./dictionary_th_review.md) |
+| **Javanese** (`jv`) | [dictionary_jv.csv](../dictionary_jv.csv) | 26 / 539 | **Applied & Pushed** | 432 updated | `7bef95c` | [dictionary_jv_review.md](./dictionary_jv_review.md) |
+| **Myanmar (Burmese)** (`my`) | [dictionary_my.csv](../dictionary_my.csv) | 26 / 539 | **Applied & Pushed** | 536 updated | `c9bd1f7` | [dictionary_my_review.md](./dictionary_my_review.md) |
+| **Fijian** (`fj`) | [dictionary_fj.csv](../dictionary_fj.csv) | 26 / 539 | **Applied & Pushed** | 341 updated | `d56dee8` | [dictionary_fj_review.md](./dictionary_fj_review.md) |
+
+- **Base populations & completions:** Populated untranslated/stale `text` rows from audited `claude` (`kn`, `ml`, `mr`, `te`, `my`; plus 269 broken rows in `pa`) and `gemini` (`ta`, `jv`) with JW NWT overrides, populated all **147** blank active rows in `fj`, restored **3/3** Sumerian cuneiform parity in `fj` (0/3 → 3/3) and `yue` (1/3 → 3/3), and restored `Barak` with Deborah & Jael across all 16 languages while preserving intentional SOV (`bn`/`hi`/`pa`/`kn`/`ml`/`mr`/`ta`/`te`/`mn`/`yue`/`my`) and VSO (`fj`) `L19`/`L50` layouts.
+- **Script numerals, eras & Unicode hygiene:** Standardized active numeric digits to native Bengali (`০–৯`) in `bn`, Devanagari (`०–९`) in `mr`, and Burmese (`၀–၉`) in `my` (keeping `L2 version = '6.12'` and `L505 P52` ASCII) and ASCII `0–9` in the remaining 13 languages; standardized JW NWT eras (including `सा.यु.पू.`/`सा.यु.` in `hi`, periodless `SM`/`M` in `id`/`ms`/`jv`, `ก่อน ค.ศ.`/`ค.ศ.` in `th`, `B.G.V.`/`G.V.` in `fj`); preserved Cantonese particles + 2019 JW Traditional Chinese NWT names in `yue`; and stripped harmful `\u200b` ZWSP (`pa`, `th`) while preserving script-essential chillu/conjunct ZWJ (`\u200d` in `ml`, `hi`, `my`). All 32 Batch 4 PDFs render cleanly via `6000.py`.
 
 ---
 
