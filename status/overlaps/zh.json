@@ -1,0 +1,219 @@
+{
+  "language": "zh",
+  "language_name": "Chinese Mandarin (Simplified) [中文简体（普通话)]",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 6,
+  "overlaps": [
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "第一次世界大战 – 公元 1914 年至 1918 年",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 301.3932795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 276.6551334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 24.74,
+      "overlap_h": 8.8,
+      "overlap_area": 217.7
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "伽利略·伽利雷",
+        "x0": 237.882732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.47,
+      "overlap_h": 4.1,
+      "overlap_area": 14.22
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "蒙古帝国 公元 1206 年 – 1294 年",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 649.3852889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "狄奥尼修斯·埃克西古斯，公元纪年（Anno Domini）的创立者",
+        "x0": 626.5456993998309,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.84,
+      "overlap_h": 10.0,
+      "overlap_area": 228.4
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "加尔巴、奥托和维特里乌斯（四皇帝年） 68-69 公元 ",
+        "x0": 891.853467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "西塞罗 公元前106-43年",
+        "x0": 1117.7712111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.47,
+      "overlap_h": 9.4,
+      "overlap_area": 60.84
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "公元前 207 年 – 公元 9 年",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1389.8073745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "所罗巴伯（路加福音 3:27）",
+        "x0": 1335.5633761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 54.24,
+      "overlap_h": 8.8,
+      "overlap_area": 477.35
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) 埃塞俄比亚人 [古实人]: 列王纪下 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3139.8572718255004,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) 亚兰人：何西阿书 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3229.973916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 4.6,
+      "overlap_h": 8.0,
+      "overlap_area": 36.76
+    }
+  ]
+}

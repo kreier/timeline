@@ -1,0 +1,744 @@
+{
+  "language": "ta",
+  "language_name": "Tamil (தமிழ்)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 21,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "திரள் கூட்டத்தினர் அர்மகெதோனிலிருந்து உயிர் பிழைக்கிறார்கள் (வெளிப்படுத்துதல் 7:9, 14; சங்கீதம் 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 497.83487420415145,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "சுமார் 481/509 – 843, மெரோவிங்கியன் 751 வரை, பின்னர் கரோலிங்கியன்",
+        "x0": 413.81340880042325,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 84.02,
+      "overlap_h": 8.2,
+      "overlap_area": 688.98
+    },
+    {
+      "a": {
+        "index": 233,
+        "category": "reference_events",
+        "keys": [
+          "anointed"
+        ],
+        "text": "ராஜ்யத்தின் ஆட்சியாளர்கள் ஒன்று சேர்க்கப்படுதல் (மத்தேயு 24:31; 1 கொரிந்தியர் 15:50-53; 1 தெசலோனிக்கேயர் 4:15-17)",
+        "x0": 41.65515651619903,
+        "y0": 238.842519683,
+        "x1": 538.935156516198,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "மங்கோலியப் பேரரசு 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 636.9852889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 32.75,
+      "overlap_h": 10.0,
+      "overlap_area": 327.5
+    },
+    {
+      "a": {
+        "index": 232,
+        "category": "reference_events",
+        "keys": [
+          "sheep_goat"
+        ],
+        "text": "பூமியில் வசிப்பவர்கள் நியாயந்தீர்க்கப்பட்டு, செம்மறியாடுகளும் வெள்ளாடுகளும் பிரிக்கப்படுதல் (மத்தேயு 25:31-33)",
+        "x0": 42.75029767222244,
+        "y0": 250.84251968299998,
+        "x1": 537.0302976722215,
+        "y1": 260.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 515,
+        "category": "periods",
+        "keys": [
+          "seljuk_empire_c"
+        ],
+        "text": "செல்ஜுக் பேரரசு",
+        "x0": 519.7554262922332,
+        "y0": 250.84251968299998,
+        "x1": 587.7254262922332,
+        "y1": 260.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 17.27,
+      "overlap_h": 10.0,
+      "overlap_area": 172.75
+    },
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "“சமாதானமும் பாதுகாப்பும்!” (1 தெசலோனிக்கேயர் 5:3, இது ஒரு சாத்தியம், வாசகர் கேள்விகள் 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 478.09199154450283,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "செங்கிஸ் கான்",
+        "x0": 469.4568594157294,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.64,
+      "overlap_h": 4.0,
+      "overlap_area": 34.54
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "“புதிய உலக மொழிபெயர்ப்பு பரிசுத்த பைபிள்” ஜூன் 18, 1960 அன்று இங்கிலாந்தின் மான்செஸ்டரில் வெளியிடப்பட்டது, இது பைபிளின் பல பகுதிகளில் யெகோவா என்ற பெயரை மீண்டும் அறிமுகப்படுத்துகிறது",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 893.2342331949975,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "யோவான் பத்மு தீவில் நாடுகடத்தப்பட்டிருந்தபோது “வெளிப்படுத்துதல்” புத்தகத்தை எழுதினார், பொ.ச. 96-98",
+        "x0": 674.3634894191459,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 218.87,
+      "overlap_h": 4.0,
+      "overlap_area": 875.48
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "“பனிப்போர்” என்று அழைக்கப்பட்ட புவிசார் அரசியல் சூழல் 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 384.34063183152193,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "மம்லூக் சுல்தானகம்",
+        "x0": 365.94151138509557,
+        "y0": 142.842519683,
+        "x1": 448.04151138509553,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 18.4,
+      "overlap_h": 10.0,
+      "overlap_area": 183.99
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "தானியேல் 2:33, 41-43-ல் உள்ள தீர்க்கதரிசனத்தின்படி, இரும்பும் களிமண்ணும் கலந்த பாதங்கள் ஆங்கிலோ-அமெரிக்க உலக வல்லரசை அடையாளப்படுத்துகின்றன",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 730.5112586467294,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "தானியேல் 2-ல் உள்ள இரும்பு கால்கள்",
+        "x0": 712.3617072362146,
+        "y0": 448.842519683,
+        "x1": 861.1017072362145,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 18.15,
+      "overlap_h": 10.0,
+      "overlap_area": 181.5
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "தேசங்களின் காலம் முடிந்தது (லூக்கா 21:24), கடவுளுடைய ராஜ்யம் பரலோகத்தில் ஆட்சி செய்யத் தொடங்கியது பொ.ச. 1914",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 590.6957669613985,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "ஹிஜ்ரா - மக்காவிலிருந்து மதீனாவிற்கான பயணம், 16 ஜூலை 622",
+        "x0": 574.682468641585,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.01,
+      "overlap_h": 8.8,
+      "overlap_area": 140.92
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "அமெரிக்காவின் மிகப்பெரிய நகரம், பிரமிடுகள் சுமார் பொ.ச. 200-ல் கட்டப்பட்டன",
+        "x0": 427.06747255551227,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.46,
+      "overlap_h": 10.0,
+      "overlap_area": 34.61
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "தானியேல் 11-ல் உள்ள வடதிசை ராஜா",
+        "x0": 396.1600662093073,
+        "y0": 346.842519683,
+        "x1": 531.1700662093072,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "செலூக்கஸ் I நிக்கேத்தர் (வ. 5), சிரியாவின் அந்தியோகு III (வ. 10) மற்றும் செலூக்கஸ் IV (வ. 18, 19) முதல் ஆக்டேவியன் (வ. 20) மற்றும் திபேரியு (வ. 21-24) வரை",
+        "x0": 498.94574791551986,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 32.22,
+      "overlap_h": 10.0,
+      "overlap_area": 322.24
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "கறுப்பு மரணம் (பிளேக் நோய்) 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 592.4954080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "அல்-குவாரிஸ்மி அல்-ஜப்ர் (இயற்கணிதம்) என்ற நூலை எழுதுகிறார்",
+        "x0": 478.86806602063035,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 113.63,
+      "overlap_h": 8.8,
+      "overlap_area": 999.92
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "கால்பா, ஓத்தோ மற்றும் விட்டேலியஸ் (நான்கு சக்கரவர்த்திகளின் ஆண்டு) 68-69 பொ.ச.",
+        "x0": 786.2034679238463,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 465,
+        "category": "periods",
+        "keys": [
+          "tang-dynasty1_c"
+        ],
+        "text": "டாங்",
+        "x0": 797.024248044636,
+        "y0": 526.842519683,
+        "x1": 815.864248044636,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 18.84,
+      "overlap_h": 3.4,
+      "overlap_area": 64.06
+    },
+    {
+      "a": {
+        "index": 390,
+        "category": "periods",
+        "keys": [
+          "missionary1"
+        ],
+        "text": "பவுலின் முதல் மிஷனரி பயணம், சுமார் பொ.ச. 47-48, பர்னபா மற்றும் யோவான் மாற்குடன்",
+        "x0": 797.172018319731,
+        "y0": 106.842519683,
+        "x1": 1136.2720183197307,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 357,
+        "category": "objects",
+        "keys": [
+          "septuagint"
+        ],
+        "text": "செப்டுவஜின்ட் (LXX) மொழிபெயர்க்கப்பட்டது",
+        "x0": 1134.9584917525879,
+        "y0": 100.842519683,
+        "x1": 1316.5084917525878,
+        "y1": 110.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.31,
+      "overlap_h": 4.0,
+      "overlap_area": 5.25
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "வுல்ஃபிலா பைபிள்",
+        "x0": 895.9541687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "இயேசு ஞானஸ்நானம் பெற்றார், இலையுதிர் காலம், பொ.ச. 29",
+        "x0": 923.5017981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 45.13,
+      "overlap_h": 10.0,
+      "overlap_area": 451.32
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "மனேத்தோ எகிப்தியாக்கா என்ற நூலை எழுதுகிறார்",
+        "x0": 1141.1256090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "பிதாகரஸ் (சுமார் பொ.ச.மு. 570 – 495)",
+        "x0": 1324.583959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.35,
+      "overlap_h": 2.8,
+      "overlap_area": 23.38
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "பொ.ச.மு. 207 – பொ.ச. 9",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1364.8673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "செருபாபேல் (லூக்கா 3:27)",
+        "x0": 1353.0733761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.79,
+      "overlap_h": 8.8,
+      "overlap_area": 103.79
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "எருசலேம் மதில் சுவர் மீண்டும் கட்டப்பட்டது பொ.ச.மு. 455",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1655.7348546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "தாவீது 1077-1037 (40 ஆண்டுகள்)",
+        "x0": 1594.9410244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 60.79,
+      "overlap_h": 10.0,
+      "overlap_area": 607.94
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "எருசலேம் தேவாலயம் மீண்டும் கட்டப்பட்டது பொ.ச.மு. 515",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1677.1390893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "சவுல் 1117-1077 (40 ஆண்டுகள்)",
+        "x0": 1621.5538475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 55.59,
+      "overlap_h": 10.0,
+      "overlap_area": 555.85
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "கோங்கே அரசப் பிரதிநிதித்துவ ஆட்சி பொ.ச.மு. 841-828",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1844.717121016115,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 வரை 1473 பொ.ச.மு. - 120 ஆண்டுகள்",
+        "x0": 1777.709796433243,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 67.01,
+      "overlap_h": 4.1,
+      "overlap_area": 274.73
+    },
+    {
+      "a": {
+        "index": 387,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "110 ஆண்டுகள்",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2079.7809312306263,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 156,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 வரை 2020 பொ.ச.மு. - 950 ஆண்டுகள்",
+        "x0": 2077.231279703433,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.55,
+      "overlap_h": 9.4,
+      "overlap_area": 23.97
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) எத்தியோப்பியர் [கூஷியர்]: 2 ராஜாக்கள் 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3152.5132718255004,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) ஆராமியர்: ஓசியா 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3217.397916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 17.25,
+      "overlap_h": 8.0,
+      "overlap_area": 138.01
+    }
+  ]
+}

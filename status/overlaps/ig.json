@@ -1,0 +1,398 @@
+{
+  "language": "ig",
+  "language_name": "Igbo (Ásụ̀sụ́ Ìgbò)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 11,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Ọnọdụ ndọrọ ndọrọ ọchịchị mba ụwa a kpọrọ “Agha Oyi” 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 390.36063183152186,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Ọchịchị Sultanate Mamluk",
+        "x0": 346.89651138509555,
+        "y0": 142.842519683,
+        "x1": 467.0865113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 43.46,
+      "overlap_h": 10.0,
+      "overlap_area": 434.64
+    },
+    {
+      "a": {
+        "index": 216,
+        "category": "reference_events",
+        "keys": [
+          "declaration_independence"
+        ],
+        "text": "Nkwupụta nnwere onwe nke mba 13 nọ n'okpuru ọchịchị n'Amerịka 1776",
+        "x0": 195.79328203754378,
+        "y0": 538.842519683,
+        "x1": 505.79328203754346,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 440,
+        "category": "periods",
+        "keys": [
+          "southern-song_c"
+        ],
+        "text": "Ndịda Song",
+        "x0": 480.15178600521455,
+        "y0": 538.842519683,
+        "x1": 532.0517860052146,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 25.64,
+      "overlap_h": 10.0,
+      "overlap_area": 256.41
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Okwu ibi úgwù n'Antiọk, nzukọ dị na Jeruselem ihe dị ka afọ 49 O.N.K.",
+        "x0": 840.9844477417189,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Akwụkwọ Mpịakọta Oké Osimiri Nwụrụ Anwụ e dere",
+        "x0": 1078.9313744122367,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 56.79,
+      "overlap_h": 10.0,
+      "overlap_area": 567.93
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Galba, Otho na Vitellius (Afọ nke Ndị Eze Ukwu Anọ) 68-69 O.N.K.",
+        "x0": 846.043467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Cicero 106–43 T.O.N.K.",
+        "x0": 1122.6012111785508,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.64,
+      "overlap_h": 9.4,
+      "overlap_area": 15.44
+    },
+    {
+      "a": {
+        "index": 488,
+        "category": "periods",
+        "keys": [
+          "gupta_empire_c"
+        ],
+        "text": "Alaeze Ukwu Gupta",
+        "x0": 896.0114690794926,
+        "y0": 259.24251968299995,
+        "x1": 984.0914690794926,
+        "y1": 269.24251968299995,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 343,
+        "category": "people",
+        "keys": [
+          "Josephus"
+        ],
+        "text": "Josephus ihe dị ka 37 – ihe dị ka 100 O.N.K.",
+        "x0": 961.2637596789001,
+        "y0": 262.842519683,
+        "x1": 1144.0237596789002,
+        "y1": 272.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.83,
+      "overlap_h": 6.4,
+      "overlap_area": 146.1
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Baịbụl Wulfila",
+        "x0": 908.7941687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "E mere Jizọs baptizim n'oge mgbụsị akwụkwọ 29 O.N.K.",
+        "x0": 910.2717981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.36,
+      "overlap_h": 10.0,
+      "overlap_area": 583.62
+    },
+    {
+      "a": {
+        "index": 452,
+        "category": "periods",
+        "keys": [
+          "qin-dynasty"
+        ],
+        "text": "Qin 221-207 T.O.N.K.",
+        "x0": 1185.6473745566925,
+        "y0": 550.842519683,
+        "x1": 1274.8073745566926,
+        "y1": 560.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 334,
+        "category": "people",
+        "keys": [
+          "confucius"
+        ],
+        "text": "Confucius ihe dị ka 551 – ihe dị ka 479 T.O.N.K.",
+        "x0": 1266.1701183937605,
+        "y0": 547.2425196830001,
+        "x1": 1464.9001183937605,
+        "y1": 557.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.64,
+      "overlap_h": 6.4,
+      "overlap_area": 55.28
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manetho dere Aegyptiaca",
+        "x0": 1223.695609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagoras ihe dị ka 570 – ihe dị ka 495 T.O.N.K.",
+        "x0": 1273.2639593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 59.67,
+      "overlap_h": 2.8,
+      "overlap_area": 167.08
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 T.O.N.K. – 9 O.N.K.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1375.8673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Zerụbabel (Luk 3:27)",
+        "x0": 1369.2833761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.58,
+      "overlap_h": 8.8,
+      "overlap_area": 57.94
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "E wughachiri mgbidi Jeruselem n'afọ 455 T.O.N.K.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1626.8948546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Devid 1077-1037 (40 afọ)",
+        "x0": 1622.5210244201382,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.37,
+      "overlap_h": 10.0,
+      "overlap_area": 43.74
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "E wughachiri ụlọ nsọ dị na Jeruselem n'afọ 515 T.O.N.K.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1684.8290893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Sọl 1117-1077 (40 afọ)",
+        "x0": 1655.1438475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 29.69,
+      "overlap_h": 10.0,
+      "overlap_area": 296.85
+    }
+  ]
+}

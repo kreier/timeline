@@ -1,0 +1,330 @@
+{
+  "language": "ha",
+  "language_name": "Hausa",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 9,
+  "overlaps": [
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "An fitar da “Fassarar Sabuwar Duniya ta Nassosi Masu Tsarki” a Manchester, Ingila a ranar 18 ga Yuni, 1960, wadda ta sake maido da sunan Jehobah a sassa da yawa na Littafi Mai Tsarki",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 880.0442331949948,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Yohanna ya rubuta “Ru’ya ta Yohanna” yayin da yake gudun hijira a Patmos 96-98 B.H.Y.",
+        "x0": 738.3634894191455,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 141.68,
+      "overlap_h": 4.0,
+      "overlap_area": 566.72
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Annobar Baƙar Mutuwa 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 577.1954080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "al-Khwarizmi ya rubuta Al-Jabr (Algebra)",
+        "x0": 567.0880660206303,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.11,
+      "overlap_h": 8.8,
+      "overlap_area": 88.94
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Batun kaciya a Antiyok, taro a Urushalima k. 49 B.H.Y.",
+        "x0": 908.5744477417188,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "An rubuta Naɗaɗɗun Rubutun Bahar Mayyit",
+        "x0": 1113.3213744122368,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.4,
+      "overlap_h": 10.0,
+      "overlap_area": 224.03
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 K.H.Y. – 9 B.H.Y.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1361.8473745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Zerubbabel (Luka 3:27)",
+        "x0": 1358.4733761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.37,
+      "overlap_h": 8.8,
+      "overlap_area": 29.69
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehoboam 997-980 (17 shekaru), ya zama sarki yana da shekara 41  ",
+        "x0": 1406.5579079626482,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Ezra",
+        "x0": 1417.5788777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.3,
+      "overlap_h": 5.2,
+      "overlap_area": 95.16
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "An sake gina bango na Urushalima 455 K.H.Y.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1608.2648546998662,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Dawuda 1077-1037 (40 shekaru)",
+        "x0": 1590.3910244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.87,
+      "overlap_h": 10.0,
+      "overlap_area": 178.74
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "An sake gina haikali a Urushalima 515 K.H.Y.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1637.2090893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Shaul 1117-1077 (40 shekaru)",
+        "x0": 1623.4938475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 13.72,
+      "overlap_h": 10.0,
+      "overlap_area": 137.15
+    },
+    {
+      "a": {
+        "index": 687,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) Mowabiyawa: Maimaitawar Shari’a 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3013.6126273225736,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Assuriyawa: Ezekiyel 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3098.5052718255006,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 15.24,
+      "overlap_h": 8.0,
+      "overlap_area": 121.95
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Habashawa [Kushiyawa]: 2 Sarakuna 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3149.8252718255007,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Aramiyawa: Hoshea 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3233.1979163284273,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 14.56,
+      "overlap_h": 8.0,
+      "overlap_area": 116.51
+    }
+  ]
+}

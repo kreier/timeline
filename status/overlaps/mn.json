@@ -1,0 +1,570 @@
+{
+  "language": "mn",
+  "language_name": "Mongolian (монгол)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 16,
+  "overlaps": [
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "«Энх тайван, аюулгүй байдал!» (1 Тесалоник 5:3, энэ бол нэг боломжит тайлбар, УА 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 480.5719915445032,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "Чингис хаан",
+        "x0": 472.8468594157294,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.73,
+      "overlap_h": 4.0,
+      "overlap_area": 30.9
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "«Хүйтэн дайн» гэгдэх геополитикийн нөхцөл байдал 1945–1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 382.04063183152186,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Мамлюкийн Султант улс",
+        "x0": 349.2915113850956,
+        "y0": 142.842519683,
+        "x1": 464.69151138509557,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 32.75,
+      "overlap_h": 10.0,
+      "overlap_area": 327.49
+    },
+    {
+      "a": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Дэлхийн хоёрдугаар дайн – 1939–1945 онд",
+        "x0": 104.45150831203914,
+        "y0": 514.842519683,
+        "x1": 294.5915083120392,
+        "y1": 524.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 436,
+        "category": "periods",
+        "keys": [
+          "ming-dynasty_c"
+        ],
+        "text": "Эзэнт гүрний үеийн Хятадын Мин улс",
+        "x0": 269.5261155786615,
+        "y0": 514.842519683,
+        "x1": 410.3021155786615,
+        "y1": 522.842519683,
+        "fontsize": 8.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 25.07,
+      "overlap_h": 8.0,
+      "overlap_area": 200.52
+    },
+    {
+      "a": {
+        "index": 400,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Дэлхийн хоёрдугаар дайн – 1939–1945 онд",
+        "x0": 104.45150831203914,
+        "y0": 130.842519683,
+        "x1": 294.5915083120392,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Copernicus"
+        ],
+        "text": "Николай Коперник",
+        "x0": 272.60240965408855,
+        "y0": 130.842519683,
+        "x1": 357.71240965408856,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 21.99,
+      "overlap_h": 10.0,
+      "overlap_area": 219.89
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Дэлхийн нэгдүгээр дайн – 1914–1918 онд",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 301.8632795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 279.8451334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.02,
+      "overlap_h": 8.8,
+      "overlap_area": 193.76
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Үндэстнүүдийн цаг дуусаж (Лук 21:24), Бурхны Хаант төр МЭ 1914 онд тэнгэрт захирч эхэлсэн",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 537.9657669613993,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Хижра – 622 оны 7-р сарын 16-нд Меккагаас Медина руу нүүсэн нь",
+        "x0": 522.0424686415852,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 15.92,
+      "overlap_h": 8.8,
+      "overlap_area": 140.13
+    },
+    {
+      "a": {
+        "index": 217,
+        "category": "reference_events",
+        "keys": [
+          "watchtower"
+        ],
+        "text": "«Сионы Харуулын цамхаг ба Христийн залран буйг тунхаглагч» сэтгүүлийн анхны дугаар 1879 онд хэвлэгдэн гарлаа",
+        "x0": 139.39875498133537,
+        "y0": 172.842519683,
+        "x1": 655.0687549813351,
+        "y1": 182.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "Паул Ромд хоёр дахь удаагаа шоронд хоригдож байгаа нь, орч. МЭ 65, 2 Тимот бичигдсэн, Паул цаазлагдсан",
+        "x0": 640.959311532413,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.11,
+      "overlap_h": 4.0,
+      "overlap_area": 56.44
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Америкийн иргэний дайн 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 309.44703466703817,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Инкийн эзэнт гүрэн",
+        "x0": 307.85218615667316,
+        "y0": 422.44251968299994,
+        "x1": 373.07118615667315,
+        "y1": 429.44251968299994,
+        "fontsize": 7.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 1.59,
+      "overlap_h": 7.0,
+      "overlap_area": 11.16
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Галилео Галилей",
+        "x0": 233.402732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.95,
+      "overlap_h": 4.1,
+      "overlap_area": 32.59
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Америк тивийн хамгийн том хот болох пирамидуудыг барьсан орч. МЭ 200",
+        "x0": 419.58747255551225,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.94,
+      "overlap_h": 10.0,
+      "overlap_area": 109.41
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Хар үхэл 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 514.7054080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "аль-Хорезми «Аль-Жабр» (Алгебр) бүтээлийг бичжээ",
+        "x0": 501.6280660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 13.08,
+      "overlap_h": 8.8,
+      "overlap_area": 115.08
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "орч. МЭ 49 онд Иерусалимд болсон чуулган, Антиохт хөвч хөндөхтэй холбоотой асуудал",
+        "x0": 742.2044477417189,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Сөнөсөн тэнгисийн хуйлмал бичгүүд бичигдэх",
+        "x0": 1092.0013744122368,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 43.72,
+      "overlap_h": 10.0,
+      "overlap_area": 437.23
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Вульфила Библи",
+        "x0": 894.5841687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Есүс МЭ 29 оны намар баптисм хүртжээ.",
+        "x0": 964.8517981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.78,
+      "overlap_h": 10.0,
+      "overlap_area": 37.82
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Манефон «Эгиптиака»-г бичсэн",
+        "x0": 1191.195609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Питагорас орч. МЭӨ 570 – орч. 495",
+        "x0": 1318.453959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.48,
+      "overlap_h": 2.8,
+      "overlap_area": 40.55
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Иерусалимын хэрмийг МЭӨ 455 онд сэргээн босгов",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1649.7448546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Давид 1077-1037 (40 жил)",
+        "x0": 1614.0710244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 35.67,
+      "overlap_h": 10.0,
+      "overlap_area": 356.74
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Иерусалимын сүмийг МЭӨ 515 онд сэргээн босгов.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1680.1490893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Саул 1117-1077 (40 жил)",
+        "x0": 1642.6538475406066,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 37.5,
+      "overlap_h": 10.0,
+      "overlap_area": 374.95
+    }
+  ]
+}

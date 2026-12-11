@@ -1,0 +1,223 @@
+{
+  "language": "kne",
+  "language_name": "Kankana-ey",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 6,
+  "overlaps": [
+    {
+      "a": {
+        "index": 484,
+        "category": "periods",
+        "keys": [
+          "maya_postclassic_c"
+        ],
+        "text": "Sibilisasion di Maya – kalpasan di klasiko ay panawen",
+        "x0": 368.30452750884,
+        "y0": 298.24251968299995,
+        "x1": 608.85452750884,
+        "y1": 308.24251968299995,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 523,
+        "category": "periods",
+        "keys": [
+          "100_years_war"
+        ],
+        "text": "Gubat di Sin-gasut ay Tawen 1337 – 1453",
+        "x0": 434.45354326264,
+        "y0": 298.842519683,
+        "x1": 608.33354326264,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 173.88,
+      "overlap_h": 9.4,
+      "overlap_area": 1634.47
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Nangisit ay Katey 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 550.1754080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Insurat en Al-Khwarizmi nan Al-Jabr (Algebra)",
+        "x0": 545.6880660206303,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.49,
+      "overlap_h": 8.8,
+      "overlap_area": 39.49
+    },
+    {
+      "a": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Esdras",
+        "x0": 1406.68887775914,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehoboam 997-980 (17 tawen), nanbalin ay ari sin tawen ay 41  ",
+        "x0": 1426.8379079626482,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.04,
+      "overlap_h": 5.2,
+      "overlap_area": 47.01
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Naibangon kasin san pader ed Jerusalem edi 455 K.K.P.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1651.5648546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "David 1077-1037 (40 tawen)",
+        "x0": 1609.8310244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 41.73,
+      "overlap_h": 10.0,
+      "overlap_area": 417.34
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Naibangon kasin san templo ed Jerusalem edi 515 K.K.P.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1690.0390893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 tawen)",
+        "x0": 1637.1938475406068,
+        "y0": 22.842519683,
+        "x1": 1750.783847540607,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 52.85,
+      "overlap_h": 10.0,
+      "overlap_area": 528.45
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "Gonghe – Pansamantala ay Panagturay 841-828 K.K.P.",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1856.0671210161152,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 – 1473 K.K.P. - 120 ay tawen",
+        "x0": 1797.8457964332426,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.22,
+      "overlap_h": 4.1,
+      "overlap_area": 238.71
+    }
+  ]
+}

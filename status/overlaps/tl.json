@@ -1,0 +1,467 @@
+{
+  "language": "tl",
+  "language_name": "Tagalog (Filipino)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 13,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Isang malaking pulutong ang makaliligtas sa Armagedon (Apocalipsis 7:9, 14; Awit 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 427.09487420415195,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "mga 481/509 – 843, Merovingian hanggang 751, pagkatapos ay Carolingian",
+        "x0": 383.00340880042336,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 44.09,
+      "overlap_h": 8.2,
+      "overlap_area": 361.55
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "“Bagong Sanlibutang Salin ng Banal na Kasulatan” na inilabas sa Manchester, England noong Hunyo 18, 1960, ay ibinalik ang pangalang Jehova sa maraming bahagi ng Bibliya",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 836.514233194995,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Isinulat ni Juan ang “Apocalipsis” noong ipinatapon sa Patmos 96-98 C.E.",
+        "x0": 797.0934894191453,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 39.42,
+      "overlap_h": 4.0,
+      "overlap_area": 157.68
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Heopolitikal na sitwasyong tinawag na “Cold War” 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 362.640631831522,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Sultanato ng Mamluk",
+        "x0": 359.00651138509556,
+        "y0": 142.842519683,
+        "x1": 454.9765113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 3.63,
+      "overlap_h": 10.0,
+      "overlap_area": 36.34
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Ang Kapangyarihang Pandaigdig na Anglo-Amerikano ay sinasagisagan ng mga paang bakal na hinaluan ng luwad sa hula sa Daniel 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 724.8212586467291,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Mga binting bakal mula sa Daniel 2",
+        "x0": 708.6517072362145,
+        "y0": 448.842519683,
+        "x1": 864.8117072362145,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 16.17,
+      "overlap_h": 10.0,
+      "overlap_area": 161.7
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Katapusan ng panahon ng mga bansa (Lucas 21:24), nagsimulang mamahala sa langit ang Kaharian ng Diyos noong 1914 C.E.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 655.5857669613987,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Hijrah – Paglalakbay mula Mecca patungong Medina, 16 Hulyo 622",
+        "x0": 535.8224686415853,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 119.76,
+      "overlap_h": 8.8,
+      "overlap_area": 1053.92
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Digmaang Sibil ng Amerika 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 308.6270346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Imperyong Inca",
+        "x0": 305.3366861566732,
+        "y0": 422.44251968299994,
+        "x1": 375.5866861566732,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 3.29,
+      "overlap_h": 10.0,
+      "overlap_area": 32.9
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Pinakamalaking lungsod sa Amerika, itinayo ang mga piramide mga 200 C.E.",
+        "x0": 426.7874725555123,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.74,
+      "overlap_h": 10.0,
+      "overlap_area": 37.41
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Hari ng Hilaga mula sa Daniel 11",
+        "x0": 390.94506620930724,
+        "y0": 346.842519683,
+        "x1": 536.3850662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "Seleucus I Nicator (tal. 5) Syria hanggang Antiochus III (tal. 10) at Seleucus IV (tal. 18, 19) hanggang Octavian (tal. 20) at Tiberius (tal. 21-24)",
+        "x0": 533.8757479155203,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.51,
+      "overlap_h": 10.0,
+      "overlap_area": 25.09
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Itim na Kamatayan 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 557.0454080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Isinulat ni al-Khwarizmi ang Al-Jabr (Algebra)",
+        "x0": 547.7780660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.27,
+      "overlap_h": 8.8,
+      "overlap_area": 81.55
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Bibliyang Wulfila",
+        "x0": 897.0841687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Binautismuhan si Jesus noong taglagas 29 C.E.",
+        "x0": 945.5017981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.13,
+      "overlap_h": 10.0,
+      "overlap_area": 231.32
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Isinulat ni Manetho ang Aegyptiaca",
+        "x0": 1183.3956090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagoras mga 570 – mga 495 B.C.E.",
+        "x0": 1315.153959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.78,
+      "overlap_h": 2.8,
+      "overlap_area": 49.79
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Muling itinayo ang pader ng Jerusalem noong 455 B.C.E.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1654.4048546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "David 1077-1037 (40 taon)",
+        "x0": 1616.6810244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 37.72,
+      "overlap_h": 10.0,
+      "overlap_area": 377.24
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Muling itinayo ang templo sa Jerusalem noong 515 B.C.E.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1692.5990893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 taon)",
+        "x0": 1644.0438475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 48.56,
+      "overlap_h": 10.0,
+      "overlap_area": 485.55
+    }
+  ]
+}

@@ -1,0 +1,915 @@
+{
+  "language": "lo",
+  "language_name": "Laotian (ລາວ)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 26,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "ຝູງຄົນເປັນຈຳນວນຫລວງຫລາຍລອດຊີວິດຈາກອະລະມະເຄໂດນ (ຄຳປາກົດ 7:9, 14; ຄຳເພງ 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 440.9048742041525,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "ປະມານ 481/509 – 843, ລາຊະວົງເມໂຣແວັງຈຽນ ຈົນເຖິງ 751, ຈາກນັ້ນ ກາໂຣແລັງຈຽນ",
+        "x0": 354.40340880042345,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 86.5,
+      "overlap_h": 8.2,
+      "overlap_area": 709.31
+    },
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "“ສັນຕິພາບ ແລະ ຄວາມປອດໄພ!” (1 ເທຊະໂລນີກ 5:3, ນີ້ແມ່ນຄວາມເປັນໄປໄດ້ຢ່າງໜຶ່ງ, ຄຳຖາມຈາກຜູ້ອ່ານ 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 536.0219915445034,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "ເຈງກິສ ຂ່ານ",
+        "x0": 478.67685941572944,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 49.33,
+      "overlap_h": 4.0,
+      "overlap_area": 197.32
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "“ຄຳພີໄບເບິນ ສະບັບແປໂລກໃໝ່” ຖືກເຜີຍແຜ່ທີ່ເມືອງແມນເຊັດສະເຕີ ປະເທດອັງກິດ ໃນວັນທີ 18 ມິຖຸນາ 1960 ໂດຍນຳເອົາຊື່ຂອງພະເຢໂຫວາກັບຄືນມາໃນຫຼາຍພາກສ່ວນຂອງຄຳພີໄບເບິນ",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 822.7942331949968,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "ໂຢຮັນຂຽນ “ຄຳປາກົດ” ໃນຂະນະທີ່ຖືກເນລະເທດຢູ່ເກາະປັດໂມ 96-98 ຄ.ສ.",
+        "x0": 815.1634894191451,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.63,
+      "overlap_h": 4.0,
+      "overlap_area": 30.52
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "ສະຖານະການທາງພູມິສາດການເມືອງທີ່ມີຊື່ \"ສົງຄາມເຢັນ\" 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 384.5706318315221,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "ລັດສຸລຕ່ານມຳລຸກ",
+        "x0": 370.02651138509555,
+        "y0": 142.842519683,
+        "x1": 443.95651138509555,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 14.54,
+      "overlap_h": 10.0,
+      "overlap_area": 145.44
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "ສິ້ນສຸດຍຸກສະໄໝຂອງຊົນຕ່າງຊາດ (ລູກາ 21:24), ລາຊະອານາຈັກຂອງພະເຈົ້າເລີ່ມປົກຄອງໃນສະຫວັນ ປີ 1914 ຄ.ສ.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 573.5657669613994,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "ຮິດຈະເຣາະ (Hijrah) – ການເດີນທາງຈາກເມັກກາໄປເມດີນາ 16 ກໍລະກົດ 622",
+        "x0": 514.7024686415851,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.86,
+      "overlap_h": 8.8,
+      "overlap_area": 518.0
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "ສົງຄາມກາງເມືອງອາເມຣິກາ 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 311.0870346670381,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "ຈັກກະພັດອິນຄາ",
+        "x0": 306.3466861566732,
+        "y0": 422.44251968299994,
+        "x1": 374.5766861566732,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 4.74,
+      "overlap_h": 10.0,
+      "overlap_area": 47.4
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "ກາລິເລໂອ ກາລິເລອີ",
+        "x0": 230.59273285945198,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.76,
+      "overlap_h": 4.1,
+      "overlap_area": 44.11
+    },
+    {
+      "a": {
+        "index": 238,
+        "category": "events",
+        "keys": [
+          "gutenberg"
+        ],
+        "text": "ຄຳພີໄບເບິນກູເຕັນເບີກຖືກພິມຂຶ້ນ ປີ 1455",
+        "x0": 371.2956448659756,
+        "y0": 22.842519683,
+        "x1": 538.6356448659756,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 249,
+        "category": "events",
+        "keys": [
+          "vulgate"
+        ],
+        "text": "ຄຳພີວັນເກດ (Vulgate) ສຳເລັດໂດຍເຈໂຣມ (ສະບັບແປພາສາລາຕິນຂອງຄຳພີໄບເບິນ) ປະມານ 405 ຄ.ສ.",
+        "x0": 530.2177869705918,
+        "y0": 22.842519683,
+        "x1": 938.5177869705918,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.42,
+      "overlap_h": 10.0,
+      "overlap_area": 84.18
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "ກະສັດແຫ່ງພາກເໜືອຈາກດານີເອນ 11",
+        "x0": 382.62006620930725,
+        "y0": 346.842519683,
+        "x1": 544.7100662093072,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "ເຊລູຄຸສທີ I ນິເຄເຕີ (ຂໍ້ 5) ຊີເຣຍ ເຖິງ ອັນຕີໂອຄຸສທີ III (ຂໍ້ 10) ແລະ ເຊລູຄຸສທີ IV (ຂໍ້ 18, 19) ລົງມາເຖິງ ອອກຕາວຽນ (ຂໍ້ 20) ແລະ ຕີເບຣີອຸສ (ຂໍ້ 21-24)",
+        "x0": 541.5557479155199,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.15,
+      "overlap_h": 10.0,
+      "overlap_area": 31.54
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "ກາລະໂລກລະບາດ 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 553.9154080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "ອານ-ຄວາຣິຊມີ ຂຽນໜັງສື ອານ-ຈາບ (Al-Jabr, ພຶດຊະຄະນິດ)",
+        "x0": 494.67806602063047,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 59.24,
+      "overlap_h": 8.8,
+      "overlap_area": 521.29
+    },
+    {
+      "a": {
+        "index": 208,
+        "category": "reference_events",
+        "keys": [
+          "aleppo_codex"
+        ],
+        "text": "ໂຄເດັກ ອາເລັບໂປ (Aleppo Codex) ປະມານ 920",
+        "x0": 664.5181850989915,
+        "y0": 70.842519683,
+        "x1": 861.4981850989915,
+        "y1": 80.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 214,
+        "category": "reference_events",
+        "keys": [
+          "cornelius"
+        ],
+        "text": "ໂກເນລີໂອຮັບບັບເຕມາໃນຕອນທ້າຍຂອງ 70 ອາທິດ (ດານີເອນ 9:24) ໃນປີ 36 ຄ.ສ.",
+        "x0": 816.0229353696,
+        "y0": 70.842519683,
+        "x1": 1140.4329353696,
+        "y1": 80.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 45.48,
+      "overlap_h": 10.0,
+      "overlap_area": 454.75
+    },
+    {
+      "a": {
+        "index": 390,
+        "category": "periods",
+        "keys": [
+          "missionary1"
+        ],
+        "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທຳອິດຂອງໂປໂລ, ປະມານ 47-48 ຄ.ສ. ຮ່ວມກັບບານາບາ ແລະ ໂຢຮັນ ມາຣະໂກ",
+        "x0": 727.0920183197308,
+        "y0": 106.842519683,
+        "x1": 1136.2720183197307,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 357,
+        "category": "objects",
+        "keys": [
+          "septuagint"
+        ],
+        "text": "ສະບັບແປເຊັບຕົວຈິນ (Septuagint LXX) ຖືກແປຂຶ້ນ",
+        "x0": 1113.4684917525879,
+        "y0": 100.842519683,
+        "x1": 1316.5084917525878,
+        "y1": 110.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.8,
+      "overlap_h": 4.0,
+      "overlap_area": 91.21
+    },
+    {
+      "a": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "ໂປໂລຖືກຈຳຄຸກຄັ້ງທີສອງຢູ່ກຸງໂຣມ ປະມານ 65 ຄ.ສ., ຂຽນ 2 ຕີໂມທຽວ, ໂປໂລຖືກປະຫານຊີວິດ",
+        "x0": 755.0393115324126,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 241,
+        "category": "events",
+        "keys": [
+          "rosetta"
+        ],
+        "text": "ສີລາຈາລຶກໂຣເຊັດຕາ 196 ກ່ອນ ຄ.ສ.",
+        "x0": 1120.6525631996046,
+        "y0": 178.842519683,
+        "x1": 1266.5125631996045,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.26,
+      "overlap_h": 10.0,
+      "overlap_area": 62.57
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "ຄຳພີໄບເບິນວຸລຟິລາ (Wulfila Bible)",
+        "x0": 821.2741687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "ພະເຍຊູຮັບບັບເຕມາໃນລະດູໃບໄມ້ຫຼົ່ນ ປີ 29 ຄ.ສ.",
+        "x0": 956.6217981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.01,
+      "overlap_h": 10.0,
+      "overlap_area": 120.12
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "ກາລບາ, ໂອໂທ ແລະ ວິເທລລີອຸສ (ປີແຫ່ງສີ່ຈັກກະພັດ) 68-69 ຄ.ສ. ",
+        "x0": 861.9834679238461,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "ຊີເຊໂຣ 106–43 ກ່ອນ ຄ.ສ.",
+        "x0": 1115.201211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.04,
+      "overlap_h": 9.4,
+      "overlap_area": 85.0
+    },
+    {
+      "a": {
+        "index": 530,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "ຄາລີກູລາ 37-41 ຄ.ສ. ",
+        "x0": 1050.110507918431,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "ມາເນໂທ ຂຽນໜັງສື ແອກິບຕີອາກາ (Aegyptiaca)",
+        "x0": 1131.9156090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.15,
+      "overlap_h": 7.0,
+      "overlap_area": 57.08
+    },
+    {
+      "a": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "ຊີເຊໂຣ 106–43 ກ່ອນ ຄ.ສ.",
+        "x0": 1115.201211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 451,
+        "category": "periods",
+        "keys": [
+          "eastern-zhou"
+        ],
+        "text": "770-256 ກ່ອນ ຄ.ສ.",
+        "x0": 1219.5983328792663,
+        "y0": 529.2425196830001,
+        "x1": 1301.6383328792663,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.63,
+      "overlap_h": 5.2,
+      "overlap_area": 8.49
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "ມາເນໂທ ຂຽນໜັງສື ແອກິບຕີອາກາ (Aegyptiaca)",
+        "x0": 1131.9156090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ປີທາໂກຣັສ ປະມານ 570 – ປະມານ 495 ກ່ອນ ຄ.ສ.",
+        "x0": 1272.123959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 60.81,
+      "overlap_h": 2.8,
+      "overlap_area": 170.27
+    },
+    {
+      "a": {
+        "index": 82,
+        "category": "axis",
+        "keys": [
+          "BCE"
+        ],
+        "text": "ກ່ອນ ຄ.ສ. ",
+        "x0": 1166.2816207752871,
+        "y0": 2.842519682999999,
+        "x1": 1215.2316207752872,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "r",
+        "white_background": false
+      },
+      "b": {
+        "index": 78,
+        "category": "axis",
+        "keys": [],
+        "text": "100",
+        "x0": 1209.6006785764575,
+        "y0": 2.842519682999999,
+        "x1": 1228.4766785764575,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 5.63,
+      "overlap_h": 11.0,
+      "overlap_area": 61.94
+    },
+    {
+      "a": {
+        "index": 83,
+        "category": "axis",
+        "keys": [
+          "BCE"
+        ],
+        "text": "ກ່ອນ ຄ.ສ. ",
+        "x0": 1166.2816207752871,
+        "y0": 582.433070807,
+        "x1": 1215.2316207752872,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "r",
+        "white_background": false
+      },
+      "b": {
+        "index": 79,
+        "category": "axis",
+        "keys": [],
+        "text": "100",
+        "x0": 1209.6006785764575,
+        "y0": 582.433070807,
+        "x1": 1228.4766785764575,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 5.63,
+      "overlap_h": 11.0,
+      "overlap_area": 61.94
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 ກ່ອນ ຄ.ສ. – 9 ຄ.ສ.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1377.5473745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "ເຊຣູບາເບນ (ລູກາ 3:27)",
+        "x0": 1362.5033761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 15.04,
+      "overlap_h": 8.8,
+      "overlap_area": 132.39
+    },
+    {
+      "a": {
+        "index": 334,
+        "category": "people",
+        "keys": [
+          "confucius"
+        ],
+        "text": "ຂົງຈື້ ປະມານ 551-ປະມານ 479 ກ່ອນ ຄ.ສ.",
+        "x0": 1295.1801183937605,
+        "y0": 547.2425196830001,
+        "x1": 1464.9001183937605,
+        "y1": 557.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 449,
+        "category": "periods",
+        "keys": [
+          "western-zhou"
+        ],
+        "text": "ປະມານ 1046-771 ກ່ອນ ຄ.ສ.",
+        "x0": 1462.1671805552955,
+        "y0": 541.2425196830001,
+        "x1": 1583.6371805552956,
+        "y1": 551.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.73,
+      "overlap_h": 4.0,
+      "overlap_area": 10.93
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "ວິຫານໃນນະຄອນເຢຣູຊາເລັມໄດ້ສ້າງຂຶ້ນໃໝ່ໃນປີ 515 ກ່ອນ ຄ.ສ.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1702.8590893805685,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "ຊາອູນ 1117-1077 (40 ປີ)",
+        "x0": 1644.8238475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.04,
+      "overlap_h": 10.0,
+      "overlap_area": 580.35
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "ຍຸກຜູ້ສຳເລັດລາຊະການກົງເຫີ 841-828 ກ່ອນ ຄ.ສ.",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1828.187121016115,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 ເຖິງ 1473 ກ່ອນ ຄ.ສ.  - 120 ປີ",
+        "x0": 1789.1217964332427,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 39.07,
+      "overlap_h": 4.1,
+      "overlap_area": 160.17
+    },
+    {
+      "a": {
+        "index": 696,
+        "category": "terah_familytree",
+        "keys": [
+          "Ishmael_fn"
+        ],
+        "text": "18) ຊາວອິດຊະມາເອນ: ປະຖົມມະການ 37:27",
+        "x0": 2587.69133831672,
+        "y0": 543.6425196829999,
+        "x1": 2731.5633383167196,
+        "y1": 551.6425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 692,
+        "category": "terah_familytree",
+        "keys": [
+          "Sidon_fn"
+        ],
+        "text": "14) ຊາວຊີໂດນ: ຊາກາຣີຢາ 9:2",
+        "x0": 2724.5839828196467,
+        "y0": 543.6425196829999,
+        "x1": 2822.999982819647,
+        "y1": 551.6425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 6.98,
+      "overlap_h": 8.0,
+      "overlap_area": 55.83
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) ຊາວເອທິໂອເປຍ [ຊາວຄູດ]: 2 ກະສັດ 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3139.8732718255005,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) ຊາວອາຣາມ: ໂຮເຊອາ 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3234.4459163284273,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 4.61,
+      "overlap_h": 8.0,
+      "overlap_area": 36.89
+    }
+  ]
+}

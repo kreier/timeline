@@ -1,0 +1,507 @@
+{
+  "language": "be",
+  "language_name": "Belarusian (беларуская)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 14,
+  "overlaps": [
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "«Мір і бяспека!» (1 Фесаланікійцаў 5:3, гэта адна з магчымасцей, «Пытанні чытачоў» 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 483.9619915445032,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "Чынгісхан",
+        "x0": 482.6368594157294,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.33,
+      "overlap_h": 4.0,
+      "overlap_area": 5.3
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Геапалітычная сітуацыя пад назвай «халодная вайна» 1945–1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 390.50063183152184,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Мамлюкскі султанат",
+        "x0": 358.6565113850956,
+        "y0": 142.842519683,
+        "x1": 455.3265113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 31.84,
+      "overlap_h": 10.0,
+      "overlap_area": 318.44
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Першая сусветная вайна – 1914–1918",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 286.1232795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 279.8451334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.28,
+      "overlap_h": 8.8,
+      "overlap_area": 55.25
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Грамадзянская вайна ў ЗША 1861–1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 322.41703466703814,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Імперыя інкаў",
+        "x0": 307.35168615667317,
+        "y0": 422.44251968299994,
+        "x1": 373.5716861566732,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 15.07,
+      "overlap_h": 10.0,
+      "overlap_area": 150.65
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Галілеа Галілей",
+        "x0": 240.332732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.02,
+      "overlap_h": 4.1,
+      "overlap_area": 4.18
+    },
+    {
+      "a": {
+        "index": 525,
+        "category": "periods",
+        "keys": [
+          "sui_dynasty_c"
+        ],
+        "text": "Дынастыя Суй",
+        "x0": 822.5528445462741,
+        "y0": 521.442519683,
+        "x1": 850.020844546274,
+        "y1": 525.442519683,
+        "fontsize": 4.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 526,
+        "category": "periods",
+        "keys": [
+          "sui_dynasty"
+        ],
+        "text": "581–618 дынастыя Суй",
+        "x0": 848.4169002394906,
+        "y0": 521.442519683,
+        "x1": 950.3369002394905,
+        "y1": 531.442519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 1.6,
+      "overlap_h": 4.0,
+      "overlap_area": 6.42
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Гальба, Атон і Вітэлій (Год чатырох імператараў) 68-69 н. э.",
+        "x0": 864.993467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Цыцэрон 106–43 да н. э.",
+        "x0": 1112.681211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.56,
+      "overlap_h": 9.4,
+      "overlap_area": 108.69
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "3 верасня 32 г. да н. э.",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1284.0549760303622,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "Езекія 746-716 (29 гады), становіцца царом ва ўзросце 25 гадоў",
+        "x0": 1270.251245976166,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 13.8,
+      "overlap_h": 10.0,
+      "overlap_area": 138.04
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Манефон піша «Эгіптыяку»",
+        "x0": 1213.215609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Піфагор каля 570 – каля 495 да н. э.",
+        "x0": 1317.693959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 15.24,
+      "overlap_h": 2.8,
+      "overlap_area": 42.68
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 да н. э. – 9 н. э.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1363.2473745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Зарубабель (Лукі 3:27)",
+        "x0": 1357.1933761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.05,
+      "overlap_h": 8.8,
+      "overlap_area": 53.28
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Рэхавам 997-980 (17 гады), становіцца царом ва ўзросце 41 гадоў",
+        "x0": 1404.997907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Эзра",
+        "x0": 1413.12887775914,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.75,
+      "overlap_h": 5.2,
+      "overlap_area": 118.3
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Аднаўленне сцяны Іерусаліма ў 455 г. да н. э.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1617.7648546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Давід 1077-1037 (40 гады)",
+        "x0": 1614.2710244201382,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.49,
+      "overlap_h": 10.0,
+      "overlap_area": 34.94
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Аднаўленне храма ў Іерусаліме ў 515 г. да н. э.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1656.0890893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Саул 1117-1077 (40 гады)",
+        "x0": 1639.4938475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.6,
+      "overlap_h": 10.0,
+      "overlap_area": 165.95
+    },
+    {
+      "a": {
+        "index": 254,
+        "category": "judges",
+        "keys": [
+          "Gideon"
+        ],
+        "text": "Гідэон",
+        "x0": 1833.1169524239438,
+        "y0": 370.842519683,
+        "x1": 1862.1869524239437,
+        "y1": 380.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 356,
+        "category": "people",
+        "keys": [
+          "life-expectancy"
+        ],
+        "text": "Чаканая працягласць жыцця 75 гадоў",
+        "x0": 1851.3759303020606,
+        "y0": 364.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 374.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.81,
+      "overlap_h": 4.0,
+      "overlap_area": 43.24
+    }
+  ]
+}

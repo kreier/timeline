@@ -1,0 +1,395 @@
+{
+  "language": "uk",
+  "language_name": "Ukrainian (українська)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 11,
+  "overlaps": [
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "«Мир і безпека!» (1 Фессалонікійців 5:3, це одна з можливостей, «Запитання читачів» 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 490.96199154450306,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "Чингісхан",
+        "x0": 483.54685941572944,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.42,
+      "overlap_h": 4.0,
+      "overlap_area": 29.66
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Геополітична ситуація під назвою «Холодна війна», 1945–1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 379.0206318315219,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Мамлюцький султанат",
+        "x0": 353.5765113850956,
+        "y0": 142.842519683,
+        "x1": 460.4065113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 25.44,
+      "overlap_h": 10.0,
+      "overlap_area": 254.44
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Громадянська війна в США 1861–1865 рр.",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 332.7270346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Імперія інків",
+        "x0": 310.8116861566732,
+        "y0": 422.44251968299994,
+        "x1": 370.1116861566732,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 21.92,
+      "overlap_h": 10.0,
+      "overlap_area": 219.15
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Галілео Галілей",
+        "x0": 240.122732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.23,
+      "overlap_h": 4.1,
+      "overlap_area": 5.04
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Гальба, Отон та Вітеллій (Рік чотирьох імператорів) 68-69 н. е.",
+        "x0": 851.2334679238461,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Цицерон 106–43 рр. до н. е.",
+        "x0": 1097.3312111785508,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 26.91,
+      "overlap_h": 9.4,
+      "overlap_area": 252.98
+    },
+    {
+      "a": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Цицерон 106–43 рр. до н. е.",
+        "x0": 1097.3312111785508,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 451,
+        "category": "periods",
+        "keys": [
+          "eastern-zhou"
+        ],
+        "text": "770–256 рр. до н. е.",
+        "x0": 1215.0183328792664,
+        "y0": 529.2425196830001,
+        "x1": 1301.6383328792663,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.21,
+      "overlap_h": 5.2,
+      "overlap_area": 32.31
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Манефон пише «Єгиптіаку»",
+        "x0": 1210.535609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Піфагор бл. 570 – бл. 495 рр. до н. е.",
+        "x0": 1315.0539593759831,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.88,
+      "overlap_h": 2.8,
+      "overlap_area": 50.07
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 до н. е. – 9 н. е.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1363.3973745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Зорова́вель (Луки 3:27)",
+        "x0": 1353.4233761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.97,
+      "overlap_h": 8.8,
+      "overlap_area": 87.77
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Єрусалимська стіна відбудована 455 до н. е.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1615.9148546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Давид 1077-1037 (40 роки)",
+        "x0": 1610.6110244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.3,
+      "overlap_h": 10.0,
+      "overlap_area": 53.04
+    },
+    {
+      "a": {
+        "index": 698,
+        "category": "terah_familytree",
+        "keys": [
+          "Hivite_fn"
+        ],
+        "text": "20) Хіввея́ни [Гів’он]: Ісуса Навина 9:3, 7",
+        "x0": 2587.69133831672,
+        "y0": 564.042519683,
+        "x1": 2730.68333831672,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Jebusite_fn"
+        ],
+        "text": "16) Євусеї: Ісуса Навина 15:63",
+        "x0": 2724.5839828196467,
+        "y0": 564.042519683,
+        "x1": 2832.5679828196467,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 6.1,
+      "overlap_h": 8.0,
+      "overlap_area": 48.79
+    },
+    {
+      "a": {
+        "index": 687,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) Моавітяни: Повторення Закону 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3005.8126273225735,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Ассирійці: Єзекіїля 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3096.2092718255008,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 7.44,
+      "overlap_h": 8.0,
+      "overlap_area": 59.55
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "language": "vi",
+  "language_name": "Vietnamese (Tiếng Việt)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 8,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Một đám đông lớn sống sót qua Ha-ma-ghê-đôn (Khải huyền 7:9, 14; Thi thiên 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 406.57487420415185,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "khoảng 481/509 – 843, triều Merovingian đến 751, sau đó là Carolingian",
+        "x0": 396.6934088004233,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.88,
+      "overlap_h": 8.2,
+      "overlap_area": 81.03
+    },
+    {
+      "a": {
+        "index": 233,
+        "category": "reference_events",
+        "keys": [
+          "anointed"
+        ],
+        "text": "Những tín đồ được xức dầu còn sót lại sẽ được thu nhóm về trời (Ma-thi-ơ 24:31; 1 Cô-rinh-tô 15:50-53; 1 Tê-sa-lô-ni-ca 4:15-17)",
+        "x0": 41.65515651619903,
+        "y0": 238.842519683,
+        "x1": 586.5851565161985,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Đế quốc Mông Cổ 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 635.9952889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 80.4,
+      "overlap_h": 10.0,
+      "overlap_area": 804.0
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Thành phố lớn nhất châu Mỹ, các kim tự tháp được xây dựng khoảng 200 CN",
+        "x0": 428.39747255551214,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.13,
+      "overlap_h": 10.0,
+      "overlap_area": 21.31
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Đế quốc Mông Cổ 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 635.9952889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "Dionysius Exiguus, người khởi xướng cách tính Công Nguyên (Anno Domini)",
+        "x0": 586.6156993998311,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 49.38,
+      "overlap_h": 10.0,
+      "overlap_area": 493.8
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Kinh Thánh Wulfila",
+        "x0": 888.5641687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Chúa Giê-su chịu phép báp-têm mùa thu 29 CN",
+        "x0": 941.9817981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 26.65,
+      "overlap_h": 10.0,
+      "overlap_area": 266.52
+    },
+    {
+      "a": {
+        "index": 698,
+        "category": "terah_familytree",
+        "keys": [
+          "Hivite_fn"
+        ],
+        "text": "20) Người Hê-vít [Ga-ba-ôn]: Giô-suê 9:3, 7",
+        "x0": 2587.69133831672,
+        "y0": 564.042519683,
+        "x1": 2734.3873383167197,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Jebusite_fn"
+        ],
+        "text": "16) Dân Giê-bu: Giô-suê 15:63",
+        "x0": 2724.5839828196467,
+        "y0": 564.042519683,
+        "x1": 2828.5919828196465,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 9.8,
+      "overlap_h": 8.0,
+      "overlap_area": 78.43
+    },
+    {
+      "a": {
+        "index": 687,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) Dân Mô-áp: Phục truyền luật lệ 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3000.6286273225737,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Người A-su-rơ: Ê-xê-chi-ên 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3118.8012718255004,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 2.26,
+      "overlap_h": 8.0,
+      "overlap_area": 18.07
+    },
+    {
+      "a": {
+        "index": 677,
+        "category": "terah_familytree",
+        "keys": [
+          "Jabal"
+        ],
+        "text": "Gia-banh",
+        "x0": 3120.727622108544,
+        "y0": 152.44251968300003,
+        "x1": 3160.747622108544,
+        "y1": 162.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 674,
+        "category": "terah_familytree",
+        "keys": [
+          "Tubal-cain"
+        ],
+        "text": "Tu-banh-ca-in",
+        "x0": 3154.188268349481,
+        "y0": 152.44251968300003,
+        "x1": 3214.898268349481,
+        "y1": 162.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 6.56,
+      "overlap_h": 10.0,
+      "overlap_area": 65.59
+    }
+  ]
+}

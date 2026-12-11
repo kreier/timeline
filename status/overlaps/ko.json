@@ -1,0 +1,150 @@
+{
+  "language": "ko",
+  "language_name": "Korean (한국인)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 4,
+  "overlaps": [
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "갈릴레오 갈릴레이",
+        "x0": 231.482732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.87,
+      "overlap_h": 4.1,
+      "overlap_area": 40.46
+    },
+    {
+      "a": {
+        "index": 465,
+        "category": "periods",
+        "keys": [
+          "tang-dynasty1_c"
+        ],
+        "text": "당나라",
+        "x0": 792.644248044636,
+        "y0": 526.842519683,
+        "x1": 820.244248044636,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "갈바(Galba), 오토(Otho), 비텔리우스(Vitellius)(네 황제의 해) 68-69 기원후",
+        "x0": 807.903467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 12.34,
+      "overlap_h": 3.4,
+      "overlap_area": 41.96
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "갈바(Galba), 오토(Otho), 비텔리우스(Vitellius)(네 황제의 해) 68-69 기원후",
+        "x0": 807.903467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "키케로 기원전 106-43년",
+        "x0": 1120.5712111785508,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.67,
+      "overlap_h": 9.4,
+      "overlap_area": 34.52
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "마네토는 아이귑티카 를 쓴다",
+        "x0": 1214.1356090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "피타고라스 기원전 570년경~495년경",
+        "x0": 1321.0139593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.92,
+      "overlap_h": 2.8,
+      "overlap_area": 33.38
+    }
+  ]
+}

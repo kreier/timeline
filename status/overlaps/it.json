@@ -1,0 +1,117 @@
+{
+  "language": "it",
+  "language_name": "Italian (Italiano)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 3,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Situazione geopolitica etichettata \"Guerra fredda\" 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 362.060631831522,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Sultanato mamelucco",
+        "x0": 356.6665113850956,
+        "y0": 142.842519683,
+        "x1": 457.31651138509557,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 5.39,
+      "overlap_h": 10.0,
+      "overlap_area": 53.94
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Mura di Gerusalemme ricostruite nel 455 a.E.V.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1616.8148546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Davide 1077-1037 (40 anni)",
+        "x0": 1612.2210244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.59,
+      "overlap_h": 10.0,
+      "overlap_area": 45.94
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Tempio di Gerusalemme ricostruito nel 515 a.E.V.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1659.3690893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 anni)",
+        "x0": 1644.8538475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.52,
+      "overlap_h": 10.0,
+      "overlap_area": 145.15
+    }
+  ]
+}

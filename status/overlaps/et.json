@@ -1,0 +1,189 @@
+{
+  "language": "et",
+  "language_name": "Estonian (eesti keel)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 5,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Geopoliitiline olukord, mida nimetati „külmaks sõjaks” (1945–1991)",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 389.41063183152187,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Mamelukkide sultanaat",
+        "x0": 353.56651138509557,
+        "y0": 142.842519683,
+        "x1": 460.41651138509553,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 35.84,
+      "overlap_h": 10.0,
+      "overlap_area": 358.44
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 e.m.a – 9 m.a.j",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1359.3673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Serubbaabel (Luuka 3:27)",
+        "x0": 1346.9933761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.37,
+      "overlap_h": 8.8,
+      "overlap_area": 108.89
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehabeam 997-980 (17 aastaid), saab kuningaks 41 aasta vanuselt",
+        "x0": 1412.467907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Esra",
+        "x0": 1417.0988777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.78,
+      "overlap_h": 5.2,
+      "overlap_area": 97.66
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Jeruusalemmas asuv tempel ehitati ümber 515 e.m.a",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1676.4490893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 aastaid)",
+        "x0": 1631.7138475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 44.74,
+      "overlap_h": 10.0,
+      "overlap_area": 447.35
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Etiooplased [kuušlased]: 2. Kuningate 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3152.6652718255004,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Aramealased: Hoosea 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3240.797916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 17.4,
+      "overlap_h": 8.0,
+      "overlap_area": 139.23
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "language": "jv",
+  "language_name": "Javanese (Jawa)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 765,
+  "overlap_count": 23,
+  "overlaps": [
+    {
+      "a": {
+        "index": 199,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Pungkasaning mangsané para bangsa (Lukas 21:24), Kratoné Gusti Allah wiwit mréntah ing swarga 1914 M",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 571.755766961399,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 221,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Hijrah - Lelungan saka Mekah menyang Madinah 16 Juli 622",
+        "x0": 566.2724686415851,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.48,
+      "overlap_h": 8.8,
+      "overlap_area": 48.25
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "events",
+        "keys": [
+          "gutenberg"
+        ],
+        "text": "Kitab Suci Gutenberg dicetak 1455",
+        "x0": 371.2956448659756,
+        "y0": 22.842519683,
+        "x1": 519.1856448659756,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "vulgate"
+        ],
+        "text": "Kitab Vulgate rampung digawé déning Hieronimus (terjemahan Kitab Suci basa Latin) udakara 405 M",
+        "x0": 511.70778697059205,
+        "y0": 22.842519683,
+        "x1": 938.5177869705918,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.48,
+      "overlap_h": 10.0,
+      "overlap_area": 74.78
+    },
+    {
+      "a": {
+        "index": 404,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Raja Lor saking Danièl 11",
+        "x0": 407.36506620930726,
+        "y0": 346.842519683,
+        "x1": 519.9650662093072,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "Seleukus I Nikator (ayat 5) Suriah nganti Antiokhus III (ayat 10) lan Seleukus IV (ayat 18, 19) nganti Oktavianus (ayat 20) lan Tiberius (ayat 21-24)",
+        "x0": 517.5857479155203,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.38,
+      "overlap_h": 10.0,
+      "overlap_area": 23.79
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "mohammed"
+        ],
+        "text": "Muhammad udakara 570-632",
+        "x0": 854.4401765976194,
+        "y0": 474.042519683,
+        "x1": 981.1701765976194,
+        "y1": 484.042519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 526,
+        "category": "caesars",
+        "keys": [
+          "Augustus",
+          "BCE",
+          "CE"
+        ],
+        "text": "Agustus 26 Sadurungé Masèhi (SM) - 14 Masèhi (M)",
+        "x0": 936.334373498313,
+        "y0": 473.44251968299994,
+        "x1": 1154.544373498313,
+        "y1": 483.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 44.84,
+      "overlap_h": 9.4,
+      "overlap_area": 421.46
+    },
+    {
+      "a": {
+        "index": 455,
+        "category": "periods",
+        "keys": [
+          "three-kingdoms_c"
+        ],
+        "text": "Tiongkok",
+        "x0": 1011.4387615613656,
+        "y0": 497.44251968299994,
+        "x1": 1043.8867615613656,
+        "y1": 505.44251968299994,
+        "fontsize": 8.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 528,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "Kaligula 37-41 Masèhi (M)",
+        "x0": 1029.970507918431,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 13.92,
+      "overlap_h": 8.0,
+      "overlap_area": 111.33
+    },
+    {
+      "a": {
+        "index": 82,
+        "category": "axis",
+        "keys": [],
+        "text": "100",
+        "x0": 1100.7135629741163,
+        "y0": 2.842519682999999,
+        "x1": 1118.3355629741163,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 78,
+        "category": "axis",
+        "keys": [
+          "CE"
+        ],
+        "text": "Masèhi (M)",
+        "x0": 1110.6146207752872,
+        "y0": 2.842519682999999,
+        "x1": 1162.2816207752871,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 7.72,
+      "overlap_h": 11.0,
+      "overlap_area": 84.93
+    },
+    {
+      "a": {
+        "index": 83,
+        "category": "axis",
+        "keys": [],
+        "text": "100",
+        "x0": 1100.7135629741163,
+        "y0": 582.433070807,
+        "x1": 1118.3355629741163,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 79,
+        "category": "axis",
+        "keys": [
+          "CE"
+        ],
+        "text": "Masèhi (M)",
+        "x0": 1110.6146207752872,
+        "y0": 582.433070807,
+        "x1": 1162.2816207752871,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 7.72,
+      "overlap_h": 11.0,
+      "overlap_area": 84.93
+    },
+    {
+      "a": {
+        "index": 80,
+        "category": "axis",
+        "keys": [
+          "BCE"
+        ],
+        "text": "Sadurungé Masèhi (SM)",
+        "x0": 1166.2816207752871,
+        "y0": 2.842519682999999,
+        "x1": 1277.755620775287,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "r",
+        "white_background": false
+      },
+      "b": {
+        "index": 76,
+        "category": "axis",
+        "keys": [],
+        "text": "200",
+        "x0": 1264.9847363776287,
+        "y0": 2.842519682999999,
+        "x1": 1282.6067363776287,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 12.77,
+      "overlap_h": 11.0,
+      "overlap_area": 140.48
+    },
+    {
+      "a": {
+        "index": 81,
+        "category": "axis",
+        "keys": [
+          "BCE"
+        ],
+        "text": "Sadurungé Masèhi (SM)",
+        "x0": 1166.2816207752871,
+        "y0": 582.433070807,
+        "x1": 1277.755620775287,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "r",
+        "white_background": false
+      },
+      "b": {
+        "index": 77,
+        "category": "axis",
+        "keys": [],
+        "text": "200",
+        "x0": 1264.9847363776287,
+        "y0": 582.433070807,
+        "x1": 1282.6067363776287,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 12.77,
+      "overlap_h": 11.0,
+      "overlap_area": 140.48
+    },
+    {
+      "a": {
+        "index": 347,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manetho nulis Aegyptiaca",
+        "x0": 1222.1056090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 340,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pytagoras udakara 570 – udakara 495 SM",
+        "x0": 1300.683959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 32.25,
+      "overlap_h": 2.8,
+      "overlap_area": 90.3
+    },
+    {
+      "a": {
+        "index": 204,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Bait Suci ing Yérusalèm diwangun manèh 515 SM",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1659.0790893805686,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 260,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 taun)",
+        "x0": 1643.9738475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 15.11,
+      "overlap_h": 10.0,
+      "overlap_area": 151.05
+    },
+    {
+      "a": {
+        "index": 467,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "Pamréntahan Bersama Gonghe 841-828 SM",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1813.0571210161152,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 196,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 nganti 1473 Sadurungé Masèhi (SM) - 120 taun",
+        "x0": 1701.2457964332427,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 111.81,
+      "overlap_h": 4.1,
+      "overlap_area": 458.43
+    },
+    {
+      "a": {
+        "index": 366,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "Israèl ing ara-ara samun 1513 nganti 1473 SM – 40 taun",
+        "x0": 1732.8455817222487,
+        "y0": 423.64251968299993,
+        "x1": 1967.8955817222486,
+        "y1": 433.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 184,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 nganti 1843 Sadurungé Masèhi (SM) - 175 taun",
+        "x0": 1903.8472873953604,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 64.05,
+      "overlap_h": 6.3,
+      "overlap_area": 403.5
+    },
+    {
+      "a": {
+        "index": 367,
+        "category": "periods",
+        "keys": [
+          "timespan_judges2"
+        ],
+        "text": "Mangsane para hakim",
+        "x0": 1822.9730188361648,
+        "y0": 435.64251968299993,
+        "x1": 1921.8830188361649,
+        "y1": 445.64251968299993,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 184,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 nganti 1843 Sadurungé Masèhi (SM) - 175 taun",
+        "x0": 1903.8472873953604,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.04,
+      "overlap_h": 3.7,
+      "overlap_area": 66.73
+    },
+    {
+      "a": {
+        "index": 697,
+        "category": "pictures",
+        "keys": [],
+        "text": "Amarna EA 330",
+        "x0": 1864.5949158020858,
+        "y0": 301.842519683,
+        "x1": 1903.2281158020858,
+        "y1": 307.74251968299995,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 166,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2303 nganti 1839 Sadurungé Masèhi (SM) - 464 taun",
+        "x0": 1901.6570050833136,
+        "y0": 291.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 303.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.57,
+      "overlap_h": 2.0,
+      "overlap_area": 3.14
+    },
+    {
+      "a": {
+        "index": 166,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2303 nganti 1839 Sadurungé Masèhi (SM) - 464 taun",
+        "x0": 1901.6570050833136,
+        "y0": 291.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 303.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 248,
+        "category": "judges",
+        "keys": [
+          "Othniel"
+        ],
+        "text": "Otniel",
+        "x0": 1929.2166624199695,
+        "y0": 298.842519683,
+        "x1": 1955.5466624199694,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 26.33,
+      "overlap_h": 5.0,
+      "overlap_area": 131.65
+    },
+    {
+      "a": {
+        "index": 323,
+        "category": "books",
+        "keys": [
+          "Ruth"
+        ],
+        "text": "Rut",
+        "x0": 1942.3060680262856,
+        "y0": 250.84251968299998,
+        "x1": 1957.1660680262855,
+        "y1": 260.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 160,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2368 nganti 1930 Sadurungé Masèhi (SM) - 438 taun",
+        "x0": 1951.4859276823788,
+        "y0": 250.842519683,
+        "x1": 2217.861927682379,
+        "y1": 262.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.68,
+      "overlap_h": 10.0,
+      "overlap_area": 56.8
+    },
+    {
+      "a": {
+        "index": 353,
+        "category": "people",
+        "keys": [
+          "life-expectancy2"
+        ],
+        "text": "(Mazmur 90:10)",
+        "x0": 1952.9259303020606,
+        "y0": 376.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 386.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 178,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2177 nganti 2029 Sadurungé Masèhi (SM) - 148 taun",
+        "x0": 2005.6950378077524,
+        "y0": 373.842519683,
+        "x1": 2272.0710378077524,
+        "y1": 385.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.44,
+      "overlap_h": 9.0,
+      "overlap_area": 129.97
+    },
+    {
+      "a": {
+        "index": 384,
+        "category": "periods",
+        "keys": [
+          "joshua2"
+        ],
+        "text": "Yosua",
+        "x0": 1978.3495494399822,
+        "y0": 212.44251968300003,
+        "x1": 2005.5195494399823,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 154,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 nganti 2020 Sadurungé Masèhi (SM) - 950 taun",
+        "x0": 2000.7672797034327,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.75,
+      "overlap_h": 9.4,
+      "overlap_area": 44.67
+    },
+    {
+      "a": {
+        "index": 363,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "Israèl ing ara-ara samun 1513 nganti 1473 SM – 40 taun",
+        "x0": 1993.798404842717,
+        "y0": 22.842519683,
+        "x1": 2228.848404842717,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 126,
+        "category": "adam_moses",
+        "keys": [
+          "Deluge",
+          "BCE"
+        ],
+        "text": "Banjir Bandhang 2370 Sadurungé Masèhi (SM)",
+        "x0": 2222.8821053740276,
+        "y0": 25.842519683,
+        "x1": 2459.7501053740275,
+        "y1": 37.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.97,
+      "overlap_h": 7.0,
+      "overlap_area": 41.76
+    },
+    {
+      "a": {
+        "index": 154,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 nganti 2020 Sadurungé Masèhi (SM) - 950 taun",
+        "x0": 2000.7672797034327,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 385,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "110 taun",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2061.7009312306263,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 37.65,
+      "overlap_h": 9.4,
+      "overlap_area": 353.91
+    },
+    {
+      "a": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Ishmael_fn"
+        ],
+        "text": "18) Wong Ismaèl: Purwaning Dumadi 37:27",
+        "x0": 2587.69133831672,
+        "y0": 543.6425196829999,
+        "x1": 2734.99533831672,
+        "y1": 551.6425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 690,
+        "category": "terah_familytree",
+        "keys": [
+          "Sidon_fn"
+        ],
+        "text": "14) Wong Sidon: Zakharia 9:2",
+        "x0": 2724.5839828196467,
+        "y0": 543.6425196829999,
+        "x1": 2824.175982819647,
+        "y1": 551.6425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 10.41,
+      "overlap_h": 8.0,
+      "overlap_area": 83.29
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) Wong Moab: Pangandharing Torèt 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3009.3006273225737,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Wong Asyur: Yèhèzkièl 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3104.2492718255007,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 10.93,
+      "overlap_h": 8.0,
+      "overlap_area": 87.45
+    }
+  ]
+}

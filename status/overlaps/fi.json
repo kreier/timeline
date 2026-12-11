@@ -1,0 +1,295 @@
+{
+  "language": "fi",
+  "language_name": "Finnish (Suomi)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 8,
+  "overlaps": [
+    {
+      "a": {
+        "index": 233,
+        "category": "reference_events",
+        "keys": [
+          "anointed"
+        ],
+        "text": "Valtakunnan hallitsijoiden kokoaminen (Matt. 24:31; 1. Korinttolaisille 15:50–53; 1. Tessalonikalaiskirje 4:15–17)",
+        "x0": 41.65515651619903,
+        "y0": 238.842519683,
+        "x1": 517.2351565161987,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Mongolivaltakunta 1206–1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 634.1752889821737,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 11.05,
+      "overlap_h": 10.0,
+      "overlap_area": 110.5
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "”Pyhien kirjoitusten uuden maailman käännös”, joka julkaistiin Manchesterissa, Englannissa 18. kesäkuuta 1960, ottaa uudelleen käyttöön nimen Jehova monissa Raamatun osissa.",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 865.6842331949956,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Johannes kirjoittaa ”Ilmestyksen” ollessaan maanpaossa Patmoksella 96–98 jaa.",
+        "x0": 763.8434894191454,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 101.84,
+      "overlap_h": 4.0,
+      "overlap_area": 407.36
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Ensimmäinen maailmansota – 1914–1918",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 297.0732795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 279.8451334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.23,
+      "overlap_h": 8.8,
+      "overlap_area": 151.61
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 eaa. – 9 jaa.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1347.3873745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Serubbaabel (Luukas 3:27)",
+        "x0": 1342.1333761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.25,
+      "overlap_h": 8.8,
+      "overlap_area": 46.24
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehabeam 997-980 (17 vuotta), tulee kuninkaaksi 41 vuoden iässä",
+        "x0": 1414.477907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Esra",
+        "x0": 1417.0988777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.78,
+      "overlap_h": 5.2,
+      "overlap_area": 97.66
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Jerusalemin muuri rakennettiin uudelleen 455 eaa.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1633.1048546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Daavid 1077-1037 (40 vuotta)",
+        "x0": 1603.6010244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 29.5,
+      "overlap_h": 10.0,
+      "overlap_area": 295.04
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Jerusalemin temppeli rakennettiin uudelleen 515 eaa.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1678.9790893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 vuotta)",
+        "x0": 1636.2138475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 42.77,
+      "overlap_h": 10.0,
+      "overlap_area": 427.65
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Etiopialaiset [kuusilaiset]: 2. Kuninkaiden kirja 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3180.9452718255006,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Aramilaiset: Hoosea 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3234.2539163284273,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 45.68,
+      "overlap_h": 8.0,
+      "overlap_area": 365.47
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "language": "ms",
+  "language_name": "Malay (Bahasa Melayu)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 4,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Kumpulan besar yang terselamat daripada Armagedon (Wahyu 7:9, 14; Mazmur 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 415.9048742041518,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "kira-kira 481/509 – 843, Merovingian hingga 751, kemudian Carolingian",
+        "x0": 399.4234088004233,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.48,
+      "overlap_h": 8.2,
+      "overlap_area": 135.15
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manetho menulis Aegyptiaca",
+        "x0": 1208.305609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagoras kira-kira 570 – kira-kira 495 SM",
+        "x0": 1295.733959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 37.2,
+      "overlap_h": 2.8,
+      "overlap_area": 104.16
+    },
+    {
+      "a": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Ezra",
+        "x0": 1417.5788777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehabeam 997-980 (17 tahun), menjadi raja pada usia 41 tahun",
+        "x0": 1426.057907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.82,
+      "overlap_h": 5.2,
+      "overlap_area": 51.07
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Bait Suci di Yerusalem dibina semula 515 SM",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1641.2390893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 tahun)",
+        "x0": 1638.4638475406068,
+        "y0": 22.842519683,
+        "x1": 1750.783847540607,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.78,
+      "overlap_h": 10.0,
+      "overlap_area": 27.75
+    }
+  ]
+}

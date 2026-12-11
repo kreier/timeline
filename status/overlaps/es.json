@@ -1,0 +1,227 @@
+{
+  "language": "es",
+  "language_name": "Spanish (Español)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 6,
+  "overlaps": [
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "La “Traducción del Nuevo Mundo de las Santas Escrituras”, publicada en Manchester, Inglaterra, el 18 de junio de 1960, reintroduce el nombre Jehová en muchas partes de la Biblia",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 863.0442331949957,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Juan escribe “Apocalipsis” mientras estaba exiliado en Patmos 96-98 e.c.",
+        "x0": 797.0134894191453,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 66.03,
+      "overlap_h": 4.0,
+      "overlap_area": 264.12
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Guerra de Secesión estadounidense 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 350.4270346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Imperio incaico",
+        "x0": 305.12168615667315,
+        "y0": 422.44251968299994,
+        "x1": 375.80168615667316,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 45.31,
+      "overlap_h": 10.0,
+      "overlap_area": 453.05
+    },
+    {
+      "a": {
+        "index": 216,
+        "category": "reference_events",
+        "keys": [
+          "declaration_independence"
+        ],
+        "text": "Declaración de Independencia de las 13 colonias en América, 1776",
+        "x0": 195.79328203754378,
+        "y0": 538.842519683,
+        "x1": 484.1632820375437,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 440,
+        "category": "periods",
+        "keys": [
+          "southern-song_c"
+        ],
+        "text": "Song meridional",
+        "x0": 469.0467860052145,
+        "y0": 538.842519683,
+        "x1": 543.1567860052145,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 15.12,
+      "overlap_h": 10.0,
+      "overlap_area": 151.16
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "3 de septiembre de 32 a.e.c.",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1304.9249760303621,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "Ezequías 746-716 (29 años), se convierte en rey a la edad de 25 años",
+        "x0": 1260.541245976166,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 44.38,
+      "overlap_h": 10.0,
+      "overlap_area": 443.84
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehoboam 997-980 (17 años), se convierte en rey a la edad de 41 años",
+        "x0": 1396.447907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Esdras",
+        "x0": 1406.68887775914,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 29.19,
+      "overlap_h": 5.2,
+      "overlap_area": 151.79
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Reconstrucción del muro de Jerusalén 455 a.e.c.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1624.4348546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "David 1077-1037 (40 años)",
+        "x0": 1615.0710244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.36,
+      "overlap_h": 10.0,
+      "overlap_area": 93.64
+    }
+  ]
+}

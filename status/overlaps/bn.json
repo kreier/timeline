@@ -1,0 +1,359 @@
+{
+  "language": "bn",
+  "language_name": "Bengali (বাংলা)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 10,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "“স্নায়ুযুদ্ধ” (কোল্ড ওয়ার) আখ্যায়িত ভূরাজনৈতিক পরিস্থিতি ১৯৪৫–১৯৯১",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 384.1406318315219,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "মামলুক সালতানাত",
+        "x0": 368.6765113850956,
+        "y0": 142.842519683,
+        "x1": 445.3065113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 15.46,
+      "overlap_h": 10.0,
+      "overlap_area": 154.64
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "গ্যালিলিও গ্যালিলি",
+        "x0": 234.382732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.97,
+      "overlap_h": 4.1,
+      "overlap_area": 28.57
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "দানিয়েল ১১ অধ্যায়ের উত্তর দেশের রাজা",
+        "x0": 381.0850662093073,
+        "y0": 346.842519683,
+        "x1": 546.2450662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "সিরিয়ার প্রথম সেলেউকোস নিকাটর (পদ ৫) থেকে তৃতীয় অ্যান্টিওকোস (পদ ১০) এবং চতুর্থ সেলেউকোস (পদ ১৮, ১৯) হয়ে অগাস্টাস (অক্টাভিয়ান) (পদ ২০) ও তিবিরিয় (পদ ২১–২৪) পর্যন্ত",
+        "x0": 403.96574791551996,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 142.28,
+      "overlap_h": 10.0,
+      "overlap_area": 1422.79
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "ব্ল্যাক ডেথ (মহামারি) ১৩৪৬–১৩৫৩",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 563.7754080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "আল-খোয়ারিজমি ‘আল-জাবর’ (বীজগণিত) রচনা করেন",
+        "x0": 517.9080660206305,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 45.87,
+      "overlap_h": 8.8,
+      "overlap_area": 403.63
+    },
+    {
+      "a": {
+        "index": 413,
+        "category": "periods",
+        "keys": [
+          "king_south_light_c"
+        ],
+        "text": "দানিয়েল ১১ অধ্যায়ের দক্ষিণ দেশের রাজা",
+        "x0": 560.0383569531707,
+        "y0": 382.842519683,
+        "x1": 728.6883569531707,
+        "y1": 392.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 415,
+        "category": "periods",
+        "keys": [
+          "king_south"
+        ],
+        "text": "প্রথম, দ্বিতীয়, তৃতীয়, চতুর্থ টলেমি (পদ ১১, ১২), পঞ্চম টলেমি (পদ ১৫, ১৬) থেকে ৩১ খ্রিস্টপূর্বের অ্যাক্টিয়ামের যুদ্ধ পর্যন্ত",
+        "x0": 715.9849528266318,
+        "y0": 382.842519683,
+        "x1": 1178.434952826632,
+        "y1": 392.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.7,
+      "overlap_h": 10.0,
+      "overlap_area": 127.03
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "গালবা, ওথো এবং ভিটেলাস (চার সম্রাটের বছর) 68-69 খ্রিস্টাব্দ",
+        "x0": 880.2534679238461,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "সিসারো ১০৬–৪৩ খ্রিস্টপূর্ব",
+        "x0": 1120.151211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.09,
+      "overlap_h": 9.4,
+      "overlap_area": 38.47
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "উলফিলা বাইবেল",
+        "x0": 899.8041687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "যিশুকে বাপ্তিস্ম দেওয়া হয়েছিল ২৯ খ্রিস্টাব্দের শরৎকালে",
+        "x0": 928.3117981987979,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 40.32,
+      "overlap_h": 10.0,
+      "overlap_area": 403.22
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "মানেথো ‘ইজিপ্টিয়াকা’ রচনা করেন",
+        "x0": 1197.1356090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "পিথাগোরাস আনু. ৫৭০ – আনু. ৪৯৫ খ্রিস্টপূর্ব",
+        "x0": 1301.2239593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 31.71,
+      "overlap_h": 2.8,
+      "overlap_area": 88.79
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "২০৭ খ্রিস্টপূর্ব – ৯ খ্রিস্টাব্দ",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1378.1173745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "জেরুব্বাবেল (লূক ৩:২৭)",
+        "x0": 1360.5633761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.55,
+      "overlap_h": 8.8,
+      "overlap_area": 154.48
+    },
+    {
+      "a": {
+        "index": 697,
+        "category": "terah_familytree",
+        "keys": [
+          "Amorite_fn"
+        ],
+        "text": "১৯) ইমোরীয়রা: বিচারকর্ত্তৃগণের বিবরণ ৬:১০",
+        "x0": 2587.69133831672,
+        "y0": 553.842519683,
+        "x1": 2728.4513383167196,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 693,
+        "category": "terah_familytree",
+        "keys": [
+          "Heth_fn"
+        ],
+        "text": "১৫) হিত্তীয়রা: আদিপুস্তক ১৫:২০",
+        "x0": 2724.5839828196467,
+        "y0": 553.842519683,
+        "x1": 2826.3039828196465,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 3.87,
+      "overlap_h": 8.0,
+      "overlap_area": 30.94
+    }
+  ]
+}

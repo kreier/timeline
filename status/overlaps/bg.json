@@ -1,0 +1,894 @@
+{
+  "language": "bg",
+  "language_name": "Bulgarian (български)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 25,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Голямо множество оцелява след Армагедон (Откровение 7:9, 14; Псалм 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 398.704874204152,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "ок. 481/509 – 843 г., Меровингска династия до 751 г., след това Каролингска династия",
+        "x0": 315.83340880042334,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 82.87,
+      "overlap_h": 8.2,
+      "overlap_area": 679.55
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "„Свето писание — Превод на новия свят“, издаден в Манчестър, Англия, на 18 юни 1960 г., възстановява името Йехова на много места в Библията",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 751.8342331949957,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Йоан написва „Откровението“, докато е в изгнание на остров Патмос през 96–98 г. н.е.",
+        "x0": 718.0734894191453,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 33.76,
+      "overlap_h": 4.0,
+      "overlap_area": 135.04
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Геополитическата обстановка, известна като „Студена война“ (1945–1991 г.)",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 445.11063183152174,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Мамлюкски султанат",
+        "x0": 356.9765113850956,
+        "y0": 142.842519683,
+        "x1": 457.00651138509556,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 88.13,
+      "overlap_h": 10.0,
+      "overlap_area": 881.34
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Англо-американската световна сила е символизирана от стъпалата от желязо, смесено с глина, в пророчеството от Даниил 2:33, 41–43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 726.6112586467292,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Железни крака от Даниил 2",
+        "x0": 721.4367072362146,
+        "y0": 448.842519683,
+        "x1": 852.0267072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 5.17,
+      "overlap_h": 10.0,
+      "overlap_area": 51.75
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Първата световна война – 1914–1918 г.",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 291.8632795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 279.8451334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.02,
+      "overlap_h": 8.8,
+      "overlap_area": 105.76
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "С края на времето на народите (Лука 21:24) Божието царство започва да властва на небето през 1914 г. н.е.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 603.625766961399,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Хиджра – преселението от Мека в Медина, 16 юли 622 г.",
+        "x0": 568.0324686415851,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 35.59,
+      "overlap_h": 8.8,
+      "overlap_area": 313.22
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Американската гражданска война 1861–1865 г.",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 359.14703466703816,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Империята на инките",
+        "x0": 304.9366861566732,
+        "y0": 422.44251968299994,
+        "x1": 375.98668615667316,
+        "y1": 429.44251968299994,
+        "fontsize": 7.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 54.21,
+      "overlap_h": 7.0,
+      "overlap_area": 379.47
+    },
+    {
+      "a": {
+        "index": 216,
+        "category": "reference_events",
+        "keys": [
+          "declaration_independence"
+        ],
+        "text": "Декларация за независимост на 13-те колонии в Америка, 1776 г.",
+        "x0": 195.79328203754378,
+        "y0": 538.842519683,
+        "x1": 490.9232820375437,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 440,
+        "category": "periods",
+        "keys": [
+          "southern-song_c"
+        ],
+        "text": "Южна Сун",
+        "x0": 481.52678600521455,
+        "y0": 538.842519683,
+        "x1": 530.6767860052146,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 9.4,
+      "overlap_h": 10.0,
+      "overlap_area": 93.96
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Галилео Галилей",
+        "x0": 233.402732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.95,
+      "overlap_h": 4.1,
+      "overlap_area": 32.59
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Черната смърт 1346–1353 г.",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 552.8954080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Ал-Хорезми написва „Ал-Джабр“ (Алгебра)",
+        "x0": 542.7180660206303,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.18,
+      "overlap_h": 8.8,
+      "overlap_area": 89.56
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Монголската империя 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 659.0752889821737,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "Дионисий Малки (Ексигус), създател на летоброенето „Anno Domini“",
+        "x0": 597.3156993998308,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 61.76,
+      "overlap_h": 10.0,
+      "overlap_area": 617.6
+    },
+    {
+      "a": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "Второто затваряне на Павел в Рим ок. 65 г. н.е., написването на 2 Тимотей, екзекуцията на Павел",
+        "x0": 692.8993115324129,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 241,
+        "category": "events",
+        "keys": [
+          "rosetta"
+        ],
+        "text": "Камъкът от Розета, 196 г. пр.н.е.",
+        "x0": 1123.3325631996045,
+        "y0": 178.842519683,
+        "x1": 1266.5125631996045,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.58,
+      "overlap_h": 10.0,
+      "overlap_area": 35.77
+    },
+    {
+      "a": {
+        "index": 465,
+        "category": "periods",
+        "keys": [
+          "tang-dynasty1_c"
+        ],
+        "text": "Тан",
+        "x0": 798.539248044636,
+        "y0": 526.842519683,
+        "x1": 814.3492480446359,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Галба, Отон и Вителий (Годината на четиримата императори) 68-69 н.е.",
+        "x0": 805.803467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 8.55,
+      "overlap_h": 3.4,
+      "overlap_area": 29.06
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Галба, Отон и Вителий (Годината на четиримата императори) 68-69 н.е.",
+        "x0": 805.803467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Цицерон 106–43 г. пр.н.е.",
+        "x0": 1106.161211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.08,
+      "overlap_h": 9.4,
+      "overlap_area": 169.97
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Въпросът за обрязването в Антиохия, съборът в Йерусалим ок. 49 г. н.е.",
+        "x0": 813.9344477417189,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Свитъците от Мъртво море, написани",
+        "x0": 1130.3913744122367,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.33,
+      "overlap_h": 10.0,
+      "overlap_area": 53.33
+    },
+    {
+      "a": {
+        "index": 530,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "Калигула 37-41 н.е.",
+        "x0": 1053.870507918431,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Манетон написва „Египтика“ („Aegyptiaca“)",
+        "x0": 1137.825609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.24,
+      "overlap_h": 7.0,
+      "overlap_area": 15.71
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Манетон написва „Египтика“ („Aegyptiaca“)",
+        "x0": 1137.825609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Питагор, ок. 570 – ок. 495 г. пр.н.е.",
+        "x0": 1321.473959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.46,
+      "overlap_h": 2.8,
+      "overlap_area": 32.09
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "3 септември, 32 г. пр.н.е.",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1296.964976030362,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "Езекия 746-716 (29 години), става цар на възраст 25 години",
+        "x0": 1286.6612459761661,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.3,
+      "overlap_h": 10.0,
+      "overlap_area": 103.04
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 г. пр.н.е. – 9 г. н.е.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1377.1073745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Зоровавел (Лука 3:27)",
+        "x0": 1358.7833761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.32,
+      "overlap_h": 8.8,
+      "overlap_area": 161.25
+    },
+    {
+      "a": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Ездра",
+        "x0": 1408.8088777591402,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Ровоам 997-980 (17 години), става цар на възраст 41 години",
+        "x0": 1428.507907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.37,
+      "overlap_h": 5.2,
+      "overlap_area": 38.33
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Стената на Йерусалим е възстановена през 455 г. пр.н.е.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1672.0948546998666,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Давид 1077-1037 (40 години)",
+        "x0": 1600.5310244201382,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 71.56,
+      "overlap_h": 10.0,
+      "overlap_area": 715.64
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Храмът в Йерусалим е възстановен през 515 г. пр.н.е.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1690.1790893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Саул 1117-1077 (40 години)",
+        "x0": 1629.1138475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 61.07,
+      "overlap_h": 10.0,
+      "overlap_area": 610.65
+    },
+    {
+      "a": {
+        "index": 260,
+        "category": "judges",
+        "keys": [
+          "Abdon"
+        ],
+        "text": "Абдон",
+        "x0": 1779.4624652007851,
+        "y0": 370.842519683,
+        "x1": 1807.4224652007852,
+        "y1": 380.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 356,
+        "category": "people",
+        "keys": [
+          "life-expectancy"
+        ],
+        "text": "Средна продължителност на живота: 75 години",
+        "x0": 1805.6959303020606,
+        "y0": 364.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 374.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.73,
+      "overlap_h": 4.0,
+      "overlap_area": 6.91
+    },
+    {
+      "a": {
+        "index": 356,
+        "category": "people",
+        "keys": [
+          "life-expectancy"
+        ],
+        "text": "Средна продължителност на живота: 75 години",
+        "x0": 1805.6959303020606,
+        "y0": 364.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 374.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 254,
+        "category": "judges",
+        "keys": [
+          "Gideon"
+        ],
+        "text": "Гедеон",
+        "x0": 1832.081952423944,
+        "y0": 370.842519683,
+        "x1": 1863.221952423944,
+        "y1": 380.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 31.14,
+      "overlap_h": 4.0,
+      "overlap_area": 124.56
+    },
+    {
+      "a": {
+        "index": 698,
+        "category": "terah_familytree",
+        "keys": [
+          "Hivite_fn"
+        ],
+        "text": "20) Евейци [Гаваон]: Исус Навиев 9:3, 7",
+        "x0": 2587.69133831672,
+        "y0": 564.042519683,
+        "x1": 2728.0193383167198,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Jebusite_fn"
+        ],
+        "text": "16) Йевусейци: Исус Навиев 15:63",
+        "x0": 2724.5839828196467,
+        "y0": 564.042519683,
+        "x1": 2847.599982819647,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 3.44,
+      "overlap_h": 8.0,
+      "overlap_area": 27.48
+    }
+  ]
+}

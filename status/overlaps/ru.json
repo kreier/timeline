@@ -1,0 +1,325 @@
+{
+  "language": "ru",
+  "language_name": "Russian (Русский)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 9,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Великое множество людей переживает Армагеддон (Откровение 7:9, 14; Псалом 37:9–11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 442.29487420415194,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "ок. 481/509 – 843 гг., Меровинги до 751 г., затем Каролинги",
+        "x0": 437.48340880042315,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.81,
+      "overlap_h": 8.2,
+      "overlap_area": 39.45
+    },
+    {
+      "a": {
+        "index": 220,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation2"
+        ],
+        "text": "Пересмотренное издание «Священное Писание — Перевод нового мира» представлено на ежегодном собрании в 2013 г., оптимизировано для цифрового и онлайн-использования",
+        "x0": 65.88627973824036,
+        "y0": 208.842519683,
+        "x1": 881.0262797382396,
+        "y1": 218.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 360,
+        "category": "objects",
+        "keys": [
+          "codex_vaticanus"
+        ],
+        "text": "Ватиканский кодекс написан",
+        "x0": 868.1326976618211,
+        "y0": 212.44251968300003,
+        "x1": 1000.0126976618211,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.89,
+      "overlap_h": 6.4,
+      "overlap_area": 82.52
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "В «Переводе нового мира Священного Писания», выпущенном в Манчестере, Англия, 18 июня 1960 года, имя Иегова вновь появляется во многих частях Библии.",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 818.9642331949957,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Иоанн пишет «Откровение» во время ссылки на Патмос в 96–98 гг. н.э.",
+        "x0": 792.2634894191453,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 26.7,
+      "overlap_h": 4.0,
+      "overlap_area": 106.8
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Галилео Галилей",
+        "x0": 233.402732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.95,
+      "overlap_h": 4.1,
+      "overlap_area": 32.59
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Черная смерть 1346-1353 гг.",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 555.8254080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "аль-Хорезми пишет «Аль-Джабр» (Алгебра)",
+        "x0": 543.5180660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.31,
+      "overlap_h": 8.8,
+      "overlap_area": 108.3
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Монгольская империя 1206–1294 гг.",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 667.3152889821737,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "Дионисий Малый, создатель летоисчисления от Рождества Христова (Anno Domini)",
+        "x0": 530.595699399831,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 136.72,
+      "overlap_h": 10.0,
+      "overlap_area": 1367.2
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Гальба, Отон и Вителлий (Год четырех императоров) 68-69 н.э.",
+        "x0": 845.803467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Цицерон 106–43 гг. до н.э.",
+        "x0": 1103.2712111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.97,
+      "overlap_h": 9.4,
+      "overlap_area": 197.14
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 г. до н.э. – 9 г. н.э.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1376.2173745566927,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Зоровавель (Луки 3:27)",
+        "x0": 1353.4233761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.79,
+      "overlap_h": 8.8,
+      "overlap_area": 200.59
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Храм в Иерусалиме восстановлен в 515 г. до н.э.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1667.3190893805686,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Сау́л 1117-1077 (40 года)",
+        "x0": 1640.8338475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 26.49,
+      "overlap_h": 10.0,
+      "overlap_area": 264.85
+    }
+  ]
+}

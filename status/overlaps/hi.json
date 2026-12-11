@@ -1,0 +1,45 @@
+{
+  "language": "hi",
+  "language_name": "Hindi (हिन्दी)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 1,
+  "overlaps": [
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "मनेथो एजिपियाका लिखता है",
+        "x0": 1231.035609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "पाइथागोरस लगभग 570 – लगभग 495 सा.यु.पू.",
+        "x0": 1301.373959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 31.56,
+      "overlap_h": 2.8,
+      "overlap_area": 88.37
+    }
+  ]
+}

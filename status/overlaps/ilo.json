@@ -1,0 +1,362 @@
+{
+  "language": "ilo",
+  "language_name": "Iloko (Illocano)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 10,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Maysa a dakkel a bunggoy ti makalasat iti Armagedon (Apocalipsis 7:9, 14; Salmo 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 423.1448742041519,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "agarup 481/509 – 843, Merovingian agingga iti 751, kalpasanna Carolingian",
+        "x0": 382.3534088004234,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 40.79,
+      "overlap_h": 8.2,
+      "overlap_area": 334.49
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Ngudo ti panawen dagiti nasion (Lucas 21:24), mangrugin nga agturay ti Pagarian ti Dios idiay langit 1914 K.P.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 582.805766961399,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Hijrah – Panagdaliasat manipud Mecca agturong Medina, Hulio 16, 622",
+        "x0": 517.2724686415852,
+        "y0": 462.042519683,
+        "x1": 819.672468641585,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 65.53,
+      "overlap_h": 8.8,
+      "overlap_area": 576.69
+    },
+    {
+      "a": {
+        "index": 484,
+        "category": "periods",
+        "keys": [
+          "maya_postclassic_c"
+        ],
+        "text": "Sibilisasion ti Maya – kalpasan ti klasiko a panawen",
+        "x0": 373.06452750884,
+        "y0": 298.24251968299995,
+        "x1": 604.09452750884,
+        "y1": 308.24251968299995,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 523,
+        "category": "periods",
+        "keys": [
+          "100_years_war"
+        ],
+        "text": "Gubat ti Sangagasut a Tawen 1337 – 1453",
+        "x0": 434.45354326264,
+        "y0": 298.842519683,
+        "x1": 611.09354326264,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 169.64,
+      "overlap_h": 9.4,
+      "overlap_area": 1594.63
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Kadakkelan a siudad idiay America, naibangon dagiti piramid agarup 200 K.P.",
+        "x0": 424.06747255551227,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.46,
+      "overlap_h": 10.0,
+      "overlap_area": 64.61
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Nangisit nga Ipapatay 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 569.3954080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Insurat ni al-Khwarizmi ti Al-Jabr (Algebra)",
+        "x0": 559.8580660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.54,
+      "overlap_h": 8.8,
+      "overlap_area": 83.93
+    },
+    {
+      "a": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Insurat ni al-Khwarizmi ti Al-Jabr (Algebra)",
+        "x0": 559.8580660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 392,
+        "category": "periods",
+        "keys": [
+          "missionary2"
+        ],
+        "text": "Maikadua a Panagdaliasat ni Pablo kas Misionero agarup 49-52 K.P. kaduana ni Silas (Silvanus)",
+        "x0": 730.8317360076837,
+        "y0": 130.842519683,
+        "x1": 1134.0817360076837,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.35,
+      "overlap_h": 10.0,
+      "overlap_area": 63.46
+    },
+    {
+      "a": {
+        "index": 485,
+        "category": "periods",
+        "keys": [
+          "maya_postclassic"
+        ],
+        "text": "950-1539",
+        "x0": 657.3147685134048,
+        "y0": 298.24251968299995,
+        "x1": 697.3447685134048,
+        "y1": 308.24251968299995,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 518,
+        "category": "periods",
+        "keys": [
+          "vandals"
+        ],
+        "text": "Pagarian dagiti Vandalo ken Alano 435 – 534",
+        "x0": 682.7627174060409,
+        "y0": 297.64251968299993,
+        "x1": 870.1527174060409,
+        "y1": 307.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.58,
+      "overlap_h": 9.4,
+      "overlap_area": 137.07
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Insurat ni Manetho ti Aegyptiaca",
+        "x0": 1195.475609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagoras agarup 570 – agarup 495 K.K.P.",
+        "x0": 1294.423959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 38.51,
+      "overlap_h": 2.8,
+      "overlap_area": 107.83
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Naibangon manen ti pader ti Jerusalem idi 455 K.K.P.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1640.7648546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "David 1077-1037 (40 tawen)",
+        "x0": 1609.8310244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 30.93,
+      "overlap_h": 10.0,
+      "overlap_area": 309.34
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Naibangon manen ti templo idiay Jerusalem idi 515 K.K.P.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1693.7790893805686,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 tawen)",
+        "x0": 1637.1938475406068,
+        "y0": 22.842519683,
+        "x1": 1750.783847540607,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 56.59,
+      "overlap_h": 10.0,
+      "overlap_area": 565.85
+    }
+  ]
+}

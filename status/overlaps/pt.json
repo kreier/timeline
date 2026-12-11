@@ -1,0 +1,46 @@
+{
+  "language": "pt",
+  "language_name": "Portuguese (Português)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 1,
+  "overlaps": [
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Muralha de Jerusalém reconstruída em 455 AEC",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1621.8148546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Davi 1077-1037 (40 anos)",
+        "x0": 1620.6810244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.13,
+      "overlap_h": 10.0,
+      "overlap_area": 11.34
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "language": "ceb",
+  "language_name": "Cebuano (Bisayâ)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 19,
+  "overlaps": [
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "Ang “Bag-ong Kalibotang Hubad sa Balaang Kasulatan” nga giluwatan sa Manchester, England niadtong Hunyo 18, 1960, nagpasig-uli sa ngalang Jehova sa daghang bahin sa Bibliya",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 862.4142331949951,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Gisulat ni Juan ang “Pinadayag” samtang gidestiyero sa Patmos 96-98 K.P.",
+        "x0": 793.8934894191455,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 68.52,
+      "overlap_h": 4.0,
+      "overlap_area": 274.08
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Geopolitikal nga kahimtang nga gitawag ug “Cold War” 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 381.3006318315219,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Sultanato sa Mamluk",
+        "x0": 359.1665113850956,
+        "y0": 142.842519683,
+        "x1": 454.8165113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 22.13,
+      "overlap_h": 10.0,
+      "overlap_area": 221.34
+    },
+    {
+      "a": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Ikaduhang Gubat sa Kalibotan – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 514.842519683,
+        "x1": 288.63150831203916,
+        "y1": 524.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 436,
+        "category": "periods",
+        "keys": [
+          "ming-dynasty_c"
+        ],
+        "text": "Dinastiya sa Ming sa Imperyal nga China",
+        "x0": 267.3581155786615,
+        "y0": 514.842519683,
+        "x1": 412.47011557866153,
+        "y1": 522.842519683,
+        "fontsize": 8.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 21.27,
+      "overlap_h": 8.0,
+      "overlap_area": 170.19
+    },
+    {
+      "a": {
+        "index": 400,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Ikaduhang Gubat sa Kalibotan – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 130.842519683,
+        "x1": 288.63150831203916,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Copernicus"
+        ],
+        "text": "Nicolaus Copernicus",
+        "x0": 266.85240965408855,
+        "y0": 130.842519683,
+        "x1": 357.71240965408856,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 21.78,
+      "overlap_h": 10.0,
+      "overlap_area": 217.79
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Ang Anglo-Amerikanong Gahom sa Kalibotan gisimbolo sa mga tiil nga puthaw nga gisagol sa yutang-kulonon sa tagna sa Daniel 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 714.1012586467292,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Puthaw nga mga bitiis gikan sa Daniel 2",
+        "x0": 698.5167072362145,
+        "y0": 448.842519683,
+        "x1": 874.9467072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 15.58,
+      "overlap_h": 10.0,
+      "overlap_area": 155.85
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Kataposan sa panahon sa mga nasod (Lucas 21:24), ang Gingharian sa Diyos nagsugod sa pagmando sa langit niadtong 1914 K.P.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 671.125766961399,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Hijrah – Panaw gikan sa Mecca paingon sa Medina, Hulyo 16, 622",
+        "x0": 542.2124686415852,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 128.91,
+      "overlap_h": 8.8,
+      "overlap_area": 1134.44
+    },
+    {
+      "a": {
+        "index": 228,
+        "category": "reference_events",
+        "keys": [
+          "tischendorf"
+        ],
+        "text": "Nadiskobrehan ni Tischendorf ang Codex Sinaiticus gikan sa ika-4 nga siglo kaniadtong 1844",
+        "x0": 158.29068182164352,
+        "y0": 106.842519683,
+        "x1": 552.280681821643,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 354,
+        "category": "people",
+        "keys": [
+          "Al-Ghazali"
+        ],
+        "text": "Al-Ghazali",
+        "x0": 540.5241995289471,
+        "y0": 106.842519683,
+        "x1": 584.954199528947,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.76,
+      "overlap_h": 10.0,
+      "overlap_area": 117.56
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Hari sa amihanan gikan sa Daniel 11",
+        "x0": 382.38506620930724,
+        "y0": 346.842519683,
+        "x1": 544.9450662093072,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "Seleucus I Nicator (b. 5) sa Sirya hangtod kang Antiochus III (b. 10) ug Seleucus IV (b. 18, 19) hangtod kang Octavian (b. 20) ug Tiberius (b. 21-24)",
+        "x0": 513.9457479155205,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 31.0,
+      "overlap_h": 10.0,
+      "overlap_area": 309.99
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Itom nga Kamatayon 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 565.0354080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Si al-Khwarizmi nagsulat sa Al-Jabr (Algebra)",
+        "x0": 548.2780660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.76,
+      "overlap_h": 8.8,
+      "overlap_area": 147.46
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Ang isyu sa pagtuli sa Antioquia, Komperensya sa Jerusalem mga 49 K.P.",
+        "x0": 827.7544477417189,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Gisulat ang Mga Linukot nga Basahon sa Patayng Dagat",
+        "x0": 1064.3813744122367,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 71.34,
+      "overlap_h": 10.0,
+      "overlap_area": 713.43
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Wulfila nga Bibliya",
+        "x0": 889.8141687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Si Jesus gibawtismohan sa tingdagdag 29 K.P.",
+        "x0": 952.0917981987977,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.54,
+      "overlap_h": 10.0,
+      "overlap_area": 165.42
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Gisulat ni Manetho ang Aegyptiaca",
+        "x0": 1184.485609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagoras mga 570 – mga 495 W.K.P.",
+        "x0": 1314.383959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.55,
+      "overlap_h": 2.8,
+      "overlap_area": 51.94
+    },
+    {
+      "a": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Esdras",
+        "x0": 1406.68887775914,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehoboam 997-980 (17 ka tuig), nahimong hari sa edad nga 41  ",
+        "x0": 1427.3879079626481,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.49,
+      "overlap_h": 5.2,
+      "overlap_area": 44.15
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Ang paril sa Jerusalem gitukod pag-usab niadtong 455 W.K.P.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1675.1648546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "David 1077-1037 (40 ka tuig)",
+        "x0": 1607.9610244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 67.2,
+      "overlap_h": 10.0,
+      "overlap_area": 672.04
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Templo sa Jerusalem gitukod pag-usab niadtong 515 W.K.P.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1701.9990893805686,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 ka tuig)",
+        "x0": 1635.3238475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 66.68,
+      "overlap_h": 10.0,
+      "overlap_area": 666.75
+    },
+    {
+      "a": {
+        "index": 254,
+        "category": "judges",
+        "keys": [
+          "Gideon"
+        ],
+        "text": "Gideon",
+        "x0": 1831.9619524239438,
+        "y0": 370.842519683,
+        "x1": 1863.341952423944,
+        "y1": 380.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 356,
+        "category": "people",
+        "keys": [
+          "life-expectancy"
+        ],
+        "text": "Gilaomang gitas-on sa kinabuhi 75 ka tuig",
+        "x0": 1841.6459303020606,
+        "y0": 364.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 374.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 21.7,
+      "overlap_h": 4.0,
+      "overlap_area": 86.78
+    },
+    {
+      "a": {
+        "index": 697,
+        "category": "terah_familytree",
+        "keys": [
+          "Amorite_fn"
+        ],
+        "text": "19) Mga Amorihanon: Maghuhukom 6:10",
+        "x0": 2587.69133831672,
+        "y0": 553.842519683,
+        "x1": 2726.4673383167196,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 693,
+        "category": "terah_familytree",
+        "keys": [
+          "Heth_fn"
+        ],
+        "text": "15) Mga Hithanon: Genesis 15:20",
+        "x0": 2724.5839828196467,
+        "y0": 553.842519683,
+        "x1": 2838.1839828196466,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 1.88,
+      "overlap_h": 8.0,
+      "overlap_area": 15.07
+    },
+    {
+      "a": {
+        "index": 698,
+        "category": "terah_familytree",
+        "keys": [
+          "Hivite_fn"
+        ],
+        "text": "20) Mga Hivihanon [Gabaon]: Josue 9:3, 7",
+        "x0": 2587.69133831672,
+        "y0": 564.042519683,
+        "x1": 2729.0273383167196,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Jebusite_fn"
+        ],
+        "text": "16) Mga Jebusihanon: Josue 15:63",
+        "x0": 2724.5839828196467,
+        "y0": 564.042519683,
+        "x1": 2841.023982819647,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 4.44,
+      "overlap_h": 8.0,
+      "overlap_area": 35.55
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Mga Etiopianhon [Cusanhon]: 2 Hari 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3147.2812718255004,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Mga Arameanhon: Oseas 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3250.837916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 12.02,
+      "overlap_h": 8.0,
+      "overlap_area": 96.15
+    }
+  ]
+}

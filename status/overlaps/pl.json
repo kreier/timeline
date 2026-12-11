@@ -1,0 +1,186 @@
+{
+  "language": "pl",
+  "language_name": "Polish (polski)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 5,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Sytuacja geopolityczna określana jako „zimna wojna” 1945–1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 377.86063183152186,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Sułtanat Mameluków",
+        "x0": 358.9965113850956,
+        "y0": 142.842519683,
+        "x1": 454.9865113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 18.86,
+      "overlap_h": 10.0,
+      "overlap_area": 188.64
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Amerykańska wojna secesyjna, 1861–1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 329.70703466703816,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Imperium Inków",
+        "x0": 307.40468615667316,
+        "y0": 422.44251968299994,
+        "x1": 373.51868615667314,
+        "y1": 431.44251968299994,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 22.3,
+      "overlap_h": 9.0,
+      "overlap_area": 200.72
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Kwestia obrzezania w Antiochii, narada w Jerozolimie ok. 49 n.e.",
+        "x0": 863.9344477417187,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Spisanie zwojów znad Morza Martwego",
+        "x0": 1133.5413744122368,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.18,
+      "overlap_h": 10.0,
+      "overlap_area": 21.83
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Galba, Oton i Witeliusz (Rok czterech cesarzy) 68-69 n.e.",
+        "x0": 883.153467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Cyceron, 106–43 p.n.e.",
+        "x0": 1122.8512111785508,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.39,
+      "overlap_h": 9.4,
+      "overlap_area": 13.09
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 p.n.e. – 9 n.e.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1352.8373745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Zorobabel (Łukasza 3:27)",
+        "x0": 1349.6233761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.21,
+      "overlap_h": 8.8,
+      "overlap_area": 28.28
+    }
+  ]
+}
