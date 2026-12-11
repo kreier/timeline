@@ -1,0 +1,219 @@
+{
+  "language": "yue",
+  "language_name": "Chinese Cantonese (Simplified) [中文简体（广东话)]",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 6,
+  "overlaps": [
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "伽利略·伽利萊",
+        "x0": 237.882732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.47,
+      "overlap_h": 4.1,
+      "overlap_area": 14.22
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "但以理書11章嘅北方王",
+        "x0": 412.9650662093073,
+        "y0": 346.842519683,
+        "x1": 514.3650662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "塞琉古一世尼卡托（第5節）敘利亞到安提阿古三世（第10節）同塞琉古四世（第18、19節），直到屋大維（第20節）同提比略（第21-24節）",
+        "x0": 500.79574791552,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 13.57,
+      "overlap_h": 10.0,
+      "overlap_area": 135.69
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "加爾巴、奧托同維特利烏斯（四皇之年） 68-69 公元",
+        "x0": 894.093467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "西塞羅公元前106-43年",
+        "x0": 1120.0112111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.23,
+      "overlap_h": 9.4,
+      "overlap_area": 39.78
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "曼內托撰寫《埃及史》（Aegyptiaca）",
+        "x0": 1161.745609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "畢達哥拉斯，約公元前570年-約公元前495年",
+        "x0": 1278.5339593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 54.4,
+      "overlap_h": 2.8,
+      "overlap_area": 152.32
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "公元前207年–公元9年",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1376.3673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "所羅巴伯（路加福音3:27）",
+        "x0": 1337.8033761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 38.56,
+      "overlap_h": 8.8,
+      "overlap_area": 339.36
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) 埃塞俄比亞人［古實人］：列王紀下19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3150.8492718255006,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) 阿拉米人：何西阿書12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3236.181916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 15.59,
+      "overlap_h": 8.0,
+      "overlap_area": 124.7
+    }
+  ]
+}

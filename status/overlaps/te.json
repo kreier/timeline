@@ -1,0 +1,638 @@
+{
+  "language": "te",
+  "language_name": "Telugu (తెలుగు)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 18,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "గొప్ప సమూహం హార్‌మెగిద్దోను నుండి బతికి బయటపడుతుంది (ప్రకటన 7:9, 14; కీర్తనలు 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 405.66487420415217,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "సుమారు సా.శ. 481/509 – 843, మెరోవింజియన్ 751 వరకు, తర్వాత కెరొలింజియన్",
+        "x0": 396.6434088004233,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.02,
+      "overlap_h": 8.2,
+      "overlap_area": 73.98
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "భూ రాజకీయ పరిస్థితి \"శీతల యుద్ధం\" అని పేర్కొనబడింది 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 371.040631831522,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "మామ్లూక్ సుల్తానేట్",
+        "x0": 363.5865113850956,
+        "y0": 142.842519683,
+        "x1": 450.39651138509555,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 7.45,
+      "overlap_h": 10.0,
+      "overlap_area": 74.54
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "గెలీలియో గెలీలీ",
+        "x0": 239.912732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.44,
+      "overlap_h": 4.1,
+      "overlap_area": 5.9
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "వుల్ఫిలా బైబిలు",
+        "x0": 900.6641687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "యేసు సా.శ. 29 శరదృతువులో బాప్తిస్మం పొందాడు",
+        "x0": 959.5117981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.12,
+      "overlap_h": 10.0,
+      "overlap_area": 91.22
+    },
+    {
+      "a": {
+        "index": 452,
+        "category": "periods",
+        "keys": [
+          "qin-dynasty"
+        ],
+        "text": "చిన్ సా.శ.పూ. 221-207",
+        "x0": 1184.6073745566925,
+        "y0": 550.842519683,
+        "x1": 1274.8073745566926,
+        "y1": 560.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 334,
+        "category": "people",
+        "keys": [
+          "confucius"
+        ],
+        "text": "కన్ఫ్యూషియస్ సా.శ.పూ. సుమారు 551 – సుమారు 479",
+        "x0": 1270.9101183937605,
+        "y0": 547.2425196830001,
+        "x1": 1464.9001183937605,
+        "y1": 557.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.9,
+      "overlap_h": 6.4,
+      "overlap_area": 24.94
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "సా.శ.పూ. సెప్టెంబరు 3, 32",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1288.8149760303622,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "హిజ్కియా 746-716 (29 సంవత్సరాలు),   25 సంవత్సరాల వయసులో రాజు అయ్యాడు",
+        "x0": 1260.4212459761661,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 28.39,
+      "overlap_h": 10.0,
+      "overlap_area": 283.94
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "మానెతో ఈజిప్టియాకా రాశాడు",
+        "x0": 1220.5456090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "పైథాగరస్ సుమారు సా.శ.పూ. 570 – సుమారు 495",
+        "x0": 1300.153959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 32.78,
+      "overlap_h": 2.8,
+      "overlap_area": 91.79
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "సా.శ.పూ. 207 – సా.శ. 9",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1364.8673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "జెరుబ్బాబెలు (లూకా 3:27)",
+        "x0": 1353.0733761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.79,
+      "overlap_h": 8.8,
+      "overlap_area": 103.79
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "రెహబాము 997-980 (17 సంవత్సరాలు),   41 సంవత్సరాల వయసులో రాజు అయ్యాడు",
+        "x0": 1409.547907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.8979079626479,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "ఎజ్రా",
+        "x0": 1412.3288777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.55,
+      "overlap_h": 5.2,
+      "overlap_area": 122.46
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "సా.శ.పూ. 455లో యెరూషలేము గోడ పునర్నిర్మాణం",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1599.8648546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "దావీదు 1077-1037 (40 సంవత్సరాలు)",
+        "x0": 1585.5210244201385,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201386,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.34,
+      "overlap_h": 10.0,
+      "overlap_area": 143.44
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "సా.శ.పూ. 515లో యెరూషలేము ఆలయం పునర్నిర్మాణం",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1637.4290893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "సౌలు 1117-1077 (40 సంవత్సరాలు)",
+        "x0": 1616.8438475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.59,
+      "overlap_h": 10.0,
+      "overlap_area": 205.85
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "గాంగ్హె రీజెన్సీ సా.శ.పూ. 841-828",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1770.007121016115,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 నుండి 1473 సా.శ.పూ. - 120 సంవత్సరాలు",
+        "x0": 1755.1017964332427,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.91,
+      "overlap_h": 4.1,
+      "overlap_area": 61.11
+    },
+    {
+      "a": {
+        "index": 368,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "ఇశ్రాయేలీయులు అరణ్యంలో సా.శ.పూ. 1513 నుండి 1473 వరకు – 40 సంవత్సరాలు",
+        "x0": 1671.0955817222487,
+        "y0": 423.64251968299993,
+        "x1": 1967.8955817222486,
+        "y1": 433.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 186,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 నుండి 1843 సా.శ.పూ. - 175 సంవత్సరాలు",
+        "x0": 1957.7032873953603,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.19,
+      "overlap_h": 6.3,
+      "overlap_area": 64.21
+    },
+    {
+      "a": {
+        "index": 250,
+        "category": "judges",
+        "keys": [
+          "Othniel"
+        ],
+        "text": "ఒత్నీయేలు",
+        "x0": 1921.1866624199695,
+        "y0": 298.842519683,
+        "x1": 1963.5766624199696,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 168,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2303 నుండి 1839 సా.శ.పూ. - 464 సంవత్సరాలు",
+        "x0": 1955.5130050833136,
+        "y0": 291.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 303.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.06,
+      "overlap_h": 5.0,
+      "overlap_area": 40.32
+    },
+    {
+      "a": {
+        "index": 387,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "110 సంవత్సరాలు",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2089.2009312306263,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 156,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 నుండి 2020 సా.శ.పూ. - 950 సంవత్సరాలు",
+        "x0": 2054.6232797034327,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 34.58,
+      "overlap_h": 9.4,
+      "overlap_area": 325.03
+    },
+    {
+      "a": {
+        "index": 687,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) మోయాబీయులు: ద్వితీయోపదేశకాండం 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3000.276627322574,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) అష్షూరీయులు: యెహెజ్కేలు 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3110.649271825501,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 1.91,
+      "overlap_h": 8.0,
+      "overlap_area": 15.26
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) ఇతియోపియన్లు [కూషీయులు]: 2 రాజులు 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3137.4412718255007,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) అరామీయులు: హోషేయ 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3221.165916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 2.18,
+      "overlap_h": 8.0,
+      "overlap_area": 17.43
+    },
+    {
+      "a": {
+        "index": 142,
+        "category": "adam_moses",
+        "keys": [
+          "years_age"
+        ],
+        "text": "70 సంవత్సరాలు",
+        "x0": 3154.279480880293,
+        "y0": 104.842519683,
+        "x1": 3208.108480880293,
+        "y1": 113.842519683,
+        "fontsize": 9,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 670,
+        "category": "terah_familytree",
+        "keys": [
+          "Mehujael"
+        ],
+        "text": "మెహూయాయేలు",
+        "x0": 3204.7989145904176,
+        "y0": 110.442519683,
+        "x1": 3251.8989145904175,
+        "y1": 120.442519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 3.31,
+      "overlap_h": 3.4,
+      "overlap_area": 11.25
+    }
+  ]
+}

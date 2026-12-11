@@ -1,0 +1,1145 @@
+{
+  "language": "my",
+  "language_name": "Myanmar (မြန်မာ)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 763,
+  "overlap_count": 33,
+  "overlaps": [
+    {
+      "a": {
+        "index": 226,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "“ငြိမ်ဝပ်ခြင်းနှင့် လုံခြုံခြင်း” (၁ သက်သာလောနိတ် ၅:၃၊ ဤသည် ဖြစ်နိုင်သောနည်းလမ်းတစ်ခု၊ QfR 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 512.851991544503,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "ဂျင်ဂစ်ခန်",
+        "x0": 480.9068594157294,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 31.95,
+      "overlap_h": 4.0,
+      "overlap_area": 127.78
+    },
+    {
+      "a": {
+        "index": 215,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "“သန့်ရှင်းသောကျမ်းစာစောင်များ ကမ္ဘာသစ်ဘာသာပြန်ကျမ်း” ၁၉၆၀ ဇွန် ၁၈ ရက် အင်္ဂလန်နိုင်ငံ၊ မန်ချက်စတာမြို့တွင် ထုတ်ဝေ၊ သမ္မာကျမ်းစာအနှံ့ ယေဟောဝါဟူသော အမည်ကို ပြန်လည်ထည့်သွင်း",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 862.7842331949973,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 398,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "ပတ်မုကျွန်းတွင် ပြည်နှင်ဒဏ်ခံရစဉ် ယောဟန်သည် “ဗျာဒိတ်ကျမ်း” ကို ရေးသားခဲ့သည် (စီအီး ၉၆–၉၈)",
+        "x0": 713.4034894191457,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 149.38,
+      "overlap_h": 4.0,
+      "overlap_area": 597.52
+    },
+    {
+      "a": {
+        "index": 397,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "“စစ်အေးတိုက်ပွဲ” ဟု သတ်မှတ်ခေါ်ဝေါ်သော ပထဝီနိုင်ငံရေးအခြေအနေ ၁၉၄၅–၁၉၉၁",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 419.5806318315218,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 492,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "မာမ်လူ ဆာလ်တနိတ်",
+        "x0": 370.6515113850956,
+        "y0": 142.842519683,
+        "x1": 443.3315113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 48.93,
+      "overlap_h": 10.0,
+      "overlap_area": 489.29
+    },
+    {
+      "a": {
+        "index": 703,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "ဂါလီလဲအို ဂါလီလဲ",
+        "x0": 235.202732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.15,
+      "overlap_h": 4.1,
+      "overlap_area": 25.21
+    },
+    {
+      "a": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "ဒံယေလ ၁၁ မှ မြောက်ဘက်ရှင်ဘုရင်",
+        "x0": 397.0350662093073,
+        "y0": 346.842519683,
+        "x1": 530.2950662093072,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 404,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "ဆေလဝ်ကပ်ပထမ နိကာတော် (ငယ် ၅) ဆီးရီးယားမှ အန်တိအိုကပ်တတိယ (ငယ် ၁၀) နှင့် ဆေလဝ်ကပ်စတုတ္ထ (ငယ် ၁၈၊ ၁၉) ဩတ်ကာဗျမ် (ငယ် ၂၀) နှင့် တိဗေရိ (ငယ် ၂၁–၂၄) အထိ",
+        "x0": 505.55574791552044,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 24.74,
+      "overlap_h": 10.0,
+      "overlap_area": 247.39
+    },
+    {
+      "a": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "အနက်ရောင် ပလိပ်ရောဂါ ၁၃၄၆–၁၃၅၃",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 565.3554080605345,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 348,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "အယ်-ခွာရစ်ဇ်မီ အယ်လ်-ဂျဗြ် (အက္ခရာသင်္ချာ) ရေးသား",
+        "x0": 520.6080660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 44.75,
+      "overlap_h": 8.8,
+      "overlap_area": 393.78
+    },
+    {
+      "a": {
+        "index": 477,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "မွန်ဂိုလ် အင်ပါယာ ၁၂၀၆–၁၂၉၄",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 627.8852889821735,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 347,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "ဒီယိုနီဆီးယပ်စ် အက်ဇီဂွပ်စ်၊ အန်နို ဒိုမီနီ (Anno Domini) တီထွင်သူ",
+        "x0": 609.1156993998309,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.77,
+      "overlap_h": 10.0,
+      "overlap_area": 187.7
+    },
+    {
+      "a": {
+        "index": 529,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "ဂေါ်ဘ၊ အိုသိုနှင့် ဗိုင်တယ်လပ်စ် (ဘုရင်လေးပါး နှစ်) 68-69 ဘုံခရစ်နှစ် (စီအီး)",
+        "x0": 786.2434679238463,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 461,
+        "category": "periods",
+        "keys": [
+          "tang-dynasty1_c"
+        ],
+        "text": "တမ်",
+        "x0": 799.3792480446359,
+        "y0": 526.842519683,
+        "x1": 813.5092480446359,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 14.13,
+      "overlap_h": 3.4,
+      "overlap_area": 48.04
+    },
+    {
+      "a": {
+        "index": 529,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "ဂေါ်ဘ၊ အိုသိုနှင့် ဗိုင်တယ်လပ်စ် (ဘုရင်လေးပါး နှစ်) 68-69 ဘုံခရစ်နှစ် (စီအီး)",
+        "x0": 786.2434679238463,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 340,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "စီစဲရို ဘီစီအီး ၁၀၆–၄၃",
+        "x0": 1123.081211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.16,
+      "overlap_h": 9.4,
+      "overlap_area": 10.93
+    },
+    {
+      "a": {
+        "index": 399,
+        "category": "periods",
+        "keys": [
+          "mohammed"
+        ],
+        "text": "မိုဟာမက် ၅၇၀–၆၃၂ ခန့်",
+        "x0": 854.4401765976194,
+        "y0": 474.042519683,
+        "x1": 947.8801765976193,
+        "y1": 484.042519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 524,
+        "category": "caesars",
+        "keys": [
+          "Augustus",
+          "BCE",
+          "CE"
+        ],
+        "text": "အောဂပ်တပ် 26 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 14 ဘုံခရစ်နှစ် (စီအီး)",
+        "x0": 863.644373498313,
+        "y0": 473.44251968299994,
+        "x1": 1154.544373498313,
+        "y1": 483.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 84.24,
+      "overlap_h": 9.4,
+      "overlap_area": 791.82
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "three-kingdoms"
+        ],
+        "text": "ပြည်သုံးနိုင်ငံ စီအီး ၂၂၀–၂၈၀",
+        "x0": 878.1156442210147,
+        "y0": 497.44251968299994,
+        "x1": 1009.2356442210146,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 526,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "ကာလီဂျူလ 37-41 ဘုံခရစ်နှစ် (စီအီး)",
+        "x0": 990.3205079184311,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 18.92,
+      "overlap_h": 10.0,
+      "overlap_area": 189.15
+    },
+    {
+      "a": {
+        "index": 526,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "ကာလီဂျူလ 37-41 ဘုံခရစ်နှစ် (စီအီး)",
+        "x0": 990.3205079184311,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 453,
+        "category": "periods",
+        "keys": [
+          "three-kingdoms_c"
+        ],
+        "text": "တရုတ်",
+        "x0": 1015.8877615613657,
+        "y0": 497.44251968299994,
+        "x1": 1039.4377615613657,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 23.55,
+      "overlap_h": 10.0,
+      "overlap_area": 235.5
+    },
+    {
+      "a": {
+        "index": 80,
+        "category": "axis",
+        "keys": [
+          "BCE"
+        ],
+        "text": "ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး)",
+        "x0": 1166.2816207752871,
+        "y0": 2.842519682999999,
+        "x1": 1309.6666207752871,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "r",
+        "white_background": false
+      },
+      "b": {
+        "index": 76,
+        "category": "axis",
+        "keys": [],
+        "text": "200",
+        "x0": 1264.9847363776287,
+        "y0": 2.842519682999999,
+        "x1": 1282.6067363776287,
+        "y1": 13.842519682999999,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 17.62,
+      "overlap_h": 11.0,
+      "overlap_area": 193.84
+    },
+    {
+      "a": {
+        "index": 81,
+        "category": "axis",
+        "keys": [
+          "BCE"
+        ],
+        "text": "ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး)",
+        "x0": 1166.2816207752871,
+        "y0": 582.433070807,
+        "x1": 1309.6666207752871,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "r",
+        "white_background": false
+      },
+      "b": {
+        "index": 77,
+        "category": "axis",
+        "keys": [],
+        "text": "200",
+        "x0": 1264.9847363776287,
+        "y0": 582.433070807,
+        "x1": 1282.6067363776287,
+        "y1": 593.433070807,
+        "fontsize": 11,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 17.62,
+      "overlap_h": 11.0,
+      "overlap_area": 193.84
+    },
+    {
+      "a": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "မာနဲသိုး အဲဂပ်တီကာ ရေးသား",
+        "x0": 1220.5456090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 338,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ပိုသာဂိုရပ်စ် ဘီစီအီး ၅၇၀ ခန့် – ၄၉၅ ခန့်",
+        "x0": 1298.383959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 34.55,
+      "overlap_h": 2.8,
+      "overlap_area": 96.74
+    },
+    {
+      "a": {
+        "index": 450,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "ဘီစီအီး ၂၀၇ – စီအီး ၉",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1366.8873745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 332,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "ဇေရုဗ္ဗဗေလ (လုကာ ၃:၂၇)",
+        "x0": 1364.3833761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.5,
+      "overlap_h": 8.8,
+      "overlap_area": 22.04
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "ဘီစီအီး ၄၅၅ ယေရုရှလင်တံတိုင်း ပြန်လည်တည်ဆောက်",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1620.3348546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 259,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "ဒါဝိဒ် 1077-1037 (40 နှစ်များ)",
+        "x0": 1594.9410244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 25.39,
+      "overlap_h": 10.0,
+      "overlap_area": 253.94
+    },
+    {
+      "a": {
+        "index": 326,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "ဧဇရ",
+        "x0": 1421.74887775914,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 261,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "ရောဗောင် 997-980 (17 နှစ်များ),   41 နှစ်တွင် ဘုရင်ဖြစ်လာခဲ့သည်",
+        "x0": 1423.027907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.85,
+      "overlap_h": 5.2,
+      "overlap_area": 66.83
+    },
+    {
+      "a": {
+        "index": 202,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "ဘီစီအီး ၅၁၅ ယေရုရှလင်ဗိမာန်တော် ပြန်လည်တည်ဆောက်",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1662.6090893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 258,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "ရှောလု 1117-1077 (40 နှစ်များ)",
+        "x0": 1616.8438475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 45.77,
+      "overlap_h": 10.0,
+      "overlap_area": 457.65
+    },
+    {
+      "a": {
+        "index": 466,
+        "category": "periods",
+        "keys": [
+          "siloam-tunnel"
+        ],
+        "text": "ဟေဇကိသည် ရှိလောင်ဥမင်လိုဏ်ခေါင်းကို တိုးချဲ့ဖောက်လုပ်",
+        "x0": 1571.7576337929559,
+        "y0": 448.842519683,
+        "x1": 1816.027633792956,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 185,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1918 မှ 1738 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 180 နှစ်များ",
+        "x0": 1810.6043767041315,
+        "y0": 447.842519683,
+        "x1": 2112.7283767041313,
+        "y1": 459.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.42,
+      "overlap_h": 10.0,
+      "overlap_area": 54.23
+    },
+    {
+      "a": {
+        "index": 465,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "ဂုံဟဲ ဘုရင်ပြု ဘီစီအီး ၈၄၁–၈၂၈",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1759.1171210161149,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 194,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 မှ 1473 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 120 နှစ်များ",
+        "x0": 1665.497796433243,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 93.62,
+      "overlap_h": 4.1,
+      "overlap_area": 383.84
+    },
+    {
+      "a": {
+        "index": 238,
+        "category": "events",
+        "keys": [
+          "mesha_stele"
+        ],
+        "text": "မေရှာကျောက်စာ (မောဘကျောက်စာ) ဘီစီအီး ၈၄၀ ခန့်",
+        "x0": 1627.148015439144,
+        "y0": 466.842519683,
+        "x1": 1824.8180154391441,
+        "y1": 476.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 188,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1858 မှ 1711 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 147 နှစ်များ",
+        "x0": 1795.8199710978151,
+        "y0": 468.342519683,
+        "x1": 2097.943971097815,
+        "y1": 480.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 29.0,
+      "overlap_h": 8.5,
+      "overlap_area": 246.48
+    },
+    {
+      "a": {
+        "index": 364,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "ဣသရေလ မြေကန္တာရတွင် ဘီစီအီး ၁၅၁၃ မှ ၁၄၇၃ — နှစ် ၄၀",
+        "x0": 1749.3455817222487,
+        "y0": 423.64251968299993,
+        "x1": 1967.8955817222486,
+        "y1": 433.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 182,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 မှ 1843 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 175 နှစ်များ",
+        "x0": 1868.0992873953605,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 99.8,
+      "overlap_h": 6.3,
+      "overlap_area": 628.72
+    },
+    {
+      "a": {
+        "index": 365,
+        "category": "periods",
+        "keys": [
+          "timespan_judges2"
+        ],
+        "text": "တရားသူကြီးများ ခေတ်ကာလ",
+        "x0": 1821.9580188361647,
+        "y0": 435.64251968299993,
+        "x1": 1922.8980188361647,
+        "y1": 445.64251968299993,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 182,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 မှ 1843 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 175 နှစ်များ",
+        "x0": 1868.0992873953605,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 54.8,
+      "overlap_h": 3.7,
+      "overlap_area": 202.76
+    },
+    {
+      "a": {
+        "index": 695,
+        "category": "pictures",
+        "keys": [],
+        "text": "Amarna EA 330",
+        "x0": 1864.5949158020858,
+        "y0": 301.842519683,
+        "x1": 1903.2281158020858,
+        "y1": 307.74251968299995,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 164,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2303 မှ 1839 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 464 နှစ်များ",
+        "x0": 1865.9090050833138,
+        "y0": 291.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 303.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 37.32,
+      "overlap_h": 2.0,
+      "overlap_area": 74.64
+    },
+    {
+      "a": {
+        "index": 164,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2303 မှ 1839 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 464 နှစ်များ",
+        "x0": 1865.9090050833138,
+        "y0": 291.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 303.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 246,
+        "category": "judges",
+        "keys": [
+          "Othniel"
+        ],
+        "text": "ဩသနိလ်",
+        "x0": 1928.2516624199693,
+        "y0": 298.842519683,
+        "x1": 1956.5116624199693,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 28.26,
+      "overlap_h": 5.0,
+      "overlap_area": 141.3
+    },
+    {
+      "a": {
+        "index": 158,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2368 မှ 1930 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 438 နှစ်များ",
+        "x0": 1915.737927682379,
+        "y0": 250.842519683,
+        "x1": 2217.861927682379,
+        "y1": 262.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 321,
+        "category": "books",
+        "keys": [
+          "Ruth"
+        ],
+        "text": "ရုသ",
+        "x0": 1943.0360680262854,
+        "y0": 250.84251968299998,
+        "x1": 1957.1660680262855,
+        "y1": 260.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.13,
+      "overlap_h": 10.0,
+      "overlap_area": 141.3
+    },
+    {
+      "a": {
+        "index": 152,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 မှ 2020 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 950 နှစ်များ",
+        "x0": 1965.0192797034329,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "joshua2"
+        ],
+        "text": "ယောရှု",
+        "x0": 1977.804549439982,
+        "y0": 212.44251968300003,
+        "x1": 2006.064549439982,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 28.26,
+      "overlap_h": 9.4,
+      "overlap_area": 265.64
+    },
+    {
+      "a": {
+        "index": 152,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 မှ 2020 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 950 နှစ်များ",
+        "x0": 1965.0192797034329,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 383,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "နှစ် ၁၁၀",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2059.0509312306262,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 35.0,
+      "overlap_h": 9.4,
+      "overlap_area": 329.0
+    },
+    {
+      "a": {
+        "index": 176,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2177 မှ 2029 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 148 နှစ်များ",
+        "x0": 1969.9470378077526,
+        "y0": 373.842519683,
+        "x1": 2272.0710378077524,
+        "y1": 385.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "life-expectancy2"
+        ],
+        "text": "(ဆာလံ ၉၀:၁၀)",
+        "x0": 1971.7059303020606,
+        "y0": 376.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 386.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 48.43,
+      "overlap_h": 9.0,
+      "overlap_area": 435.87
+    },
+    {
+      "a": {
+        "index": 361,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "ဣသရေလ မြေကန္တာရတွင် ဘီစီအီး ၁၅၁၃ မှ ၁၄၇၃ — နှစ် ၄၀",
+        "x0": 1993.798404842717,
+        "y0": 22.842519683,
+        "x1": 2212.348404842717,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 124,
+        "category": "adam_moses",
+        "keys": [
+          "Deluge",
+          "BCE"
+        ],
+        "text": "ရေလွှမ်းမိုးမှု 2370 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး)",
+        "x0": 2188.046105374028,
+        "y0": 25.842519683,
+        "x1": 2459.7501053740275,
+        "y1": 37.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 24.3,
+      "overlap_h": 7.0,
+      "overlap_area": 170.12
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "moses2"
+        ],
+        "text": "ဘီစီအီး ၁၅၉၃ မှ ၁၄၇၃ — နှစ် ၁၂၀",
+        "x0": 2037.6040510836535,
+        "y0": 181.24251968299998,
+        "x1": 2172.0240510836534,
+        "y1": 191.24251968299998,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 149,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "3152 မှ 2377 ဘုံခရစ်နှစ်မတိုင်မီ (ဘီစီအီး) - 775 နှစ်များ",
+        "x0": 2160.5019760536125,
+        "y0": 189.342519683,
+        "x1": 2462.6259760536122,
+        "y1": 201.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.52,
+      "overlap_h": 1.9,
+      "overlap_area": 21.89
+    },
+    {
+      "a": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "၇) အီသီယိုးပီးယား [ကုရှ] လူမျိုးများ — ၂ ဘုရင်များ ၁၉:၉",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3188.457271825501,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 677,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "၃) အာရမ်လူများ — ဟောရှေ ၁၂:၁၂",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3236.645916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 53.2,
+      "overlap_h": 8.0,
+      "overlap_area": 425.56
+    }
+  ]
+}

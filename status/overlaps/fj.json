@@ -1,0 +1,323 @@
+{
+  "language": "fj",
+  "language_name": "Fijian (Vosa Vaka-Viti)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 9,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Na ituvaki ni bula vakapolitiki e vakatokai me “iValu Batabata” 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 411.9106318315217,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Matanitu o Mamaluki",
+        "x0": 359.3365113850956,
+        "y0": 142.842519683,
+        "x1": 454.6465113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 52.57,
+      "overlap_h": 10.0,
+      "overlap_area": 525.74
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Na Matanitu Qaqa kei Vuravura o Peritania kei Merika e vakatakarakarataki ena yava kaukamea e veiwaki kei na qele ena parofisai ena Taniela 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 767.861258646729,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Yava kaukamea mai na Taniela 2",
+        "x0": 714.5317072362145,
+        "y0": 448.842519683,
+        "x1": 858.9317072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 53.33,
+      "overlap_h": 10.0,
+      "overlap_area": 533.3
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Ni sa cava na gauna ni veimatanitu (Luka 21:24), sa tekivu me veiliutaki na Matanitu ni Kalou mai lomalagi ena 1914 G.V.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 629.1757669613988,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Hijrah – iLakolako mai Mecca ki Medina, 16 Julai 622",
+        "x0": 596.8124686415852,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 32.36,
+      "overlap_h": 8.8,
+      "overlap_area": 284.8
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "iValu Vakavanua e Amerika 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 309.4670346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Matanitu o Inka",
+        "x0": 305.54668615667316,
+        "y0": 422.44251968299994,
+        "x1": 375.37668615667314,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 3.92,
+      "overlap_h": 10.0,
+      "overlap_area": 39.2
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "iVolatabu nei Wulfila",
+        "x0": 880.2241687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "A papitaiso o Jisu ena vulaibatabata ni 29 G.V.",
+        "x0": 952.4417981987979,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.19,
+      "overlap_h": 10.0,
+      "overlap_area": 161.92
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Tara tale na bai kei Jerusalemi na 455 B.G.V.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1600.8848546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Tevita 1077-1037 (40 veiyabaki)",
+        "x0": 1596.2510244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.63,
+      "overlap_h": 10.0,
+      "overlap_area": 46.34
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Tara tale na Valetabu e Jerusalemi ena 515 B.G.V.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1656.8890893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saula 1117-1077 (40 veiyabaki)",
+        "x0": 1618.2138475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 38.68,
+      "overlap_h": 10.0,
+      "overlap_area": 386.75
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "Veiliutaki vaka-Regency o Gonghe 841-828 B.G.V.",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1834.377121016115,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 ki na 1473 B.G.V. - 120 veiyabaki",
+        "x0": 1776.7857964332427,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 57.59,
+      "overlap_h": 4.1,
+      "overlap_area": 236.12
+    },
+    {
+      "a": {
+        "index": 387,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "110 na yabaki",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2082.880931230626,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 156,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 ki na 2020 B.G.V. - 950 veiyabaki",
+        "x0": 2076.307279703433,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.57,
+      "overlap_h": 9.4,
+      "overlap_area": 61.79
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "language": "de",
+  "language_name": "German (Deutsch)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 1,
+  "overlaps": [
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Jerusalems Mauern wiederaufgebaut 455 v.u.Z.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1617.4048546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "David 1077-1037 (40 Jahre)",
+        "x0": 1613.5610244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.84,
+      "overlap_h": 10.0,
+      "overlap_area": 38.44
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "language": "sw",
+  "language_name": "Swahili (Kiswahili)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 13,
+  "overlaps": [
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "\"Amani na usalama!\" (1 Wathesalonike 5:3, huu ni uwezekano mmoja, Maswali Kutoka kwa Wasomaji 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 541.6819915445029,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "Genghis Khan",
+        "x0": 468.55685941572943,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 59.45,
+      "overlap_h": 4.0,
+      "overlap_area": 237.8
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "\"Tafsiri ya Ulimwengu Mpya ya Maandiko Matakatifu\" iliyotolewa huko Manchester, Uingereza mnamo Juni 18, 1960, inarudisha jina la Yehova katika sehemu nyingi za Biblia",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 825.1742331949954,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Yohana anaandika \"Ufunuo\" akiwa uhamishoni katika kisiwa cha Patmo 96–98 W.K.",
+        "x0": 753.9934894191455,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 71.18,
+      "overlap_h": 4.0,
+      "overlap_area": 284.72
+    },
+    {
+      "a": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Vita vya Pili vya Ulimwengu – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 514.842519683,
+        "x1": 275.1615083120392,
+        "y1": 524.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 436,
+        "category": "periods",
+        "keys": [
+          "ming-dynasty_c"
+        ],
+        "text": "Nasaba ya Ming katika China ya Kifalme",
+        "x0": 268.4141155786615,
+        "y0": 514.842519683,
+        "x1": 411.4141155786615,
+        "y1": 522.842519683,
+        "fontsize": 8.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 6.75,
+      "overlap_h": 8.0,
+      "overlap_area": 53.98
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Serikali Kuu ya Ulimwengu ya Uingereza na Marekani inafananishwa na nyayo za chuma kilichochanganyika na udongo katika unabii wa Danieli 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 776.6812586467289,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Miguu ya chuma kutoka Danieli 2",
+        "x0": 712.6067072362146,
+        "y0": 448.842519683,
+        "x1": 860.8567072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 64.07,
+      "overlap_h": 10.0,
+      "overlap_area": 640.75
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Vita vya Kwanza vya Ulimwengu – 1914–1918",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 309.0832795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 279.8451334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 29.24,
+      "overlap_h": 8.8,
+      "overlap_area": 257.3
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Vita vya wenyewe kwa wenyewe vya Amerika 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 385.0670346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Dola ya Inca",
+        "x0": 312.73168615667316,
+        "y0": 422.44251968299994,
+        "x1": 368.19168615667314,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 55.46,
+      "overlap_h": 10.0,
+      "overlap_area": 554.6
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Vita vya wenyewe kwa wenyewe vya Amerika 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 385.0670346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 5.92,
+      "overlap_h": 10.0,
+      "overlap_area": 59.18
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "Septemba 3, 32 K.W.K.",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1281.8449760303622,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "Hezekia 746-716 (29 miaka), akawa mfalme akiwa na umri wa miaka 25  ",
+        "x0": 1245.7412459761663,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 36.1,
+      "overlap_h": 10.0,
+      "overlap_area": 361.04
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehoboamu 997-980 (17 miaka), akawa mfalme akiwa na umri wa miaka 41  ",
+        "x0": 1371.5079079626485,
+        "y0": 58.842519683000006,
+        "x1": 1697.8979079626483,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Ezra",
+        "x0": 1417.5788777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.3,
+      "overlap_h": 5.2,
+      "overlap_area": 95.16
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Ukuta wa Yerusalemu ulijengwa upya 455 K.W.K.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1623.4448546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Daudi 1077-1037 (40 miaka)",
+        "x0": 1608.8810244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.56,
+      "overlap_h": 10.0,
+      "overlap_area": 145.64
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Hekalu huko Yerusalemu lilijengwa upya 515 K.W.K.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1669.4690893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Sauli 1117-1077 (40 miaka)",
+        "x0": 1634.9338475406066,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 34.54,
+      "overlap_h": 10.0,
+      "overlap_area": 345.35
+    },
+    {
+      "a": {
+        "index": 687,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) Wamoabu: Kumbukumbu la Torati 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3010.796627322574,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Waashuri: Ezekieli 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3090.1932718255007,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 12.43,
+      "overlap_h": 8.0,
+      "overlap_area": 99.42
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Waethiopia [Wakushi]: 2 Wafalme 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3139.0172718255008,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Waaramu: Hosea 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3223.981916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 3.76,
+      "overlap_h": 8.0,
+      "overlap_area": 30.04
+    }
+  ]
+}

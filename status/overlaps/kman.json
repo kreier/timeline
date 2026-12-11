@@ -1,0 +1,363 @@
+{
+  "language": "kman",
+  "language_name": "Khmer (ខ្មែរ) with arabic numerals",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 10,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "ស្ថានភាពភូមិសាស្ត្រនយោបាយ បានដាក់ស្លាកថា «សង្គ្រាមត្រជាក់» ឆ្នាំ 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 403.2806318315221,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "ម៉មលូកស៊ុលតង់",
+        "x0": 375.3615113850956,
+        "y0": 142.842519683,
+        "x1": 438.6215113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 27.92,
+      "overlap_h": 10.0,
+      "overlap_area": 279.19
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "កាលីឡេអូ ហ្គាលីលី",
+        "x0": 238.352732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.0,
+      "overlap_h": 4.1,
+      "overlap_area": 12.29
+    },
+    {
+      "a": {
+        "index": 208,
+        "category": "reference_events",
+        "keys": [
+          "aleppo_codex"
+        ],
+        "text": "សាស្ត្រាស្លឹករឹតអាឡិបប៉ូ ប្រហែល 920",
+        "x0": 664.5181850989915,
+        "y0": 70.842519683,
+        "x1": 800.0881850989914,
+        "y1": 80.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 214,
+        "category": "reference_events",
+        "keys": [
+          "cornelius"
+        ],
+        "text": "កូនេលាស​បាន​ទទួល​បុណ្យ​ជ្រមុជ​ទឹក​នៅ​ចុង​បញ្ចប់​នៃ 70 សប្តាហ៍ (ដានីយ៉ែល 9:24) ក្នុង​ឆ្នាំ 36 គ.ស.",
+        "x0": 779.5829353695999,
+        "y0": 70.842519683,
+        "x1": 1140.4329353696,
+        "y1": 80.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.51,
+      "overlap_h": 10.0,
+      "overlap_area": 205.05
+    },
+    {
+      "a": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "ព្រះយេស៊ូបានទទួលបុណ្យជ្រមុជទឹកនៅរដូវស្លឹកឈើជ្រុះ ឆ្នាំ 29 គ.ស.",
+        "x0": 900.4117981987979,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "ព្រះគម្ពីរវូលហ្វីឡា",
+        "x0": 906.8141687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 61.82,
+      "overlap_h": 10.0,
+      "overlap_area": 618.2
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "ថ្ងៃទី 3 ខែកញ្ញា ឆ្នាំ 32 មុន គ.ស.",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1303.504976030362,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "ហេសេគា 746-716 (29 ឆ្នាំ), បានឡើងសោយរាជ្យនៅព្រះជន្ម 25 វស្សា",
+        "x0": 1296.2112459761663,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.29,
+      "overlap_h": 10.0,
+      "overlap_area": 72.94
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "ម៉ាណេថូសរសេរសៀវភៅ Aegyptiaca",
+        "x0": 1190.225609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ភីថាហ្គោរ៉ាស ប្រហែល 570 – ប្រហែល 495 មុន គ.ស.",
+        "x0": 1276.7239593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 56.21,
+      "overlap_h": 2.8,
+      "overlap_area": 157.39
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 មុន គ.ស. – 9 គ.ស.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1374.3673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "សេរ៉ូបាបិល (លូកា 3:27)",
+        "x0": 1367.7733761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.59,
+      "overlap_h": 8.8,
+      "overlap_area": 58.03
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "ជញ្ជាំង​ក្រុង​យេរូសាឡិម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ 455 មុន គ.ស.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1650.2848546998662,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "ដាវីឌ 1077-1037 (40 ឆ្នាំ)",
+        "x0": 1626.5910244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.69,
+      "overlap_h": 10.0,
+      "overlap_area": 236.94
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "ប្រាសាទ​នៅ​ក្រុង​យេរូសាឡឹម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ 515 មុន គ.ស.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1700.4090893805685,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "សុល 1117-1077 (40 ឆ្នាំ)",
+        "x0": 1648.7738475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 51.64,
+      "overlap_h": 10.0,
+      "overlap_area": 516.35
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) ជនជាតិអេត្យូពី [គូស]៖ ពង្សាវតារក្សត្រទី 2 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3147.129271825501,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) ជន​ជាតិ​អារ៉ាម៖ ហូសេ 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3229.981916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 11.87,
+      "overlap_h": 8.0,
+      "overlap_area": 94.94
+    }
+  ]
+}

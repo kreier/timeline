@@ -1,0 +1,116 @@
+{
+  "language": "pa",
+  "language_name": "Punjabi (ਪੰਜਾਬੀ)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 3,
+  "overlaps": [
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "ਦਾਨੀਏਲ 11 ਵਿੱਚੋਂ ਉੱਤਰ ਦਾ ਰਾਜਾ",
+        "x0": 404.35506620930727,
+        "y0": 346.842519683,
+        "x1": 522.9750662093072,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "ਸੇਲਿਊਕਸ ਪਹਿਲਾ ਨਿਕਾਟਰ (ਆਇਤ 5) ਸੀਰੀਆ ਤੋਂ ਐਂਟੀਓਕਸ ਤੀਜੇ (ਆਇਤ 10) ਅਤੇ ਸੇਲਿਊਕਸ ਚੌਥੇ (ਆਇਤ 18, 19) ਤੋਂ ਲੈ ਕੇ ਔਕਟੇਵੀਅਨ (ਆਇਤ 20) ਅਤੇ ਤਿਬੇਰੀਅਸ (ਆਇਤ 21-24) ਤੱਕ",
+        "x0": 479.16574791551966,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 43.81,
+      "overlap_h": 10.0,
+      "overlap_area": 438.09
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "ਮਾਨੇਥੋ ਏਜਿਪਟੀਆਕਾ ਲਿਖਦਾ ਹੈ",
+        "x0": 1227.8856090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ਪਾਈਥਾਗੋਰਸ ਲਗਭਗ 570 – ਲਗਭਗ 495 ਈ. ਪੂ.",
+        "x0": 1300.5539593759831,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 32.38,
+      "overlap_h": 2.8,
+      "overlap_area": 90.67
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "ਯਰੂਸ਼ਲਮ ਵਿੱਚ ਮੰਦਰ 515 ਈ. ਪੂ. ਵਿੱਚ ਮੁੜ ਬਣਾਇਆ ਗਿਆ",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1651.7990893805686,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "ਸ਼ਾਊਲ 1117-1077 (40 ਸਾਲ)",
+        "x0": 1640.6138475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.19,
+      "overlap_h": 10.0,
+      "overlap_area": 111.85
+    }
+  ]
+}

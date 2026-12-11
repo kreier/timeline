@@ -1,0 +1,571 @@
+{
+  "language": "ja",
+  "language_name": "Japanese (日本語)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 16,
+  "overlaps": [
+    {
+      "a": {
+        "index": 400,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "第二次世界大戦 – 西暦1939～1945年",
+        "x0": 104.45150831203914,
+        "y0": 130.842519683,
+        "x1": 268.69150831203916,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Copernicus"
+        ],
+        "text": "ニコラウス・コペルニクス",
+        "x0": 238.01240965408857,
+        "y0": 130.842519683,
+        "x1": 357.71240965408856,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 30.68,
+      "overlap_h": 10.0,
+      "overlap_area": 306.79
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "第一次世界大戦 – 西暦1914～1918年",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 282.43327953008645,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 276.6551334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.78,
+      "overlap_h": 8.8,
+      "overlap_area": 50.85
+    },
+    {
+      "a": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "ガリレオ・ガリレイ",
+        "x0": 217.882732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.6,
+      "overlap_h": 4.1,
+      "overlap_area": 51.67
+    },
+    {
+      "a": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "セレウコス1世ニカトル（5節）シリア、アンティオコス3世（10節）、セレウコス4世（18, 19節）を経てオクタウィアヌス（20節）、ティベリウス（21-24節）へ",
+        "x0": 402.32574791551997,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "ダニエル11から北の王",
+        "x0": 412.9650662093073,
+        "y0": 346.842519683,
+        "x1": 514.3650662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 101.4,
+      "overlap_h": 10.0,
+      "overlap_area": 1014.0
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "黒死病 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 509.6354080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "アル・フワリズミーはアル・ジャブル（代数）を書く",
+        "x0": 497.87806602063046,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.76,
+      "overlap_h": 8.8,
+      "overlap_area": 103.46
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "モンゴル帝国 西暦1206～1294年",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 652.8252889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "ディオニシウス・エクシグウス（アンノ・ドミニ［西暦］の考案者）",
+        "x0": 598.525699399831,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 54.3,
+      "overlap_h": 10.0,
+      "overlap_area": 543.0
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "ガルバ、オト、ウィテッリウス (四皇の年) 68-69 西暦",
+        "x0": 885.293467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "キケロ 西暦前106～43年",
+        "x0": 1111.2412111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 13.0,
+      "overlap_h": 9.4,
+      "overlap_area": 122.22
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "ウルフィラ聖書",
+        "x0": 898.8341687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "西暦29年の秋にイエスがバプテスマを受ける",
+        "x0": 945.5017981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.13,
+      "overlap_h": 10.0,
+      "overlap_area": 231.32
+    },
+    {
+      "a": {
+        "index": 530,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "カリグラ 37-41 西暦",
+        "x0": 1049.920507918431,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "マネトーが『アイギュプティカ』（エジプト史）を著す",
+        "x0": 1084.035609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 56.03,
+      "overlap_h": 7.0,
+      "overlap_area": 392.24
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "マネトーが『アイギュプティカ』（エジプト史）を著す",
+        "x0": 1084.035609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ピタゴラス 西暦前570年頃～495年頃",
+        "x0": 1309.9639593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.97,
+      "overlap_h": 2.8,
+      "overlap_area": 64.32
+    },
+    {
+      "a": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "キケロ 西暦前106～43年",
+        "x0": 1111.2412111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 451,
+        "category": "periods",
+        "keys": [
+          "eastern-zhou"
+        ],
+        "text": "西暦前770～256年",
+        "x0": 1218.3383328792663,
+        "y0": 529.2425196830001,
+        "x1": 1301.6383328792663,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.89,
+      "overlap_h": 5.2,
+      "overlap_area": 15.04
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "西暦前207年 – 西暦9年",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1380.8473745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "ゼルバベル（ルカ 3:27）",
+        "x0": 1345.8633761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 34.98,
+      "overlap_h": 8.8,
+      "overlap_area": 307.86
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "エルサレムの神殿は西暦前515年に再建される",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1655.7290893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "サウル 1117-1077 (40 年)",
+        "x0": 1638.3338475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.4,
+      "overlap_h": 10.0,
+      "overlap_area": 173.95
+    },
+    {
+      "a": {
+        "index": 587,
+        "category": "terah_familytree",
+        "keys": [
+          "Milcah3"
+        ],
+        "text": "ピルダシュ、イドラフ",
+        "x0": 2573.283425887481,
+        "y0": 369.64251968299993,
+        "x1": 2673.283425887481,
+        "y1": 379.64251968299993,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 555,
+        "category": "terah_familytree",
+        "keys": [
+          "Bethuel"
+        ],
+        "text": "ベトエル",
+        "x0": 2671.729748138944,
+        "y0": 369.64251968299993,
+        "x1": 2711.729748138944,
+        "y1": 379.64251968299993,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 1.55,
+      "overlap_h": 10.0,
+      "overlap_area": 15.54
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) エチオピア人[クシ人]: 列王第二 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3138.0652718255005,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) アラム人: ホセア 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3225.749916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 2.8,
+      "overlap_h": 8.0,
+      "overlap_area": 22.43
+    },
+    {
+      "a": {
+        "index": 677,
+        "category": "terah_familytree",
+        "keys": [
+          "Jabal"
+        ],
+        "text": "ヤバル",
+        "x0": 3125.837622108544,
+        "y0": 152.44251968300003,
+        "x1": 3155.6376221085443,
+        "y1": 162.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 674,
+        "category": "terah_familytree",
+        "keys": [
+          "Tubal-cain"
+        ],
+        "text": "トバル・カイン",
+        "x0": 3149.543268349481,
+        "y0": 152.44251968300003,
+        "x1": 3219.543268349481,
+        "y1": 162.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 6.09,
+      "overlap_h": 10.0,
+      "overlap_area": 60.94
+    }
+  ]
+}

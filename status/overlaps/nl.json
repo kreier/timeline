@@ -1,0 +1,647 @@
+{
+  "language": "nl",
+  "language_name": "Dutch (Nederlands)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 18,
+  "overlaps": [
+    {
+      "a": {
+        "index": 233,
+        "category": "reference_events",
+        "keys": [
+          "anointed"
+        ],
+        "text": "Bijeenkomst van Koninkrijksheersers (Mattheüs 24:31; 1 Korintiërs 15:50-53; 1 Thessalonicenzen 4:15-17)",
+        "x0": 41.65515651619903,
+        "y0": 238.842519683,
+        "x1": 532.4151565161995,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Mongoolse Rijk 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 636.6252889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 26.23,
+      "overlap_h": 10.0,
+      "overlap_area": 262.3
+    },
+    {
+      "a": {
+        "index": 232,
+        "category": "reference_events",
+        "keys": [
+          "sheep_goat"
+        ],
+        "text": "De bewoners van de aarde worden geoordeeld, waarbij schapen en bokken worden gescheiden (Mattheüs 25:31-33)",
+        "x0": 42.75029767222244,
+        "y0": 250.84251968299998,
+        "x1": 587.2602976722228,
+        "y1": 260.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 515,
+        "category": "periods",
+        "keys": [
+          "seljuk_empire_c"
+        ],
+        "text": "Seltsjoekse Rijk",
+        "x0": 514.9704262922332,
+        "y0": 250.84251968299998,
+        "x1": 592.5104262922332,
+        "y1": 260.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 72.29,
+      "overlap_h": 10.0,
+      "overlap_area": 722.9
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "In de „Nieuwe-Wereldvertaling van de Heilige Schrift”, die op 18 juni 1960 in Manchester (Engeland) werd uitgegeven, wordt de naam Jehovah opnieuw in veel delen van de Bijbel geïntroduceerd",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 1001.6842331949966,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Johannes schrijft „Openbaring” tijdens zijn ballingschap op Patmos, 96-98 n.Chr.",
+        "x0": 736.7534894191448,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 264.93,
+      "overlap_h": 4.0,
+      "overlap_area": 1059.72
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Geopolitieke situatie met het label „Koude Oorlog” 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 389.77063183152217,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Mamluk-sultanaat",
+        "x0": 361.14151138509555,
+        "y0": 142.842519683,
+        "x1": 452.84151138509554,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 28.63,
+      "overlap_h": 10.0,
+      "overlap_area": 286.29
+    },
+    {
+      "a": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Tweede Wereldoorlog – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 514.842519683,
+        "x1": 268.35150831203913,
+        "y1": 524.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 436,
+        "category": "periods",
+        "keys": [
+          "ming-dynasty_c"
+        ],
+        "text": "Ming-dynastie in het keizerlijke China",
+        "x0": 264.7021155786615,
+        "y0": 514.842519683,
+        "x1": 415.1261155786614,
+        "y1": 522.842519683,
+        "fontsize": 8.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 3.65,
+      "overlap_h": 8.0,
+      "overlap_area": 29.2
+    },
+    {
+      "a": {
+        "index": 400,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Tweede Wereldoorlog – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 130.842519683,
+        "x1": 268.35150831203913,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Copernicus"
+        ],
+        "text": "Nicolaus Copernicus",
+        "x0": 262.10240965408855,
+        "y0": 130.842519683,
+        "x1": 357.71240965408856,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.25,
+      "overlap_h": 10.0,
+      "overlap_area": 62.49
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "De Engels-Amerikaanse wereldmacht wordt gesymboliseerd door de voeten van ijzer vermengd met klei in de profetie in Daniël 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 770.0312586467298,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "IJzeren benen uit Daniël 2",
+        "x0": 722.8317072362146,
+        "y0": 448.842519683,
+        "x1": 850.6317072362145,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 47.2,
+      "overlap_h": 10.0,
+      "overlap_area": 472.0
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Amerikaanse Burgeroorlog 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 326.2070346670381,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Inca-rijk",
+        "x0": 319.7716861566732,
+        "y0": 422.44251968299994,
+        "x1": 361.1516861566732,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 6.44,
+      "overlap_h": 10.0,
+      "overlap_area": 64.35
+    },
+    {
+      "a": {
+        "index": 216,
+        "category": "reference_events",
+        "keys": [
+          "declaration_independence"
+        ],
+        "text": "Onafhankelijkheidsverklaring van 13 koloniën in Amerika 1776",
+        "x0": 195.79328203754378,
+        "y0": 538.842519683,
+        "x1": 488.813282037544,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 440,
+        "category": "periods",
+        "keys": [
+          "southern-song_c"
+        ],
+        "text": "Zuidelijke Song",
+        "x0": 468.16678600521453,
+        "y0": 538.842519683,
+        "x1": 544.0367860052145,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 20.65,
+      "overlap_h": 10.0,
+      "overlap_area": 206.46
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Koning van het Noorden uit Daniël 11",
+        "x0": 370.4050662093073,
+        "y0": 346.842519683,
+        "x1": 556.9250662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "Seleucus I Nicator (vs. 5), Syrië, tot Antiochus III (vs. 10) en Seleucus IV (vs. 18, 19) tot Octavianus (vs. 20) en Tiberius (vs. 21-24)",
+        "x0": 535.9757479155193,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.95,
+      "overlap_h": 10.0,
+      "overlap_area": 209.49
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Wulfila-bijbel",
+        "x0": 907.5641687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Jezus gedoopt in de herfst van 29 n.Chr.",
+        "x0": 961.5417981987979,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.09,
+      "overlap_h": 10.0,
+      "overlap_area": 70.92
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "3 september 32 v.Chr.",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1285.2449760303623,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "Hizkia 746-716 (29 jaar), wordt koning op de leeftijd van 25 jaar",
+        "x0": 1258.1712459761661,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 27.07,
+      "overlap_h": 10.0,
+      "overlap_area": 270.74
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manetho schrijft Aegyptiaca",
+        "x0": 1201.6456090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagoras ca. 570 - ca. 495 v.Chr.",
+        "x0": 1318.333959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 14.6,
+      "overlap_h": 2.8,
+      "overlap_area": 40.88
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 v.Chr. - 9 n.Chr.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1365.9473745566927,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Zerubbabel (Lukas 3:27)",
+        "x0": 1345.0833761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.86,
+      "overlap_h": 8.8,
+      "overlap_area": 183.6
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Rehabeam 997-980 (17 jaar), wordt koning op de leeftijd van 41 jaar",
+        "x0": 1380.777907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Ezra",
+        "x0": 1416.0788777591401,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 19.8,
+      "overlap_h": 5.2,
+      "overlap_area": 102.96
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Tempel in Jeruzalem herbouwd 515 v.Chr.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1641.8890893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 jaar)",
+        "x0": 1638.7738475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.12,
+      "overlap_h": 10.0,
+      "overlap_area": 31.15
+    },
+    {
+      "a": {
+        "index": 687,
+        "category": "terah_familytree",
+        "keys": [
+          "Moab_fn"
+        ],
+        "text": "9) Moabieten: Deuteronomium 23:3, 4",
+        "x0": 2861.4766273225737,
+        "y0": 533.4425196829999,
+        "x1": 3004.3646273225736,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Assyriërs: Ezechiël 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3098.1932718255007,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 6.0,
+      "overlap_h": 8.0,
+      "overlap_area": 47.96
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Ethiopiërs [Kuschieten]: 2 Koningen 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3158.9692718255005,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Arameeërs: Hosea 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3235.565916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 23.71,
+      "overlap_h": 8.0,
+      "overlap_area": 189.66
+    }
+  ]
+}

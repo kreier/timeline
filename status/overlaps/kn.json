@@ -1,0 +1,255 @@
+{
+  "language": "kn",
+  "language_name": "Kannada (ಕನ್ನಡ)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 7,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "ಭೌಗೋಳಿಕ-ರಾಜಕೀಯ ಸ್ಥಿತಿಯನ್ನು “ಶೀತಲ ಸಮರ” ಎಂದು ಕರೆಯಲಾಯಿತು 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 382.5806318315219,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "ಮಮ್ಲೂಕ್ ಸುಲ್ತಾನೇಟ್",
+        "x0": 365.94151138509557,
+        "y0": 142.842519683,
+        "x1": 448.04151138509553,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 16.64,
+      "overlap_h": 10.0,
+      "overlap_area": 166.39
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "ಗೆಲಿಲಿಯೊ ಗೆಲಿಲೆಯಿ",
+        "x0": 230.49273285945202,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.86,
+      "overlap_h": 4.1,
+      "overlap_area": 44.52
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "ವೂಲ್ಫಿಲ ಬೈಬಲ್",
+        "x0": 910.0841687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "ಯೇಸು 29 ಸಾ.ಶ. ಶರತ್ಕಾಲದಲ್ಲಿ ದೀಕ್ಷಾಸ್ನಾನ ಪಡೆದರು",
+        "x0": 950.0917981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.54,
+      "overlap_h": 10.0,
+      "overlap_area": 185.42
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "ಮ್ಯಾನೇತೊ ಈಜಿಪ್ಟಿಯಾಕ ಬರೆದನು",
+        "x0": 1215.8356090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ಪಿಥಾಗೊರಸ್ ಸು. 570 – ಸು. 495 ಸಾ.ಶ.ಪೂ.",
+        "x0": 1327.403959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.53,
+      "overlap_h": 2.8,
+      "overlap_area": 15.49
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 ಸಾ.ಶ.ಪೂ. – 9 ಸಾ.ಶ.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1364.8673745566925,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "ಜೆರುಬ್ಬಾಬೆಲ (ಲೂಕ 3:27)",
+        "x0": 1362.4933761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.37,
+      "overlap_h": 8.8,
+      "overlap_area": 20.89
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "455 ಸಾ.ಶ.ಪೂ.ದಲ್ಲಿ ಯೆರೂಸಲೇಮ್ ಗೋಡೆ ಪುನರ್ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿತು",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1656.3848546998663,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "ದಾವೀದ 1077-1037 (40 ವರ್ಷಗಳು)",
+        "x0": 1604.3610244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 52.02,
+      "overlap_h": 10.0,
+      "overlap_area": 520.24
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "515 ಸಾ.ಶ.ಪೂ.ದಲ್ಲಿ ಯೆರೂಸಲೇಮಿನ ದೇವಾಲಯ ಪುನರ್ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿತು",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1703.3690893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "ಸೌಲ 1117-1077 (40 ವರ್ಷಗಳು)",
+        "x0": 1635.6838475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 67.69,
+      "overlap_h": 10.0,
+      "overlap_area": 676.85
+    }
+  ]
+}

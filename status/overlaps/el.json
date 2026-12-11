@@ -1,0 +1,782 @@
+{
+  "language": "el",
+  "language_name": "Greek (Ελληνικά)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 22,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Ένα μεγάλο πλήθος επιβιώνει από τον Αρμαγεδδών (Αποκάλυψη 7:9, 14· Ψαλμός 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 418.51487420415185,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "περ. 481/509 – 843, Μεροβίγγειοι μέχρι το 751, έπειτα Καρολίγγειοι",
+        "x0": 414.31340880042325,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.2,
+      "overlap_h": 8.2,
+      "overlap_area": 34.45
+    },
+    {
+      "a": {
+        "index": 233,
+        "category": "reference_events",
+        "keys": [
+          "anointed"
+        ],
+        "text": "Συγκέντρωση των αρχόντων της Βασιλείας (Ματθαίος 24:31· 1 Κορινθίους 15:50-53· 1 Θεσσαλονικείς 4:15-17)",
+        "x0": 41.65515651619903,
+        "y0": 238.842519683,
+        "x1": 508.29515651619846,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Μογγολική Αυτοκρατορία 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 667.4552889821737,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 2.11,
+      "overlap_h": 10.0,
+      "overlap_area": 21.1
+    },
+    {
+      "a": {
+        "index": 220,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation2"
+        ],
+        "text": "Αναθεωρημένη «Μετάφραση Νέου Κόσμου των Αγίων Γραφών» που κυκλοφόρησε στην ετήσια συνάντηση του 2013, βελτιστοποιημένη για να χρησιμοποιηθεί ψηφιακά και διαδικτυακά",
+        "x0": 65.88627973824036,
+        "y0": 208.842519683,
+        "x1": 847.3762797382393,
+        "y1": 218.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 360,
+        "category": "objects",
+        "keys": [
+          "codex_vaticanus"
+        ],
+        "text": "Ο «Κώδικας του Βατικανού» γράφτηκε",
+        "x0": 838.4426976618211,
+        "y0": 212.44251968300003,
+        "x1": 1000.0126976618211,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.93,
+      "overlap_h": 6.4,
+      "overlap_area": 57.17
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "Η «Μετάφραση Νέου Κόσμου των Αγίων Γραφών» που κυκλοφόρησε στο Μάντσεστερ της Αγγλίας στις 18 Ιουνίου 1960, επαναφέρει το όνομα Ιεχωβά σε πολλά μέρη της Βίβλου",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 841.8042331949955,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Ο Ιωάννης γράφει την «Αποκάλυψη» ενώ βρίσκεται εξόριστος στην Πάτμο, το 96-98 Κ.Χ.",
+        "x0": 736.2434894191454,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 105.56,
+      "overlap_h": 4.0,
+      "overlap_area": 422.24
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Η γεωπολιτική κατάσταση που ονομάστηκε «Ψυχρός Πόλεμος», 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 418.94063183152167,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Σουλτανάτο των Μαμελούκων",
+        "x0": 339.7065113850956,
+        "y0": 142.842519683,
+        "x1": 474.2765113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 79.23,
+      "overlap_h": 10.0,
+      "overlap_area": 792.34
+    },
+    {
+      "a": {
+        "index": 218,
+        "category": "reference_events",
+        "keys": [
+          "jehovahs_witnesses"
+        ],
+        "text": "Οι μαθητές της Βίβλου υιοθετούν ένα νέο όνομα - Μάρτυρες του Ιεχωβά (Ησαΐας 43:10, 12) στο Κολόμπους, Οχάιο, 1931",
+        "x0": 110.92508492472658,
+        "y0": 184.842519683,
+        "x1": 620.8550849247259,
+        "y1": 194.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "Η δεύτερη φυλάκιση του Παύλου στη Ρώμη, περ. 65 Κ.Χ., συγγραφή της Β΄ Επιστολής προς τον Τιμόθεο, εκτέλεση του Παύλου",
+        "x0": 587.0293115324131,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 33.83,
+      "overlap_h": 4.0,
+      "overlap_area": 135.3
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Η Αγγλοαμερικανική Παγκόσμια Δύναμη συμβολίζεται από τα πόδια από σίδερο αναμεμιγμένο με πηλό στην προφητεία του Δανιήλ 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 721.0212586467292,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Σιδερένια σκέλη από τον Δανιήλ 2",
+        "x0": 711.8267072362146,
+        "y0": 448.842519683,
+        "x1": 861.6367072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 9.19,
+      "overlap_h": 10.0,
+      "overlap_area": 91.95
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Με το τέλος της εποχής των εθνών (Λουκάς 21:24), η Βασιλεία του Θεού αρχίζει να βασιλεύει στον ουρανό το 1914 Κ.Χ.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 624.3057669613988,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Εγίρα – Το ταξίδι από τη Μέκκα στη Μεδίνα, 16 Ιουλίου 622",
+        "x0": 572.1624686415852,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 52.14,
+      "overlap_h": 8.8,
+      "overlap_area": 458.86
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Αμερικανικός Εμφύλιος Πόλεμος 1861-1865",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 332.8570346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Αυτοκρατορία των Ίνκα",
+        "x0": 303.8691861566732,
+        "y0": 422.44251968299994,
+        "x1": 377.0541861566732,
+        "y1": 429.44251968299994,
+        "fontsize": 7.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 28.99,
+      "overlap_h": 7.0,
+      "overlap_area": 202.91
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Γαλιλαίος Γαλιλέι",
+        "x0": 237.672732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.68,
+      "overlap_h": 4.1,
+      "overlap_area": 15.08
+    },
+    {
+      "a": {
+        "index": 238,
+        "category": "events",
+        "keys": [
+          "gutenberg"
+        ],
+        "text": "Η Βίβλος του Γουτεμβέργιου, τυπωμένη το 1455",
+        "x0": 371.2956448659756,
+        "y0": 22.842519683,
+        "x1": 575.8756448659756,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 249,
+        "category": "events",
+        "keys": [
+          "vulgate"
+        ],
+        "text": "Η Βουλγάτα, που ολοκληρώθηκε από τον Ιερώνυμο (λατινική μετάφραση της Βίβλου), περ. 405 Κ.Χ.",
+        "x0": 517.3877869705921,
+        "y0": 22.842519683,
+        "x1": 938.5177869705919,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.49,
+      "overlap_h": 10.0,
+      "overlap_area": 584.88
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Βασιλιάς του Βορρά από τον Δανιήλ 11",
+        "x0": 378.2050662093073,
+        "y0": 346.842519683,
+        "x1": 549.1250662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "Σέλευκος Α΄ Νικάτωρ (εδ. 5) από τη Συρία έως τον Αντίοχο Γ΄ (εδ. 10) και τον Σέλευκο Δ΄ (εδ. 18, 19) έως τον Οκταβιανό (εδ. 20) και τον Τιβέριο (εδ. 21-24)",
+        "x0": 471.72574791552074,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 77.4,
+      "overlap_h": 10.0,
+      "overlap_area": 773.99
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Μαύρος θάνατος 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 548.4954080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Ο Αλ-Χουαρίζμι γράφει το Αλ-Τζαμπρ (Άλγεβρα)",
+        "x0": 537.0980660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 11.4,
+      "overlap_h": 8.8,
+      "overlap_area": 100.3
+    },
+    {
+      "a": {
+        "index": 465,
+        "category": "periods",
+        "keys": [
+          "tang-dynasty1_c"
+        ],
+        "text": "Τανγκ",
+        "x0": 793.764248044636,
+        "y0": 526.842519683,
+        "x1": 819.124248044636,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Γάλβας, Όθων και Βιτέλλιος (Έτος των Τεσσάρων Αυτοκρατόρων) 68-69 Κ.Χ.",
+        "x0": 803.4034679238462,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 15.72,
+      "overlap_h": 3.4,
+      "overlap_area": 53.45
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Γάλβας, Όθων και Βιτέλλιος (Έτος των Τεσσάρων Αυτοκρατόρων) 68-69 Κ.Χ.",
+        "x0": 803.4034679238462,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Κικέρων 106–43 Π.Κ.Χ.",
+        "x0": 1122.891211178551,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.35,
+      "overlap_h": 9.4,
+      "overlap_area": 12.71
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Ζήτημα περιτομής στην Αντιόχεια, σύσκεψη στην Ιερουσαλήμ, περ. 49 Κ.Χ.",
+        "x0": 817.6844477417189,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Γράφτηκαν τα Χειρόγραφα της Νεκράς Θάλασσας",
+        "x0": 1090.7713744122368,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 44.95,
+      "overlap_h": 10.0,
+      "overlap_area": 449.53
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Βίβλος του Ουλφίλα",
+        "x0": 883.8841687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Ο Ιησούς βαφτίστηκε το φθινόπωρο 29 Κ.Χ.",
+        "x0": 960.8117981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.82,
+      "overlap_h": 10.0,
+      "overlap_area": 78.22
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Μανέθων γράφει τα Αιγυπτιακά",
+        "x0": 1199.0756090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Πυθαγόρας, περ. 570 – περ. 495 Π.Κ.Χ.",
+        "x0": 1309.213959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.72,
+      "overlap_h": 2.8,
+      "overlap_area": 66.42
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "207 Π.Κ.Χ. – 9 Κ.Χ.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1356.5773745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Ζοροβάβελ (Λουκάς 3:27)",
+        "x0": 1349.0033761060256,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.57,
+      "overlap_h": 8.8,
+      "overlap_area": 66.65
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Το τείχος της Ιερουσαλήμ ανοικοδομήθηκε το 455 Π.Κ.Χ.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1655.2548546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Δαβίδ 1077-1037 (40 έτη)",
+        "x0": 1621.3110244201384,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201386,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 33.94,
+      "overlap_h": 10.0,
+      "overlap_area": 339.44
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Ο ναός στην Ιερουσαλήμ ανακατασκευάστηκε 515 Π.Κ.Χ.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1691.1790893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Σαούλ 1117-1077 (40 έτη)",
+        "x0": 1642.0338475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 49.15,
+      "overlap_h": 10.0,
+      "overlap_area": 491.45
+    },
+    {
+      "a": {
+        "index": 698,
+        "category": "terah_familytree",
+        "keys": [
+          "Hivite_fn"
+        ],
+        "text": "20) Ευαίοι [Γαβαών]: Ιησούς του Ναυή 9:3, 7",
+        "x0": 2587.69133831672,
+        "y0": 564.042519683,
+        "x1": 2737.55533831672,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Jebusite_fn"
+        ],
+        "text": "16) Ιεβουσαίοι: Ιησούς του Ναυή 15:63",
+        "x0": 2724.5839828196467,
+        "y0": 564.042519683,
+        "x1": 2857.023982819647,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 12.97,
+      "overlap_h": 8.0,
+      "overlap_area": 103.77
+    }
+  ]
+}

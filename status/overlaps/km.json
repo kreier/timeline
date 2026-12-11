@@ -1,0 +1,152 @@
+{
+  "language": "km",
+  "language_name": "Khmer (ខ្មែរ)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 4,
+  "overlaps": [
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "ព្រះគម្ពីរវូលហ្វីឡា",
+        "x0": 912.9961687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "ព្រះយេស៊ូបានទទួលបុណ្យជ្រមុជទឹកនៅរដូវស្លឹកឈើជ្រុះ ឆ្នាំ ២៩ គ.ស.",
+        "x0": 922.8037981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 45.83,
+      "overlap_h": 9.0,
+      "overlap_area": 412.47
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "ម៉ាណេថូសរសេរសៀវភៅ Aegyptiaca",
+        "x0": 1204.496609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 503.44251968299994,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "ភីថាហ្គោរ៉ាស ប្រហែល ៥៧០ – ប្រហែល ៤៩៥ មុន គ.ស.",
+        "x0": 1291.865959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 496.242519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 41.07,
+      "overlap_h": 1.8,
+      "overlap_area": 73.93
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "ជញ្ជាំង​ក្រុង​យេរូសាឡិម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ ៤៥៥ មុន គ.ស.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1628.5998546998665,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "ដាវីឌ ១០៧៧-១០៣៧ (៤០ ឆ្នាំ)",
+        "x0": 1625.1740244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.43,
+      "overlap_h": 9.0,
+      "overlap_area": 30.83
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "ប្រាសាទ​នៅ​ក្រុង​យេរូសាឡឹម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ ៥១៥ មុន គ.ស.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1676.9970893805687,
+        "y1": 31.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "សុល ១១១៧-១០៧៧ (៤០ ឆ្នាំ)",
+        "x0": 1649.3628475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 31.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 27.63,
+      "overlap_h": 9.0,
+      "overlap_area": 248.71
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "language": "mr",
+  "language_name": "Marathi (मराठी)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 2,
+  "overlaps": [
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "मनेथो एजिप्टियाका लिहितो",
+        "x0": 1225.2556090929393,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "पायथागोरस सु. ५७० – सु. ४९५ सा.यु.पू.",
+        "x0": 1326.4739593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.46,
+      "overlap_h": 2.8,
+      "overlap_area": 18.09
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "२०७ सा.यु.पू. – ९ सा.यु.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1371.7673745566926,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "जरुब्बाबेल (लूक ३:२७)",
+        "x0": 1369.0933761060255,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060254,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.67,
+      "overlap_h": 8.8,
+      "overlap_area": 23.53
+    }
+  ]
+}

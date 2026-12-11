@@ -1,0 +1,45 @@
+{
+  "language": "ur",
+  "language_name": "Urdu (اُردُو)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 1,
+  "overlaps": [
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "منیتھو ایجپٹیاکا لکھتا ہے",
+        "x0": 1253.1356090929391,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "فیثاغورث تقریباً 570 – تقریباً 495 قبل مسیح",
+        "x0": 1323.0439593759831,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.89,
+      "overlap_h": 2.8,
+      "overlap_area": 27.7
+    }
+  ]
+}

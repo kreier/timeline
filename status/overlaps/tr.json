@@ -1,0 +1,81 @@
+{
+  "language": "tr",
+  "language_name": "Turkish (Türkçe)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 2,
+  "overlaps": [
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manetho Aegyptiaca'yı yazdı",
+        "x0": 1211.8656090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pisagor yak. MÖ 570 – yak. MÖ 495",
+        "x0": 1327.2339593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.7,
+      "overlap_h": 2.8,
+      "overlap_area": 15.96
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Yeruşalim'deki tapınak MÖ 515'te yeniden inşa edildi",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1673.8990893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saul 1117-1077 (40 yıl)",
+        "x0": 1654.0638475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 19.84,
+      "overlap_h": 10.0,
+      "overlap_area": 198.35
+    }
+  ]
+}

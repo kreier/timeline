@@ -1,0 +1,2671 @@
+{
+  "language": "hy",
+  "language_name": "Armenian (Հայերեն)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 76,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Մեծ բազմությունը գոյատևում է Արմագեդոնում (Հայտնություն 7:9, 14; Սաղմոս 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 461.86487420415267,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "մոտ 481/509 – 843, Մերովինգյան մինչև 751, ապա Կարոլինգյան",
+        "x0": 384.7134088004233,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 77.15,
+      "overlap_h": 8.2,
+      "overlap_area": 632.64
+    },
+    {
+      "a": {
+        "index": 233,
+        "category": "reference_events",
+        "keys": [
+          "anointed"
+        ],
+        "text": "Թագավորության տիրակալների հավաքում (Մատթեոս 24:31; 1 Կորնթացիներ 15:50-53; 1 Թեսաղոնիկեցիներ 4:15-17)",
+        "x0": 41.65515651619903,
+        "y0": 238.842519683,
+        "x1": 614.4651565162001,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Մոնղոլական կայսրություն 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 695.2452889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 108.28,
+      "overlap_h": 10.0,
+      "overlap_area": 1082.8
+    },
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "«Խաղաղություն և անվտանգություն» (1 Թեսաղոնիկեցիներ 5:3, սա մեկ հնարավորություն է, QfR 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 579.5019915445039,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "Չինգիս խան",
+        "x0": 464.3868594157294,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 63.62,
+      "overlap_h": 4.0,
+      "overlap_area": 254.48
+    },
+    {
+      "a": {
+        "index": 229,
+        "category": "reference_events",
+        "keys": [
+          "destruction_babylon"
+        ],
+        "text": "Բաբելոնի մեծի ոչնչացումը (Հայտնություն 17:3, 15-18; 18:9, 10)",
+        "x0": 56.98713270052683,
+        "y0": 286.842519683,
+        "x1": 360.00713270052705,
+        "y1": 296.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 484,
+        "category": "periods",
+        "keys": [
+          "maya_postclassic_c"
+        ],
+        "text": "Մայա քաղաքակրթություն — Հետդասական ժամանակաշրջան",
+        "x0": 322.8395275088399,
+        "y0": 286.24251968299995,
+        "x1": 654.3195275088401,
+        "y1": 296.24251968299995,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 37.17,
+      "overlap_h": 9.4,
+      "overlap_area": 349.38
+    },
+    {
+      "a": {
+        "index": 220,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation2"
+        ],
+        "text": "2013-ի տարեկան ժողովում լույս տեսավ «Սուրբ Գրությունների նոր աշխարհ թարգմանությունը», որը օպտիմիզացված էր, օգտագործվելու թվայնորեն և առցանց",
+        "x0": 65.88627973824036,
+        "y0": 208.842519683,
+        "x1": 851.956279738241,
+        "y1": 218.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 360,
+        "category": "objects",
+        "keys": [
+          "codex_vaticanus"
+        ],
+        "text": "Վատիկանյան ձեռագիրը գրված է",
+        "x0": 831.0426976618212,
+        "y0": 212.44251968300003,
+        "x1": 1000.0126976618211,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.91,
+      "overlap_h": 6.4,
+      "overlap_area": 133.85
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "«Սուրբ Գրությունների նոր աշխարհ թարգմանությունը» թողարկվում է Մանչեսթերում (Անգլիա) 1960 թ. հունիսի 18-ին՝ վերականգնելով Եհովա անունը Աստվածաշնչի բազմաթիվ հատվածներում",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 1040.9042331949981,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Հովհաննեսը գրում է «Հայտնությունը»՝ Պատմոսում աքսորված լինելով մ.թ. 96-98 թթ.",
+        "x0": 698.3334894191447,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 342.57,
+      "overlap_h": 4.0,
+      "overlap_area": 1370.28
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Աշխարհաքաղաքական իրավիճակը պիտակեց «Սառը պատերազմ» 1945-1991 թվականներին",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 568.7106318315224,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Մամլուկ Սուլթանատ",
+        "x0": 352.1065113850956,
+        "y0": 142.842519683,
+        "x1": 461.87651138509557,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 109.77,
+      "overlap_h": 10.0,
+      "overlap_area": 1097.7
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Աշխարհաքաղաքական իրավիճակը պիտակեց «Սառը պատերազմ» 1945-1991 թվականներին",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 568.7106318315224,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 497,
+        "category": "periods",
+        "keys": [
+          "Mamluk"
+        ],
+        "text": "1250 – 1517",
+        "x0": 482.0921835496585,
+        "y0": 142.842519683,
+        "x1": 538.0521835496585,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 55.96,
+      "overlap_h": 10.0,
+      "overlap_area": 559.6
+    },
+    {
+      "a": {
+        "index": 411,
+        "category": "periods",
+        "keys": [
+          "king_north4"
+        ],
+        "text": "Խորհրդային Միություն 1945-1991 (Դանիել 11:32-39, 40բ, 41)",
+        "x0": 101.53063183152194,
+        "y0": 346.842519683,
+        "x1": 393.33063183152206,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Հյուսիսային թագավոր Դանիել 11-ից",
+        "x0": 367.54006620930727,
+        "y0": 346.842519683,
+        "x1": 559.7900662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 25.79,
+      "overlap_h": 10.0,
+      "overlap_area": 257.91
+    },
+    {
+      "a": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Երկրորդ աշխարհամարտ — 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 514.842519683,
+        "x1": 299.2615083120391,
+        "y1": 524.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 436,
+        "category": "periods",
+        "keys": [
+          "ming-dynasty_c"
+        ],
+        "text": "Մին դինաստիան կայսերական Չինաստանում",
+        "x0": 266.2341155786615,
+        "y0": 514.842519683,
+        "x1": 413.5941155786615,
+        "y1": 520.842519683,
+        "fontsize": 6.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 33.03,
+      "overlap_h": 6.0,
+      "overlap_area": 198.16
+    },
+    {
+      "a": {
+        "index": 400,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Երկրորդ աշխարհամարտ — 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 130.842519683,
+        "x1": 299.2615083120391,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Copernicus"
+        ],
+        "text": "Նիկողայոս Կոպեռնիկոս",
+        "x0": 236.85240965408858,
+        "y0": 130.842519683,
+        "x1": 357.71240965408856,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 62.41,
+      "overlap_h": 10.0,
+      "overlap_area": 624.09
+    },
+    {
+      "a": {
+        "index": 218,
+        "category": "reference_events",
+        "keys": [
+          "jehovahs_witnesses"
+        ],
+        "text": "Աստվածաշունչ ուսումնասիրողները նոր անուն են ընդունում՝ Եհովայի վկաներ (Եսայիա 43:10, 12), Կոլումբուս, Օհայո, 1931 թ.",
+        "x0": 110.92508492472658,
+        "y0": 184.842519683,
+        "x1": 723.8150849247271,
+        "y1": 194.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "Պողոսի երկրորդ բանտարկությունը Հռոմում մոտ մ.թ. 65 թ., գրվում է 2 Տիմոթեոսը, Պողոսը մահապատժի է ենթարկվում",
+        "x0": 542.529311532412,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 181.29,
+      "overlap_h": 4.0,
+      "overlap_area": 725.14
+    },
+    {
+      "a": {
+        "index": 218,
+        "category": "reference_events",
+        "keys": [
+          "jehovahs_witnesses"
+        ],
+        "text": "Աստվածաշունչ ուսումնասիրողները նոր անուն են ընդունում՝ Եհովայի վկաներ (Եսայիա 43:10, 12), Կոլումբուս, Օհայո, 1931 թ.",
+        "x0": 110.92508492472658,
+        "y0": 184.842519683,
+        "x1": 723.8150849247271,
+        "y1": 194.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Հովհաննեսը գրում է «Հայտնությունը»՝ Պատմոսում աքսորված լինելով մ.թ. 96-98 թթ.",
+        "x0": 698.3334894191447,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 25.48,
+      "overlap_h": 4.0,
+      "overlap_area": 101.93
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Անգլո-ամերիկյան աշխարհակալ ուժը խորհրդանշվում է Դանիել 2:33, 41-43-ի մարգարեության մեջ կավի հետ խառնված երկաթե ոտնաթաթերով",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 830.7812586467305,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Երկաթե սրունքներ Դանիել 2-ից",
+        "x0": 702.7867072362146,
+        "y0": 448.842519683,
+        "x1": 870.6767072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 127.99,
+      "overlap_h": 10.0,
+      "overlap_area": 1279.95
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Առաջին համաշխարհային պատերազմ — 1914–1918",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 379.0332795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 275.6551334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 50.76,
+      "overlap_h": 8.8,
+      "overlap_area": 446.69
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Առաջին համաշխարհային պատերազմ — 1914–1918",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 379.0332795300865,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 504,
+        "category": "periods",
+        "keys": [
+          "le_dynasty_c"
+        ],
+        "text": "Լե դինաստիա",
+        "x0": 329.1193770519951,
+        "y0": 528.042519683,
+        "x1": 381.9203770519951,
+        "y1": 535.042519683,
+        "fontsize": 7.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 49.91,
+      "overlap_h": 7.0,
+      "overlap_area": 349.4
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "Ազգերի ժամանակի ավարտը (Ղուկաս 21:24), Աստծու Թագավորությունը սկսում է իշխել երկնքում մ.թ. 1914 թ.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 657.0757669613998,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Հիջրա — ճանապարհորդություն Մեքքայից Մեդինա, 622 թ. հուլիսի 16",
+        "x0": 477.7424686415849,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 179.33,
+      "overlap_h": 8.8,
+      "overlap_area": 1578.13
+    },
+    {
+      "a": {
+        "index": 217,
+        "category": "reference_events",
+        "keys": [
+          "watchtower"
+        ],
+        "text": "«Սիոնի Դիտարան և Քրիստոսի ներկայության ավետաբեր» ամսագրի առաջին համարը լույս է տեսել 1879 թ.",
+        "x0": 139.39875498133537,
+        "y0": 172.842519683,
+        "x1": 671.6387549813356,
+        "y1": 182.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "Պողոսի երկրորդ բանտարկությունը Հռոմում մոտ մ.թ. 65 թ., գրվում է 2 Տիմոթեոսը, Պողոսը մահապատժի է ենթարկվում",
+        "x0": 542.529311532412,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 129.11,
+      "overlap_h": 4.0,
+      "overlap_area": 516.44
+    },
+    {
+      "a": {
+        "index": 417,
+        "category": "periods",
+        "keys": [
+          "king_south2"
+        ],
+        "text": "Բրիտանական կայսրություն 1870 թ., անգլո-ամերիկյան աշխարհակալ ուժը 1914 թ.-ից",
+        "x0": 142.5984251824,
+        "y0": 382.842519683,
+        "x1": 564.4384251824002,
+        "y1": 392.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 413,
+        "category": "periods",
+        "keys": [
+          "king_south_light_c"
+        ],
+        "text": "Հարավային թագավոր Դանիել 11-ից",
+        "x0": 548.5183569531707,
+        "y0": 382.842519683,
+        "x1": 740.2083569531707,
+        "y1": 392.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 15.92,
+      "overlap_h": 10.0,
+      "overlap_area": 159.2
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Ամերիկյան քաղաքացիական պատերազմ 1861-1865 թթ.",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 427.7070346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 486,
+        "category": "periods",
+        "keys": [
+          "inca_empire_c"
+        ],
+        "text": "Ինկերի կայսրություն",
+        "x0": 307.0986861566732,
+        "y0": 422.44251968299994,
+        "x1": 373.8246861566732,
+        "y1": 428.44251968299994,
+        "fontsize": 6.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 66.73,
+      "overlap_h": 6.0,
+      "overlap_area": 400.36
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Ամերիկյան քաղաքացիական պատերազմ 1861-1865 թթ.",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 427.7070346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 435.10891488345754,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 48.56,
+      "overlap_h": 10.0,
+      "overlap_area": 485.58
+    },
+    {
+      "a": {
+        "index": 514,
+        "category": "periods",
+        "keys": [
+          "american_civil_war"
+        ],
+        "text": "Ամերիկյան քաղաքացիական պատերազմ 1861-1865 թթ.",
+        "x0": 147.32703466703813,
+        "y0": 422.44251968299994,
+        "x1": 427.7070346670382,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Ամերիկայի ամենամեծ քաղաքը, բուրգերը կառուցվել են մոտ մ.թ. 200 թ.",
+        "x0": 398.50747255551187,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 29.2,
+      "overlap_h": 10.0,
+      "overlap_area": 292.0
+    },
+    {
+      "a": {
+        "index": 216,
+        "category": "reference_events",
+        "keys": [
+          "declaration_independence"
+        ],
+        "text": "Ամերիկայում 13 գաղութների անկախության հռչակագիր 1776",
+        "x0": 195.79328203754378,
+        "y0": 538.842519683,
+        "x1": 500.47328203754387,
+        "y1": 548.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 440,
+        "category": "periods",
+        "keys": [
+          "southern-song_c"
+        ],
+        "text": "Հարավային Սուն",
+        "x0": 465.68278600521455,
+        "y0": 538.842519683,
+        "x1": 546.5207860052145,
+        "y1": 547.842519683,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 34.79,
+      "overlap_h": 9.0,
+      "overlap_area": 313.11
+    },
+    {
+      "a": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "Գալիլեո Գալիլեյ",
+        "x0": 228.12273285945201,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.6,
+      "overlap_h": 4.1,
+      "overlap_area": 51.67
+    },
+    {
+      "a": {
+        "index": 209,
+        "category": "reference_events",
+        "keys": [
+          "erasmus"
+        ],
+        "text": "Քրիստոնեական Հունարեն Գրությունների հունարեն տեքստը հրատարակվել է Ռոտերդամցի Դեզիդերիուս Էրազմուսի կողմից 1516 թ.",
+        "x0": 338.16612060401394,
+        "y0": 34.842519683,
+        "x1": 996.3161206040147,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Վուլֆիլա Աստվածաշունչ",
+        "x0": 845.5141687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 123.12,
+      "overlap_h": 10.0,
+      "overlap_area": 1231.2
+    },
+    {
+      "a": {
+        "index": 209,
+        "category": "reference_events",
+        "keys": [
+          "erasmus"
+        ],
+        "text": "Քրիստոնեական Հունարեն Գրությունների հունարեն տեքստը հրատարակվել է Ռոտերդամցի Դեզիդերիուս Էրազմուսի կողմից 1516 թ.",
+        "x0": 338.16612060401394,
+        "y0": 34.842519683,
+        "x1": 996.3161206040147,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Հիսուսը մկրտվեց մ.թ. 29 թ. աշնանը",
+        "x0": 970.2617981987979,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 26.05,
+      "overlap_h": 10.0,
+      "overlap_area": 260.54
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Հյուսիսային թագավոր Դանիել 11-ից",
+        "x0": 367.54006620930727,
+        "y0": 346.842519683,
+        "x1": 559.7900662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "Սելևկոս I Նիկատոր (հ. 5)՝ Սիրիայից մինչև Անտիոքոս III (հ. 10) և Սելևկոս IV (հ. 18, 19), ապա Օկտավիանոս (հ. 20) և Տիբերիոս (հ. 21-24)",
+        "x0": 465.8557479155197,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 93.93,
+      "overlap_h": 10.0,
+      "overlap_area": 939.34
+    },
+    {
+      "a": {
+        "index": 238,
+        "category": "events",
+        "keys": [
+          "gutenberg"
+        ],
+        "text": "Գութենբերգ Աստվածաշունչը տպագիր 1455",
+        "x0": 371.2956448659756,
+        "y0": 22.842519683,
+        "x1": 590.2856448659755,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 249,
+        "category": "events",
+        "keys": [
+          "vulgate"
+        ],
+        "text": "Վուլգատան ավարտվել է Հերոնիմոսի կողմից (Աստվածաշնչի լատիներեն թարգմանությունը) մոտ մ.թ. 405 թ.",
+        "x0": 404.8477869705915,
+        "y0": 22.842519683,
+        "x1": 938.5177869705918,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 185.44,
+      "overlap_h": 10.0,
+      "overlap_area": 1854.38
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 435.10891488345754,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Ամերիկայի ամենամեծ քաղաքը, բուրգերը կառուցվել են մոտ մ.թ. 200 թ.",
+        "x0": 398.50747255551187,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 36.6,
+      "overlap_h": 10.0,
+      "overlap_area": 366.01
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Սև մահ 1346-1353 թթ.",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 536.7354080605346,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Ալ-Խուարիզմին գրում է «Ալ-Ջաբր» (Հանրահաշիվ)",
+        "x0": 493.5180660206306,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 43.22,
+      "overlap_h": 8.8,
+      "overlap_area": 380.31
+    },
+    {
+      "a": {
+        "index": 523,
+        "category": "periods",
+        "keys": [
+          "100_years_war"
+        ],
+        "text": "Հարյուրամյա պատերազմ 1337 - 1453 թթ.",
+        "x0": 434.45354326264,
+        "y0": 298.842519683,
+        "x1": 638.45354326264,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 518,
+        "category": "periods",
+        "keys": [
+          "vandals"
+        ],
+        "text": "Վանդալների և Ալանների թագավորություն 435 – 534 թթ.",
+        "x0": 592.4627174060408,
+        "y0": 297.64251968299993,
+        "x1": 870.1527174060409,
+        "y1": 307.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 45.99,
+      "overlap_h": 8.8,
+      "overlap_area": 404.72
+    },
+    {
+      "a": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "Ալ-Խուարիզմին գրում է «Ալ-Ջաբր» (Հանրահաշիվ)",
+        "x0": 493.5180660206306,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 392,
+        "category": "periods",
+        "keys": [
+          "missionary2"
+        ],
+        "text": "Երկրորդ միսիոներական ճանապարհորդությունը մոտ մ.թ. 49-52 թթ.՝ Սիղասի (Սիղվանոսի) հետ",
+        "x0": 662.0817360076832,
+        "y0": 130.842519683,
+        "x1": 1134.0817360076837,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 75.1,
+      "overlap_h": 10.0,
+      "overlap_area": 750.96
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "Մոնղոլական կայսրություն 1206 – 1294",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 695.2452889821736,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "Դիոնիսիոս Փոքր, Anno Domini-ի ստեղծողը",
+        "x0": 693.8256993998309,
+        "y0": 238.842519683,
+        "x1": 906.9256993998309,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.42,
+      "overlap_h": 10.0,
+      "overlap_area": 14.2
+    },
+    {
+      "a": {
+        "index": 354,
+        "category": "people",
+        "keys": [
+          "Al-Ghazali"
+        ],
+        "text": "Ալ-Ղազալի",
+        "x0": 529.864199528947,
+        "y0": 106.842519683,
+        "x1": 584.954199528947,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 390,
+        "category": "periods",
+        "keys": [
+          "missionary1"
+        ],
+        "text": "Պողոսի առաջին միսիոներական ճանապարհորդությունը, մոտ մ.թ. 47-48 թթ., Բառնաբասի և Հովհաննես Մարկոսի հետ",
+        "x0": 548.0820183197301,
+        "y0": 106.842519683,
+        "x1": 1136.2720183197307,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 36.87,
+      "overlap_h": 10.0,
+      "overlap_area": 368.72
+    },
+    {
+      "a": {
+        "index": 396,
+        "category": "periods",
+        "keys": [
+          "rome2"
+        ],
+        "text": "Պողոսի երկրորդ բանտարկությունը Հռոմում մոտ մ.թ. 65 թ., գրվում է 2 Տիմոթեոսը, Պողոսը մահապատժի է ենթարկվում",
+        "x0": 542.529311532412,
+        "y0": 178.842519683,
+        "x1": 1126.9093115324126,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 241,
+        "category": "events",
+        "keys": [
+          "rosetta"
+        ],
+        "text": "Ռոզետայի քարը՝ մ.թ.ա. 196 թ.",
+        "x0": 1117.3125631996045,
+        "y0": 178.842519683,
+        "x1": 1266.5125631996045,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 9.6,
+      "overlap_h": 10.0,
+      "overlap_area": 95.97
+    },
+    {
+      "a": {
+        "index": 390,
+        "category": "periods",
+        "keys": [
+          "missionary1"
+        ],
+        "text": "Պողոսի առաջին միսիոներական ճանապարհորդությունը, մոտ մ.թ. 47-48 թթ., Բառնաբասի և Հովհաննես Մարկոսի հետ",
+        "x0": 548.0820183197301,
+        "y0": 106.842519683,
+        "x1": 1136.2720183197307,
+        "y1": 116.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 357,
+        "category": "objects",
+        "keys": [
+          "septuagint"
+        ],
+        "text": "Յոթանասնից (LXX) թարգմանությունը",
+        "x0": 1132.2784917525878,
+        "y0": 100.842519683,
+        "x1": 1316.5084917525878,
+        "y1": 110.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.99,
+      "overlap_h": 4.0,
+      "overlap_area": 15.97
+    },
+    {
+      "a": {
+        "index": 413,
+        "category": "periods",
+        "keys": [
+          "king_south_light_c"
+        ],
+        "text": "Հարավային թագավոր Դանիել 11-ից",
+        "x0": 548.5183569531707,
+        "y0": 382.842519683,
+        "x1": 740.2083569531707,
+        "y1": 392.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 415,
+        "category": "periods",
+        "keys": [
+          "king_south"
+        ],
+        "text": "Պտղոմեոս I, II, III, IV (հ. 11, 12), V (հ. 15, 16)՝ մինչև Ակտիումի ճակատամարտը մ.թ.ա. 31 թ.",
+        "x0": 738.144952826632,
+        "y0": 382.842519683,
+        "x1": 1178.434952826632,
+        "y1": 392.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 2.06,
+      "overlap_h": 10.0,
+      "overlap_area": 20.63
+    },
+    {
+      "a": {
+        "index": 420,
+        "category": "periods",
+        "keys": [
+          "suryavarman2"
+        ],
+        "text": "Սուրյավարման II թագավորը կառուցում է Անգկոր Վատը 1113-1150 թթ.",
+        "x0": 557.1093527372624,
+        "y0": 500.44251968299994,
+        "x1": 908.4593527372623,
+        "y1": 510.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 458,
+        "category": "periods",
+        "keys": [
+          "three-kingdoms"
+        ],
+        "text": "Երեք թագավորություն 220-280 մ.թ.",
+        "x0": 838.4056442210145,
+        "y0": 497.44251968299994,
+        "x1": 1009.2356442210146,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 70.05,
+      "overlap_h": 7.0,
+      "overlap_area": 490.38
+    },
+    {
+      "a": {
+        "index": 245,
+        "category": "events",
+        "keys": [
+          "al-azhar"
+        ],
+        "text": "Կահիրեում հիմնադրվում է ալ-Ազհարի համալսարանը",
+        "x0": 631.663950418289,
+        "y0": 142.842519683,
+        "x1": 898.7439504182889,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 393,
+        "category": "periods",
+        "keys": [
+          "missionary3"
+        ],
+        "text": "Երրորդ միսիոներական ճանապարհորդությունը մոտ մ.թ. 52-56 թթ.",
+        "x0": 801.3114536956368,
+        "y0": 142.842519683,
+        "x1": 1131.891453695637,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 97.43,
+      "overlap_h": 10.0,
+      "overlap_area": 974.32
+    },
+    {
+      "a": {
+        "index": 208,
+        "category": "reference_events",
+        "keys": [
+          "aleppo_codex"
+        ],
+        "text": "Հալեպի կանոնագիրք, մոտ 920 թ.",
+        "x0": 664.5181850989915,
+        "y0": 70.842519683,
+        "x1": 830.2281850989914,
+        "y1": 80.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 214,
+        "category": "reference_events",
+        "keys": [
+          "cornelius"
+        ],
+        "text": "Կոռնելիոսը մկրտվեց 70 շաբաթվա վերջում (Դանիել 9:24) մ.թ. 36 թ.-ին",
+        "x0": 796.5629353695998,
+        "y0": 70.842519683,
+        "x1": 1140.4329353696,
+        "y1": 80.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 33.67,
+      "overlap_h": 10.0,
+      "overlap_area": 336.65
+    },
+    {
+      "a": {
+        "index": 478,
+        "category": "periods",
+        "keys": [
+          "holy_roman_empire"
+        ],
+        "text": "800 – 924",
+        "x0": 728.4989436549267,
+        "y0": 394.842519683,
+        "x1": 773.0189436549267,
+        "y1": 404.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 202,
+        "category": "reference_events",
+        "keys": [
+          "event_destruction_jerusalem2"
+        ],
+        "text": "Երուսաղեմի ոչնչացումը մ.թ. 70 թ. Հռոմի կողմից՝ Տիտոսի գլխավորությամբ",
+        "x0": 754.28295496843,
+        "y0": 394.842519683,
+        "x1": 1122.14295496843,
+        "y1": 404.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 18.74,
+      "overlap_h": 10.0,
+      "overlap_area": 187.36
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Թլփատության հարցը Անտիոքում, խորհրդաժողով Երուսաղեմում մոտ մ.թ. 49 թ.",
+        "x0": 742.3044477417187,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Մեռյալ ծովի մագաղաթները գրված են",
+        "x0": 1108.9513744122369,
+        "y0": 118.842519683,
+        "x1": 1300.081374412237,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 26.77,
+      "overlap_h": 10.0,
+      "overlap_area": 267.73
+    },
+    {
+      "a": {
+        "index": 493,
+        "category": "periods",
+        "keys": [
+          "Umayyad"
+        ],
+        "text": "661 – 750",
+        "x0": 804.611253998554,
+        "y0": 166.842519683,
+        "x1": 849.131253998554,
+        "y1": 176.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 395,
+        "category": "periods",
+        "keys": [
+          "rome1"
+        ],
+        "text": "Պողոսի առաջին բանտարկությունը Հռոմում մոտ մ.թ. 59-61 թթ.",
+        "x0": 820.6336008055782,
+        "y0": 166.842519683,
+        "x1": 1129.1536008055784,
+        "y1": 176.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 28.5,
+      "overlap_h": 10.0,
+      "overlap_area": 284.98
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "Գալբա, Օթո և Վիտելիուս (չորս կայսրերի տարի) 68-69 մ.թ.",
+        "x0": 837.063467923846,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 543.4425196829999,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "Կիկերոն, մ.թ.ա. 106-43 թթ.",
+        "x0": 1090.0212111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 544.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 34.22,
+      "overlap_h": 9.4,
+      "overlap_area": 321.69
+    },
+    {
+      "a": {
+        "index": 517,
+        "category": "periods",
+        "keys": [
+          "vandals_c"
+        ],
+        "text": "Վանդալներ",
+        "x0": 873.8334610176205,
+        "y0": 297.64251968299993,
+        "x1": 924.6814610176204,
+        "y1": 305.64251968299993,
+        "fontsize": 8.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 341,
+        "category": "people",
+        "keys": [
+          "Ptolemy"
+        ],
+        "text": "Պտղոմեոս, մոտ մ.թ. 100 – մոտ 170 թթ.",
+        "x0": 919.5568132641627,
+        "y0": 298.842519683,
+        "x1": 1109.5268132641627,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 5.12,
+      "overlap_h": 6.8,
+      "overlap_area": 34.85
+    },
+    {
+      "a": {
+        "index": 488,
+        "category": "periods",
+        "keys": [
+          "gupta_empire_c"
+        ],
+        "text": "Գուպտայի կայսրություն",
+        "x0": 875.8064690794926,
+        "y0": 259.24251968299995,
+        "x1": 1004.2964690794926,
+        "y1": 269.24251968299995,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 343,
+        "category": "people",
+        "keys": [
+          "Josephus"
+        ],
+        "text": "Հովսեփոս, մոտ մ.թ. 37 – մոտ 100 թթ.",
+        "x0": 962.4037596789002,
+        "y0": 262.842519683,
+        "x1": 1144.0237596789002,
+        "y1": 272.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 41.89,
+      "overlap_h": 6.4,
+      "overlap_area": 268.11
+    },
+    {
+      "a": {
+        "index": 457,
+        "category": "periods",
+        "keys": [
+          "three-kingdoms_c"
+        ],
+        "text": "Չինաստան",
+        "x0": 1012.3627615613657,
+        "y0": 497.44251968299994,
+        "x1": 1042.9627615613656,
+        "y1": 502.44251968299994,
+        "fontsize": 5.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 530,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "Կալիգուլա 37-41 մ.թ.",
+        "x0": 1038.2605079184311,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 4.7,
+      "overlap_h": 5.0,
+      "overlap_area": 23.51
+    },
+    {
+      "a": {
+        "index": 530,
+        "category": "caesars",
+        "keys": [
+          "Caligula",
+          "CE"
+        ],
+        "text": "Կալիգուլա 37-41 մ.թ.",
+        "x0": 1038.2605079184311,
+        "y0": 497.44251968299994,
+        "x1": 1140.070507918431,
+        "y1": 507.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Մանեթոն գրում է «Եգիպտիակա» (Aegyptiaca)",
+        "x0": 1106.8356090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 33.23,
+      "overlap_h": 7.0,
+      "overlap_area": 232.64
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Մանեթոն գրում է «Եգիպտիակա» (Aegyptiaca)",
+        "x0": 1106.8356090929392,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Պյութագորաս, մոտ մ.թ.ա. 570 – մոտ 495 թթ.",
+        "x0": 1257.5139593759832,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 75.42,
+      "overlap_h": 2.8,
+      "overlap_area": 211.18
+    },
+    {
+      "a": {
+        "index": 241,
+        "category": "events",
+        "keys": [
+          "rosetta"
+        ],
+        "text": "Ռոզետայի քարը՝ մ.թ.ա. 196 թ.",
+        "x0": 1117.3125631996045,
+        "y0": 178.842519683,
+        "x1": 1266.5125631996045,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 275,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Jotham",
+          "years"
+        ],
+        "text": "Հովաթամ 777-762 (16 տարի), դառնում է թագավոր 25 տարեկանում",
+        "x0": 1246.1794925647046,
+        "y0": 178.842519683,
+        "x1": 1578.2994925647047,
+        "y1": 188.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 20.33,
+      "overlap_h": 10.0,
+      "overlap_area": 203.33
+    },
+    {
+      "a": {
+        "index": 718,
+        "category": "pictures",
+        "keys": [],
+        "text": "Stela C, Tres Zapotes",
+        "x0": 1136.5846526528312,
+        "y0": 235.842519683,
+        "x1": 1189.7436526528313,
+        "y1": 241.742519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 280,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Josiah",
+          "years"
+        ],
+        "text": "Հովսիա 659-628 (31 տարի), դառնում է թագավոր 8 տարեկանում",
+        "x0": 1188.6215527072975,
+        "y0": 238.842519683,
+        "x1": 1505.0615527072976,
+        "y1": 248.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 1.12,
+      "overlap_h": 2.9,
+      "overlap_area": 3.25
+    },
+    {
+      "a": {
+        "index": 212,
+        "category": "reference_events",
+        "keys": [
+          "69weeks3"
+        ],
+        "text": "Հիսուսը սկսում է իր ծառայությունը մ.թ. 29 թ.-ին (Ղուկաս 3:1, 21)",
+        "x0": 1152.2663065134675,
+        "y0": 22.842519683,
+        "x1": 1464.9363065134678,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Երուսաղեմի տաճարը վերակառուցվել է մ.թ.ա. 515 թ.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1710.8690893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 15.66,
+      "overlap_h": 10.0,
+      "overlap_area": 156.57
+    },
+    {
+      "a": {
+        "index": 452,
+        "category": "periods",
+        "keys": [
+          "qin-dynasty"
+        ],
+        "text": "Ցին մ.թ.ա. 221-207 թթ.",
+        "x0": 1164.8473745566926,
+        "y0": 550.842519683,
+        "x1": 1274.8073745566926,
+        "y1": 560.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 334,
+        "category": "people",
+        "keys": [
+          "confucius"
+        ],
+        "text": "Կոնֆուցիոս, մոտ մ.թ.ա. 551 – մոտ մ.թ.ա. 479 թթ.",
+        "x0": 1225.1801183937605,
+        "y0": 547.2425196830001,
+        "x1": 1464.9001183937605,
+        "y1": 557.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 49.63,
+      "overlap_h": 6.4,
+      "overlap_area": 317.61
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "Մ.թ.ա. 32 թ. սեպտեմբերի 3-ին",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1334.994976030362,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "Եզեկիա 746-716 (29 տարի), դառնում է թագավոր 25 տարեկանում",
+        "x0": 1229.271245976166,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 212.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 105.72,
+      "overlap_h": 10.0,
+      "overlap_area": 1057.24
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "մ.թ.ա. 207 – մ.թ. 9 թթ.",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1383.7273745566927,
+        "y1": 572.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "Զերուբաբել (Ղուկաս 3:27)",
+        "x0": 1330.9133761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 574.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 52.81,
+      "overlap_h": 8.8,
+      "overlap_area": 464.76
+    },
+    {
+      "a": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Ռոբովամ 997-980 (17 տարի), դառնում է թագավոր 41 տարեկանում",
+        "x0": 1366.967907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Եզրաս",
+        "x0": 1402.0288777591402,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 33.85,
+      "overlap_h": 5.2,
+      "overlap_area": 176.02
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Երուսաղեմի պարիսպը վերակառուցվել է մ.թ.ա. 455 թ.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1684.0848546998664,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Դավիթ 1077-1037 (40 տարի)",
+        "x0": 1588.4910244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201381,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 95.59,
+      "overlap_h": 10.0,
+      "overlap_area": 955.94
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Երուսաղեմի տաճարը վերակառուցվել է մ.թ.ա. 515 թ.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1710.8690893805688,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Սավուղ 1117-1077 (40 տարի)",
+        "x0": 1608.8938475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406065,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 101.98,
+      "overlap_h": 10.0,
+      "overlap_area": 1019.75
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "Գոնհե խնամակալություն մ.թ.ա. 841-828 թթ.",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1841.617121016115,
+        "y1": 539.2425196830001,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1593 մինչև 1473 մ.թ.ա. - 120 տարեկան",
+        "x0": 1737.9177964332428,
+        "y0": 521.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 533.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 103.7,
+      "overlap_h": 4.1,
+      "overlap_area": 425.17
+    },
+    {
+      "a": {
+        "index": 242,
+        "category": "events",
+        "keys": [
+          "mesha_stele"
+        ],
+        "text": "Մեշայի կոթողը (Մովաբյան քար) մոտ մ.թ.ա. 840 թ.",
+        "x0": 1627.148015439144,
+        "y0": 466.842519683,
+        "x1": 1875.5180154391442,
+        "y1": 476.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 192,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "1858 մինչև 1711 մ.թ.ա. - 147 տարեկան",
+        "x0": 1868.239971097815,
+        "y0": 468.342519683,
+        "x1": 2097.943971097815,
+        "y1": 480.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.28,
+      "overlap_h": 8.5,
+      "overlap_area": 61.86
+    },
+    {
+      "a": {
+        "index": 368,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "Իսրայելն անապատում մ.թ.ա. 1513-ից 1473 թթ. — 40 տարի",
+        "x0": 1675.6955817222486,
+        "y0": 423.64251968299993,
+        "x1": 1967.8955817222486,
+        "y1": 433.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 186,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 մինչև 1843 մ.թ.ա. - 175 տարեկան",
+        "x0": 1940.5192873953604,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 27.38,
+      "overlap_h": 6.3,
+      "overlap_area": 172.47
+    },
+    {
+      "a": {
+        "index": 369,
+        "category": "periods",
+        "keys": [
+          "timespan_judges2"
+        ],
+        "text": "Դատավորների ժամանակը",
+        "x0": 1799.4880188361647,
+        "y0": 435.64251968299993,
+        "x1": 1945.3680188361645,
+        "y1": 445.64251968299993,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 186,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2018 մինչև 1843 մ.թ.ա. - 175 տարեկան",
+        "x0": 1940.5192873953604,
+        "y0": 427.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 439.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.85,
+      "overlap_h": 3.7,
+      "overlap_area": 17.94
+    },
+    {
+      "a": {
+        "index": 250,
+        "category": "judges",
+        "keys": [
+          "Othniel"
+        ],
+        "text": "Օթնիել",
+        "x0": 1924.8716624199694,
+        "y0": 298.842519683,
+        "x1": 1959.8916624199694,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 168,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2303 մինչև 1839 մ.թ.ա. - 464 տարեկան",
+        "x0": 1938.3290050833136,
+        "y0": 291.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 303.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 21.56,
+      "overlap_h": 5.0,
+      "overlap_area": 107.81
+    },
+    {
+      "a": {
+        "index": 387,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "110 տարի",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2074.2609312306263,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 156,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "2970 մինչև 2020 մ.թ.ա. - 950 տարեկան",
+        "x0": 2037.4392797034327,
+        "y0": 209.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 221.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 36.82,
+      "overlap_h": 9.4,
+      "overlap_area": 346.12
+    },
+    {
+      "a": {
+        "index": 695,
+        "category": "terah_familytree",
+        "keys": [
+          "Lud_fn"
+        ],
+        "text": "17) Լիդիացիներ՝ 1 Տարեգրություն 1:17",
+        "x0": 2587.69133831672,
+        "y0": 533.4425196829999,
+        "x1": 2737.05133831672,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 691,
+        "category": "terah_familytree",
+        "keys": [
+          "Teman_fn"
+        ],
+        "text": "13) Թեմանացիներ՝ Հոբ 42:7",
+        "x0": 2724.5839828196467,
+        "y0": 533.4425196829999,
+        "x1": 2833.231982819647,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 12.47,
+      "overlap_h": 8.0,
+      "overlap_area": 99.74
+    },
+    {
+      "a": {
+        "index": 697,
+        "category": "terah_familytree",
+        "keys": [
+          "Amorite_fn"
+        ],
+        "text": "19) Ամորհացիներ՝ Դատավորներ 6:10",
+        "x0": 2587.69133831672,
+        "y0": 553.842519683,
+        "x1": 2736.58733831672,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 693,
+        "category": "terah_familytree",
+        "keys": [
+          "Heth_fn"
+        ],
+        "text": "15) Խեթացիներ՝ Ծննդոց 15:20",
+        "x0": 2724.5839828196467,
+        "y0": 553.842519683,
+        "x1": 2842.423982819647,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 12.0,
+      "overlap_h": 8.0,
+      "overlap_area": 96.03
+    },
+    {
+      "a": {
+        "index": 698,
+        "category": "terah_familytree",
+        "keys": [
+          "Hivite_fn"
+        ],
+        "text": "20) Խևացիներ [Գաբաոն]՝ Հեսու 9:3, 7",
+        "x0": 2587.69133831672,
+        "y0": 564.042519683,
+        "x1": 2733.6353383167198,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 694,
+        "category": "terah_familytree",
+        "keys": [
+          "Jebusite_fn"
+        ],
+        "text": "16) Հեբուսացիներ՝ Հեսու 15:63",
+        "x0": 2724.5839828196467,
+        "y0": 564.042519683,
+        "x1": 2842.6239828196467,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 9.05,
+      "overlap_h": 8.0,
+      "overlap_area": 72.41
+    },
+    {
+      "a": {
+        "index": 690,
+        "category": "terah_familytree",
+        "keys": [
+          "Amalek_fn"
+        ],
+        "text": "12) Ամաղեկացիներ՝ 1 Սամուել 15:2",
+        "x0": 2861.4766273225737,
+        "y0": 564.042519683,
+        "x1": 3000.0366273225736,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 686,
+        "category": "terah_familytree",
+        "keys": [
+          "Edom_fn"
+        ],
+        "text": "8) Եդովմացիներ՝ Թվեր 20:14-17",
+        "x0": 2998.3692718255006,
+        "y0": 564.042519683,
+        "x1": 3122.6172718255007,
+        "y1": 572.042519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 1.67,
+      "overlap_h": 8.0,
+      "overlap_area": 13.34
+    },
+    {
+      "a": {
+        "index": 683,
+        "category": "terah_familytree",
+        "keys": [
+          "Asshur_fn"
+        ],
+        "text": "5) Ասորեստանցիներ՝ Եզեկիել 27:23",
+        "x0": 2998.3692718255006,
+        "y0": 533.4425196829999,
+        "x1": 3139.3532718255005,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 679,
+        "category": "terah_familytree",
+        "keys": [
+          "Ham_fn"
+        ],
+        "text": "1) Եգիպտացիներ՝ Սաղմոս 105:23",
+        "x0": 3135.261916328427,
+        "y0": 533.4425196829999,
+        "x1": 3269.045916328427,
+        "y1": 541.4425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 4.09,
+      "overlap_h": 8.0,
+      "overlap_area": 32.73
+    },
+    {
+      "a": {
+        "index": 684,
+        "category": "terah_familytree",
+        "keys": [
+          "Casluh_fn"
+        ],
+        "text": "6) Փղշտացիներ՝ 1 Տարեգրություն 1:12",
+        "x0": 2998.3692718255006,
+        "y0": 543.6425196829999,
+        "x1": 3147.6092718255004,
+        "y1": 551.6425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 680,
+        "category": "terah_familytree",
+        "keys": [
+          "Canaan_fn"
+        ],
+        "text": "2) Քանանացիներ՝ Հեսու 13:3",
+        "x0": 3135.261916328427,
+        "y0": 543.6425196829999,
+        "x1": 3247.5819163284273,
+        "y1": 551.6425196829999,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 12.35,
+      "overlap_h": 8.0,
+      "overlap_area": 98.78
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) Եթովպացիներ [քուշացիներ]՝ 2 Թագավորներ 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3203.4892718255005,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) Արամեցիներ՝ Օսեե 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3243.589916328427,
+        "y1": 561.842519683,
+        "fontsize": 8.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 68.23,
+      "overlap_h": 8.0,
+      "overlap_area": 545.82
+    },
+    {
+      "a": {
+        "index": 613,
+        "category": "terah_familytree",
+        "keys": [
+          "Nebaioth"
+        ],
+        "text": "Նեբաոթ",
+        "x0": 3000.2370949459687,
+        "y0": 412.842519683,
+        "x1": 3040.307094945969,
+        "y1": 422.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 732,
+        "category": "pictures_svg",
+        "keys": [
+          "world_population"
+        ],
+        "text": "Աշխարհի բնակչությունը միլիարդներով վերջին 2000 տարիների ընթացքում",
+        "x0": 3021.657940883988,
+        "y0": 415.842519683,
+        "x1": 3395.3579408839882,
+        "y1": 425.842519683,
+        "fontsize": 10,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 18.65,
+      "overlap_h": 7.0,
+      "overlap_area": 130.54
+    },
+    {
+      "a": {
+        "index": 732,
+        "category": "pictures_svg",
+        "keys": [
+          "world_population"
+        ],
+        "text": "Աշխարհի բնակչությունը միլիարդներով վերջին 2000 տարիների ընթացքում",
+        "x0": 3021.657940883988,
+        "y0": 415.842519683,
+        "x1": 3395.3579408839882,
+        "y1": 425.842519683,
+        "fontsize": 10,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 664,
+        "category": "terah_familytree",
+        "keys": [
+          "Havilah"
+        ],
+        "text": "Հավիլա",
+        "x0": 3055.8041527471396,
+        "y0": 412.842519683,
+        "x1": 3094.2541527471394,
+        "y1": 422.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 38.45,
+      "overlap_h": 7.0,
+      "overlap_area": 269.15
+    },
+    {
+      "a": {
+        "index": 145,
+        "category": "adam_moses",
+        "keys": [
+          "years_age"
+        ],
+        "text": "65 տարեկան",
+        "x0": 3118.687393309532,
+        "y0": 125.342519683,
+        "x1": 3177.772393309532,
+        "y1": 134.342519683,
+        "fontsize": 9,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 671,
+        "category": "terah_familytree",
+        "keys": [
+          "Methushael"
+        ],
+        "text": "Մեթուշայել",
+        "x0": 3168.4196799097153,
+        "y0": 123.64251968300002,
+        "x1": 3222.5696799097154,
+        "y1": 133.64251968300002,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 9.35,
+      "overlap_h": 8.3,
+      "overlap_area": 77.63
+    },
+    {
+      "a": {
+        "index": 677,
+        "category": "terah_familytree",
+        "keys": [
+          "Jabal"
+        ],
+        "text": "Հաբալ",
+        "x0": 3124.627622108544,
+        "y0": 152.44251968300003,
+        "x1": 3156.847622108544,
+        "y1": 162.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 674,
+        "category": "terah_familytree",
+        "keys": [
+          "Tubal-cain"
+        ],
+        "text": "Թուբալ-Կայեն",
+        "x0": 3149.993268349481,
+        "y0": 152.44251968300003,
+        "x1": 3219.0932683494807,
+        "y1": 162.44251968300003,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 6.85,
+      "overlap_h": 10.0,
+      "overlap_area": 68.54
+    },
+    {
+      "a": {
+        "index": 142,
+        "category": "adam_moses",
+        "keys": [
+          "years_age"
+        ],
+        "text": "70 տարեկան",
+        "x0": 3154.279480880293,
+        "y0": 104.842519683,
+        "x1": 3213.364480880293,
+        "y1": 113.842519683,
+        "fontsize": 9,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 670,
+        "category": "terah_familytree",
+        "keys": [
+          "Mehujael"
+        ],
+        "text": "Մեհուջաել",
+        "x0": 3202.5139145904177,
+        "y0": 110.442519683,
+        "x1": 3254.1839145904178,
+        "y1": 120.442519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 10.85,
+      "overlap_h": 3.4,
+      "overlap_area": 36.89
+    }
+  ]
+}

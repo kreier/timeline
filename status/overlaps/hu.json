@@ -1,0 +1,185 @@
+{
+  "language": "hu",
+  "language_name": "Hungarian (Magyar)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 5,
+  "overlaps": [
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "A „hidegháborúként” emlegetett geopolitikai helyzet, 1945–1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 375.57063183152184,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Mameluk Szultánság",
+        "x0": 359.8715113850956,
+        "y0": 142.842519683,
+        "x1": 454.1115113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 15.7,
+      "overlap_h": 10.0,
+      "overlap_area": 156.99
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "A nemzetek meghatározott idejének vége (Lukács 21:24), Isten Királysága uralkodni kezd az égben, i. sz. 1914-ben",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 603.3157669613992,
+        "y1": 470.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "Hidzsra – utazás Mekkából Medinába, 622. július 16.",
+        "x0": 596.2924686415852,
+        "y0": 462.042519683,
+        "x1": 819.6724686415853,
+        "y1": 472.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.02,
+      "overlap_h": 8.8,
+      "overlap_area": 61.81
+    },
+    {
+      "a": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "Észak királya Dániel 11-ből",
+        "x0": 403.41506620930727,
+        "y0": 346.842519683,
+        "x1": 523.9150662093073,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "I. Szeleukosz Nikatór (5. vers) Szíriától III. Antiokhoszig (10. vers) és IV. Szeleukoszig (18., 19. vers) egészen Octavianusig (20. vers) és Tiberiusig (21-24. vers)",
+        "x0": 465.6857479155203,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 356.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.23,
+      "overlap_h": 10.0,
+      "overlap_area": 582.29
+    },
+    {
+      "a": {
+        "index": 524,
+        "category": "periods",
+        "keys": [
+          "black_death"
+        ],
+        "text": "Fekete halál 1346-1353",
+        "x0": 429.52540806053463,
+        "y0": 129.64251968300002,
+        "x1": 529.0654080605347,
+        "y1": 139.64251968300002,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 352,
+        "category": "people",
+        "keys": [
+          "Al-Khwarizmi"
+        ],
+        "text": "al-Hvárizmi megírja az Al-Dzsabr (algebra) című művet",
+        "x0": 505.5180660206304,
+        "y0": 130.842519683,
+        "x1": 737.1780660206305,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.55,
+      "overlap_h": 8.8,
+      "overlap_area": 207.22
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manethón írja az Aegyptiacát",
+        "x0": 1209.205609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Püthagorasz kb. i. e. 570 – kb. i. e. 495",
+        "x0": 1315.2939593759831,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.64,
+      "overlap_h": 2.8,
+      "overlap_area": 49.4
+    }
+  ]
+}

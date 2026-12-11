@@ -1,0 +1,750 @@
+{
+  "language": "kg",
+  "language_name": "Kikongo",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 21,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "Kibuka ya nene me guluka na Armagedoni (Kusonga 7:9, 14; Bankunga 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 375.5648742041521,
+        "y1": 416.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "pene-pene ya 481/509 – 843, Ba-Merovingien tii na 751, na nima Ba-Karolingien",
+        "x0": 363.0334088004235,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 418.64251968299993,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.53,
+      "overlap_h": 8.2,
+      "overlap_area": 102.76
+    },
+    {
+      "a": {
+        "index": 230,
+        "category": "reference_events",
+        "keys": [
+          "peace_security"
+        ],
+        "text": "“Ngemba mpi lutaninu!” (1 Batesalonika 5:3, yai kele mutindu mosi ya mambu yina lenda salama, QfR 26/2, 25/11)",
+        "x0": 55.89199154450341,
+        "y0": 274.842519683,
+        "x1": 545.1219915445029,
+        "y1": 284.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 350,
+        "category": "people",
+        "keys": [
+          "Genghis"
+        ],
+        "text": "Genghis Khan",
+        "x0": 468.55685941572943,
+        "y0": 268.842519683,
+        "x1": 528.0068594157294,
+        "y1": 278.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 59.45,
+      "overlap_h": 4.0,
+      "overlap_area": 237.8
+    },
+    {
+      "a": {
+        "index": 220,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation2"
+        ],
+        "text": "“Mbalula ya Nsi-Ntoto ya Mpa ya Masonuku ya Santu” yina bo me yidika diaka basikaka na lukutakanu ya mvula na mvula 2013, bo me yidika yo sambu na kusadila na ba-apareyi mpi na Internet",
+        "x0": 65.88627973824036,
+        "y0": 208.842519683,
+        "x1": 887.6362797382387,
+        "y1": 218.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 360,
+        "category": "objects",
+        "keys": [
+          "codex_vaticanus"
+        ],
+        "text": "Codex Vaticanus ya bo sonikaka",
+        "x0": 862.3726976618211,
+        "y0": 212.44251968300003,
+        "x1": 1000.0126976618211,
+        "y1": 222.44251968300003,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 25.26,
+      "overlap_h": 6.4,
+      "overlap_area": 161.69
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "“Mbalula ya Nsi-Ntoto ya Mpa ya Masonuku ya Santu” basikaka na Manchester, Angleterre na Yuni 18, 1960, vutulaka diaka zina Yehowa na bisika mingi ya Biblia",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 778.6342331949954,
+        "y1": 206.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "Yoane sonikaka “Kusonga” ntangu yandi vandaka na kimpika na Patmosi 96-98 T.B.",
+        "x0": 756.6034894191455,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 200.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.03,
+      "overlap_h": 4.0,
+      "overlap_area": 88.12
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "Situasio ya geopolitique ya bo me binga “Mvita ya Madidi” 1945-1991",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 394.42063183152186,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "Kimfumu ya Mamluki",
+        "x0": 359.2865113850956,
+        "y0": 142.842519683,
+        "x1": 454.6965113850956,
+        "y1": 152.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 35.13,
+      "overlap_h": 10.0,
+      "overlap_area": 351.34
+    },
+    {
+      "a": {
+        "index": 382,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Mvita ya Zole ya Nsi-Ntoto – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 514.842519683,
+        "x1": 271.4215083120392,
+        "y1": 524.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 436,
+        "category": "periods",
+        "keys": [
+          "ming-dynasty_c"
+        ],
+        "text": "Kimfumu ya Ming na Chine ya Ntama",
+        "x0": 265.5966155786615,
+        "y0": 514.842519683,
+        "x1": 414.2316155786615,
+        "y1": 523.842519683,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 5.82,
+      "overlap_h": 9.0,
+      "overlap_area": 52.42
+    },
+    {
+      "a": {
+        "index": 400,
+        "category": "periods",
+        "keys": [
+          "ww2"
+        ],
+        "text": "Mvita ya Zole ya Nsi-Ntoto – 1939–1945",
+        "x0": 104.45150831203914,
+        "y0": 130.842519683,
+        "x1": 271.4215083120392,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 345,
+        "category": "people",
+        "keys": [
+          "Copernicus"
+        ],
+        "text": "Nicolaus Copernicus",
+        "x0": 266.85240965408855,
+        "y0": 130.842519683,
+        "x1": 357.71240965408856,
+        "y1": 140.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.57,
+      "overlap_h": 10.0,
+      "overlap_area": 45.69
+    },
+    {
+      "a": {
+        "index": 431,
+        "category": "periods",
+        "keys": [
+          "Angloamerica2"
+        ],
+        "text": "Ngolo ya Nsi-Ntoto ya Mvimba ya Anglo-Amerika ke monisama na makulu ya kibende ya kuvukisa ti ntoto ya tuma na mbikudulu ya Daniele 2:33, 41-43",
+        "x0": 118.03125864672958,
+        "y0": 448.842519683,
+        "x1": 759.7312586467292,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 422,
+        "category": "periods",
+        "keys": [
+          "daniel2_iron_c"
+        ],
+        "text": "Makulu ya kibende katuka na Daniele 2",
+        "x0": 699.1017072362146,
+        "y0": 448.842519683,
+        "x1": 874.3617072362146,
+        "y1": 458.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 60.63,
+      "overlap_h": 10.0,
+      "overlap_area": 606.3
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "Mvita ya Ntete ya Nsi-Ntoto – 1914–1918",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 290.57327953008655,
+        "y1": 536.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 279.8451334404156,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 538.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.73,
+      "overlap_h": 8.8,
+      "overlap_area": 94.41
+    },
+    {
+      "a": {
+        "index": 487,
+        "category": "periods",
+        "keys": [
+          "inca_empire"
+        ],
+        "text": "1438 – 1533",
+        "x0": 379.14891488345756,
+        "y0": 422.44251968299994,
+        "x1": 430.52891488345756,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 491,
+        "category": "periods",
+        "keys": [
+          "Teotihuacan"
+        ],
+        "text": "Mbanza ya kuluta nene na Amerika, bapiramide tungamaka pene-pene ya 200 T.B.",
+        "x0": 402.6674725555123,
+        "y0": 422.44251968299994,
+        "x1": 751.8774725555121,
+        "y1": 432.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 27.86,
+      "overlap_h": 10.0,
+      "overlap_area": 278.61
+    },
+    {
+      "a": {
+        "index": 391,
+        "category": "periods",
+        "keys": [
+          "circumcision"
+        ],
+        "text": "Diambu ya luyotisu na Antioshe, lukutakanu na Yeruzalemi pene-pene ya 49 T.B.",
+        "x0": 794.7344477417191,
+        "y0": 118.842519683,
+        "x1": 1135.724447741719,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 358,
+        "category": "objects",
+        "keys": [
+          "dead_sea_scrolls"
+        ],
+        "text": "Barulo ya Nzadi-Mungwa ya Kufwa yina bo sonikaka",
+        "x0": 1079.5313744122368,
+        "y0": 118.842519683,
+        "x1": 1300.0813744122368,
+        "y1": 128.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 56.19,
+      "overlap_h": 10.0,
+      "overlap_area": 561.93
+    },
+    {
+      "a": {
+        "index": 517,
+        "category": "periods",
+        "keys": [
+          "vandals_c"
+        ],
+        "text": "Ba-Vandali",
+        "x0": 874.9824610176205,
+        "y0": 297.64251968299993,
+        "x1": 923.5324610176204,
+        "y1": 307.64251968299993,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 341,
+        "category": "people",
+        "keys": [
+          "Ptolemy"
+        ],
+        "text": "Ptolémée pene-pene ya 100 – pene-pene ya 170 T.B.",
+        "x0": 886.7068132641625,
+        "y0": 298.842519683,
+        "x1": 1109.5268132641627,
+        "y1": 308.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 36.83,
+      "overlap_h": 8.8,
+      "overlap_area": 324.07
+    },
+    {
+      "a": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "Yezu bakaka mbotika na nsungi ya automne ya mvu 29 T.B.",
+        "x0": 897.0317981987978,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "Biblia ya Wulfila",
+        "x0": 900.1441687612357,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 68.49,
+      "overlap_h": 10.0,
+      "overlap_area": 684.9
+    },
+    {
+      "a": {
+        "index": 488,
+        "category": "periods",
+        "keys": [
+          "gupta_empire_c"
+        ],
+        "text": "Kimfumu ya Gupta",
+        "x0": 898.0964690794925,
+        "y0": 259.24251968299995,
+        "x1": 982.0064690794925,
+        "y1": 269.24251968299995,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 343,
+        "category": "people",
+        "keys": [
+          "Josephus"
+        ],
+        "text": "Yozefo pene-pene ya 37 – pene-pene ya 100 T.B.",
+        "x0": 939.9637596789001,
+        "y0": 262.842519683,
+        "x1": 1144.0237596789002,
+        "y1": 272.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 42.04,
+      "overlap_h": 6.4,
+      "overlap_area": 269.07
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "Manetho sonikaka Aegyptiaca",
+        "x0": 1204.695609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 504.44251968299994,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "Pythagore pene-pene ya 570 – pene-pene ya 495 N.T.B.",
+        "x0": 1241.623959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 497.242519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 91.31,
+      "overlap_h": 2.8,
+      "overlap_area": 255.67
+    },
+    {
+      "a": {
+        "index": 334,
+        "category": "people",
+        "keys": [
+          "confucius"
+        ],
+        "text": "Confucius pene-pene ya 551-479 N.T.B.",
+        "x0": 1295.9001183937605,
+        "y0": 547.2425196830001,
+        "x1": 1464.9001183937605,
+        "y1": 557.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 449,
+        "category": "periods",
+        "keys": [
+          "western-zhou"
+        ],
+        "text": "pene-pene ya 1046-771 N.T.B.",
+        "x0": 1456.0271805552954,
+        "y0": 541.2425196830001,
+        "x1": 1583.6371805552956,
+        "y1": 551.2425196830001,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 8.87,
+      "overlap_h": 4.0,
+      "overlap_area": 35.49
+    },
+    {
+      "a": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "Esdrasi",
+        "x0": 1404.2988777591402,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 64.042519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "Roboami 997-980 (17 bamvula), kumaka ntotila na bamvula 41  ",
+        "x0": 1425.5379079626482,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 68.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.34,
+      "overlap_h": 5.2,
+      "overlap_area": 53.77
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "Kibaka ya Yeruzalemi bo tungaka yo diaka 455 N.T.B.",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1638.2248546998662,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "Davidi 1077-1037 (40 bamvula)",
+        "x0": 1596.4110244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 44.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 41.81,
+      "overlap_h": 10.0,
+      "overlap_area": 418.14
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "Tempelo ya Yeruzalemi bo tungaka yo diaka 515 N.T.B.",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1678.8990893805687,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "Saule 1117-1077 (40 bamvula)",
+        "x0": 1620.8938475406067,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 32.842519683,
+        "fontsize": 10.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 58.01,
+      "overlap_h": 10.0,
+      "overlap_area": 580.05
+    },
+    {
+      "a": {
+        "index": 613,
+        "category": "terah_familytree",
+        "keys": [
+          "Nebaioth"
+        ],
+        "text": "Nebayoti",
+        "x0": 3000.8970949459685,
+        "y0": 412.842519683,
+        "x1": 3039.6470949459685,
+        "y1": 422.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "b": {
+        "index": 732,
+        "category": "pictures_svg",
+        "keys": [
+          "world_population"
+        ],
+        "text": "Ntalu ya bantu na ntoto ya mvimba na bamiliare na bamvula 2000 ya me katuka kuluta",
+        "x0": 3027.4579408839886,
+        "y0": 415.842519683,
+        "x1": 3395.3579408839882,
+        "y1": 425.842519683,
+        "fontsize": 10,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 12.19,
+      "overlap_h": 7.0,
+      "overlap_area": 85.32
+    },
+    {
+      "a": {
+        "index": 732,
+        "category": "pictures_svg",
+        "keys": [
+          "world_population"
+        ],
+        "text": "Ntalu ya bantu na ntoto ya mvimba na bamiliare na bamvula 2000 ya me katuka kuluta",
+        "x0": 3027.4579408839886,
+        "y0": 415.842519683,
+        "x1": 3395.3579408839882,
+        "y1": 425.842519683,
+        "fontsize": 10,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 664,
+        "category": "terah_familytree",
+        "keys": [
+          "Havilah"
+        ],
+        "text": "Havila",
+        "x0": 3061.4141527471397,
+        "y0": 412.842519683,
+        "x1": 3088.6441527471397,
+        "y1": 422.842519683,
+        "fontsize": 10.0,
+        "position": "c",
+        "white_background": false
+      },
+      "overlap_w": 27.23,
+      "overlap_h": 7.0,
+      "overlap_area": 190.61
+    }
+  ]
+}

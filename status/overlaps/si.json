@@ -1,0 +1,1013 @@
+{
+  "language": "si",
+  "language_name": "Sinhala (සිංහල)",
+  "edition": "digital",
+  "min_overlap_pt": 1.0,
+  "textbox_count": 767,
+  "overlap_count": 29,
+  "overlaps": [
+    {
+      "a": {
+        "index": 235,
+        "category": "reference_events",
+        "keys": [
+          "great_crowd"
+        ],
+        "text": "මහත් සමූහයක් හර්–මගෙදොන් යුද්ධයෙන් බේරෙයි (එළිදරව් 7:9, 14; ගීතාවලිය 37:9-11)",
+        "x0": 39.464874204152196,
+        "y0": 406.842519683,
+        "x1": 422.61287420415255,
+        "y1": 415.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 520,
+        "category": "periods",
+        "keys": [
+          "francia"
+        ],
+        "text": "481/509 – 843 පමණ, 751 දක්වා මෙරොවින්ජියන්, පසුව කැරොලින්ජියන්",
+        "x0": 384.8104088004234,
+        "y0": 408.64251968299993,
+        "x1": 700.9534088004233,
+        "y1": 417.64251968299993,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 37.8,
+      "overlap_h": 7.2,
+      "overlap_area": 272.18
+    },
+    {
+      "a": {
+        "index": 219,
+        "category": "reference_events",
+        "keys": [
+          "new_world_translation1"
+        ],
+        "text": "1960 ජූනි 18 වැනිදා එංගලන්තයේ මැන්චෙස්ටර්හිදී නිකුත් කළ “ශුද්ධ ලියවිල්ලේ නව ලෝක පරිවර්තනය” බයිබලයේ බොහෝ කොටස්වල යෙහෝවා යන නාමය නැවත හඳුන්වා දෙයි",
+        "x0": 95.06423319499667,
+        "y0": 196.842519683,
+        "x1": 881.4572331949962,
+        "y1": 205.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 402,
+        "category": "periods",
+        "keys": [
+          "john"
+        ],
+        "text": "ක්‍රි.ව. 96-98 පැට්මොස් දූපතේ පිටුවහල්ව සිටියදී යොහන් “එළිදරව්” පොත ලියයි",
+        "x0": 757.9294894191453,
+        "y0": 190.842519683,
+        "x1": 1108.8934894191452,
+        "y1": 199.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 123.53,
+      "overlap_h": 3.0,
+      "overlap_area": 370.58
+    },
+    {
+      "a": {
+        "index": 401,
+        "category": "periods",
+        "keys": [
+          "cold_war"
+        ],
+        "text": "1945-1991 \"සීතල යුද්ධය\" ලෙස නම් කරන ලද භූ දේශපාලනික තත්ත්වය",
+        "x0": 101.53063183152194,
+        "y0": 142.842519683,
+        "x1": 422.0566318315219,
+        "y1": 151.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 496,
+        "category": "periods",
+        "keys": [
+          "Mamluk_c"
+        ],
+        "text": "මාම්ලුක් සුල්තාන් රාජ්‍යය",
+        "x0": 351.2500113850956,
+        "y0": 142.842519683,
+        "x1": 462.7330113850956,
+        "y1": 151.842519683,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 70.81,
+      "overlap_h": 9.0,
+      "overlap_area": 637.26
+    },
+    {
+      "a": {
+        "index": 411,
+        "category": "periods",
+        "keys": [
+          "king_north4"
+        ],
+        "text": "සෝවියට් සංගමය 1945-1991 (දානියෙල් 11:32-39, 40b, 41)",
+        "x0": 101.53063183152194,
+        "y0": 346.842519683,
+        "x1": 355.69963183152186,
+        "y1": 355.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "සෙලියුකස් I නිකේටර් (5 පදය), සිරියාවේ සිට III වන ඇන්ටියෝකස් (10 පදය) සහ IV වන සෙලියුකස් (18, 19 පද) හරහා ඔක්ටේවියන් (20 පදය) සහ ටයිබීරියස් (21-24 පද) දක්වා",
+        "x0": 350.78674791551987,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 355.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.91,
+      "overlap_h": 9.0,
+      "overlap_area": 44.22
+    },
+    {
+      "a": {
+        "index": 381,
+        "category": "periods",
+        "keys": [
+          "ww1"
+        ],
+        "text": "පළමු ලෝක යුද්ධය – 1914-1918 ක්‍රි.ව.",
+        "x0": 118.19327953008647,
+        "y0": 526.842519683,
+        "x1": 291.3442795300864,
+        "y1": 535.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 505,
+        "category": "periods",
+        "keys": [
+          "le_dynasty"
+        ],
+        "text": "1428–1527",
+        "x0": 280.73113344041565,
+        "y0": 528.042519683,
+        "x1": 326.4151334404156,
+        "y1": 537.042519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.61,
+      "overlap_h": 7.8,
+      "overlap_area": 82.78
+    },
+    {
+      "a": {
+        "index": 201,
+        "category": "reference_events",
+        "keys": [
+          "event_1914"
+        ],
+        "text": "ජාතීන්ගේ කාලය අවසානයේදී (ලූක් 21:24), දෙවිගේ රාජ්‍යය ස්වර්ගයේ පාලනය කිරීමට පටන් ගනී 1914 ක්‍රි.ව.",
+        "x0": 120.09576696139938,
+        "y0": 460.842519683,
+        "x1": 601.8657669613993,
+        "y1": 469.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 223,
+        "category": "reference_events",
+        "keys": [
+          "hijrah"
+        ],
+        "text": "හිජ්රා - 622 ජූලි 16 වන දින මක්කම සිට මදීනාව දක්වා ගමන් කිරීම",
+        "x0": 515.8954686415854,
+        "y0": 462.042519683,
+        "x1": 819.6724686415852,
+        "y1": 471.042519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 85.97,
+      "overlap_h": 7.8,
+      "overlap_area": 670.57
+    },
+    {
+      "a": {
+        "index": 707,
+        "category": "pictures",
+        "keys": [],
+        "text": "1686",
+        "x0": 228.74901153655415,
+        "y0": 57.042519683,
+        "x1": 241.35141153655414,
+        "y1": 62.942519683,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 346,
+        "category": "people",
+        "keys": [
+          "Galileo"
+        ],
+        "text": "ගැලීලියෝ ගැලීලි",
+        "x0": 234.946732859452,
+        "y0": 58.842519683000006,
+        "x1": 307.882732859452,
+        "y1": 67.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 6.4,
+      "overlap_h": 4.1,
+      "overlap_area": 26.26
+    },
+    {
+      "a": {
+        "index": 408,
+        "category": "periods",
+        "keys": [
+          "king_north"
+        ],
+        "text": "සෙලියුකස් I නිකේටර් (5 පදය), සිරියාවේ සිට III වන ඇන්ටියෝකස් (10 පදය) සහ IV වන සෙලියුකස් (18, 19 පද) හරහා ඔක්ටේවියන් (20 පදය) සහ ටයිබීරියස් (21-24 පද) දක්වා",
+        "x0": 350.78674791551987,
+        "y0": 346.842519683,
+        "x1": 1126.41574791552,
+        "y1": 355.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 406,
+        "category": "periods",
+        "keys": [
+          "king_north_light_c"
+        ],
+        "text": "දානියෙල් 11 සිට උතුරේ රජු",
+        "x0": 402.6000662093073,
+        "y0": 346.842519683,
+        "x1": 524.7300662093073,
+        "y1": 355.842519683,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 122.13,
+      "overlap_h": 9.0,
+      "overlap_area": 1099.17
+    },
+    {
+      "a": {
+        "index": 481,
+        "category": "periods",
+        "keys": [
+          "mongol_empire"
+        ],
+        "text": "මොංගල් අධිරාජ්‍යය 1206 – 1294 ක්‍රි.ව.",
+        "x0": 506.18528898217363,
+        "y0": 238.842519683,
+        "x1": 683.2152889821737,
+        "y1": 247.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 351,
+        "category": "people",
+        "keys": [
+          "Dionysius_Exiguus"
+        ],
+        "text": "ඇනෝ ඩොමිනිගේ නව නිපැයුම්කරු වන ඩයොනිසියස් එක්සිගුස්",
+        "x0": 629.5096993998309,
+        "y0": 238.842519683,
+        "x1": 906.9256993998308,
+        "y1": 247.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 53.71,
+      "overlap_h": 9.0,
+      "overlap_area": 483.35
+    },
+    {
+      "a": {
+        "index": 208,
+        "category": "reference_events",
+        "keys": [
+          "aleppo_codex"
+        ],
+        "text": "ඇලෙප්පෝ කෝඩෙක්ස් 920 පමණ",
+        "x0": 664.5181850989915,
+        "y0": 70.842519683,
+        "x1": 811.7581850989915,
+        "y1": 79.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 214,
+        "category": "reference_events",
+        "keys": [
+          "cornelius"
+        ],
+        "text": "ක්‍රි.ව. 36දී සති 70 අවසානයේදී කොර්නේලියස් බව්තීස්ම විය (දානියෙල් 9:24)",
+        "x0": 804.5889353696,
+        "y0": 70.842519683,
+        "x1": 1140.4329353696,
+        "y1": 79.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 7.17,
+      "overlap_h": 9.0,
+      "overlap_area": 64.52
+    },
+    {
+      "a": {
+        "index": 465,
+        "category": "periods",
+        "keys": [
+          "tang-dynasty1_c"
+        ],
+        "text": "ටැන්ග්",
+        "x0": 792.953248044636,
+        "y0": 526.842519683,
+        "x1": 819.935248044636,
+        "y1": 535.842519683,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "ගල්බා, ඔතෝ සහ විටෙලියස් (සතර අධිරාජ්‍යයන්ගේ වසර) 68-69 ක්‍රි.ව.",
+        "x0": 808.3164679238461,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 542.4425196829999,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": false
+      },
+      "overlap_w": 11.62,
+      "overlap_h": 2.4,
+      "overlap_area": 27.89
+    },
+    {
+      "a": {
+        "index": 533,
+        "category": "caesars",
+        "keys": [
+          "Galba-Otho-Vitellius",
+          "CE"
+        ],
+        "text": "ගල්බා, ඔතෝ සහ විටෙලියස් (සතර අධිරාජ්‍යයන්ගේ වසර) 68-69 ක්‍රි.ව.",
+        "x0": 808.3164679238461,
+        "y0": 533.4425196829999,
+        "x1": 1124.243467923846,
+        "y1": 542.4425196829999,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": false
+      },
+      "b": {
+        "index": 344,
+        "category": "people",
+        "keys": [
+          "Cicero"
+        ],
+        "text": "සිසෙරෝ ක්‍රි.පූ. 106–43",
+        "x0": 1119.3962111785509,
+        "y0": 534.042519683,
+        "x1": 1221.231211178551,
+        "y1": 543.042519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.85,
+      "overlap_h": 8.4,
+      "overlap_area": 40.72
+    },
+    {
+      "a": {
+        "index": 247,
+        "category": "events",
+        "keys": [
+          "wulfila"
+        ],
+        "text": "වුල්ෆිලා බයිබලය",
+        "x0": 892.9171687612358,
+        "y0": 34.842519683,
+        "x1": 968.6341687612357,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 374,
+        "category": "periods",
+        "keys": [
+          "69weeks"
+        ],
+        "text": "ක්‍රි.ව. 29 සරත් සෘතුවේදී යේසුස් බව්තීස්ම විය",
+        "x0": 939.9127981987979,
+        "y0": 34.842519683,
+        "x1": 1146.2017981987979,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 28.72,
+      "overlap_h": 9.0,
+      "overlap_area": 258.49
+    },
+    {
+      "a": {
+        "index": 236,
+        "category": "reference_events",
+        "keys": [
+          "tres_zapotes"
+        ],
+        "text": "සැප්තැම්බර් 3, ක්‍රි.පූ. 32",
+        "x0": 1184.6149760303622,
+        "y0": 202.842519683,
+        "x1": 1293.5869760303622,
+        "y1": 211.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 277,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Hezekiah",
+          "years"
+        ],
+        "text": "හෙසකියා ෭෪෬-෭෧෬ (෨෯ අවුරුදු),   ෨෫ වන වියේදී රජ විය",
+        "x0": 1283.462245976166,
+        "y0": 202.842519683,
+        "x1": 1553.1112459761662,
+        "y1": 211.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 10.12,
+      "overlap_h": 9.0,
+      "overlap_area": 91.12
+    },
+    {
+      "a": {
+        "index": 349,
+        "category": "people",
+        "keys": [
+          "Manetho"
+        ],
+        "text": "මැනතෝ ඊජිප්ටියාකා ලියයි",
+        "x0": 1215.764609092939,
+        "y0": 494.44251968299994,
+        "x1": 1332.935609092939,
+        "y1": 503.44251968299994,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 342,
+        "category": "people",
+        "keys": [
+          "Pythagoras"
+        ],
+        "text": "පයිතගරස් ක්‍රි.පූ. 570–495 පමණ",
+        "x0": 1328.702959375983,
+        "y0": 487.242519683,
+        "x1": 1475.3039593759831,
+        "y1": 496.242519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 4.23,
+      "overlap_h": 1.8,
+      "overlap_area": 7.62
+    },
+    {
+      "a": {
+        "index": 454,
+        "category": "periods",
+        "keys": [
+          "western-han"
+        ],
+        "text": "ක්‍රි.පූ. 207 – ක්‍රි.ව. 9",
+        "x0": 1278.8073745566926,
+        "y0": 562.842519683,
+        "x1": 1376.7273745566927,
+        "y1": 571.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 336,
+        "category": "people",
+        "keys": [
+          "Zerubbabel"
+        ],
+        "text": "සෙරුබාබෙල් (ලූක් 3:27)",
+        "x0": 1353.6343761060257,
+        "y0": 564.042519683,
+        "x1": 1457.2333761060256,
+        "y1": 573.042519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 23.09,
+      "overlap_h": 7.8,
+      "overlap_area": 180.13
+    },
+    {
+      "a": {
+        "index": 330,
+        "category": "books",
+        "keys": [
+          "Ezra"
+        ],
+        "text": "එස්රා",
+        "x0": 1412.04687775914,
+        "y0": 54.042519683,
+        "x1": 1435.87887775914,
+        "y1": 63.042519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 265,
+        "category": "kings",
+        "keys": [
+          "became_king",
+          "age_kings",
+          "Rehoboam",
+          "years"
+        ],
+        "text": "රෙහොබෝවම් ෯෯෭-෯෮෦ (෧෭ අවුරුදු),   ෪෧ වන වියේදී රජ විය",
+        "x0": 1413.110907962648,
+        "y0": 58.842519683000006,
+        "x1": 1697.897907962648,
+        "y1": 67.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 22.77,
+      "overlap_h": 4.2,
+      "overlap_area": 95.63
+    },
+    {
+      "a": {
+        "index": 205,
+        "category": "reference_events",
+        "keys": [
+          "event_jerusalem_rebuilt"
+        ],
+        "text": "ක්‍රි.පූ. 455 යෙරුසලමේ පවුර නැවත ගොඩනඟන ලදී",
+        "x0": 1416.4248546998663,
+        "y0": 34.842519683,
+        "x1": 1649.0118546998663,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 263,
+        "category": "kings",
+        "keys": [
+          "David",
+          "years"
+        ],
+        "text": "දාවිත් ෧෦෭෭-෧෦෩෭ (෪෦ අවුරුදු)",
+        "x0": 1599.4880244201383,
+        "y0": 34.842519683,
+        "x1": 1728.8810244201384,
+        "y1": 43.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 49.52,
+      "overlap_h": 9.0,
+      "overlap_area": 445.71
+    },
+    {
+      "a": {
+        "index": 206,
+        "category": "reference_events",
+        "keys": [
+          "event_temple_rebuilt"
+        ],
+        "text": "ක්‍රි.පූ. 515 යෙරුසලමේ දේවමාළිගාව නැවත ගොඩනඟන ලදී",
+        "x0": 1449.2790893805686,
+        "y0": 22.842519683,
+        "x1": 1715.2470893805687,
+        "y1": 31.842519683,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 262,
+        "category": "kings",
+        "keys": [
+          "Saul",
+          "years"
+        ],
+        "text": "සාවුල් ෧෧෧෭-෧෦෭෭ (෪෦ අවුරුදු)",
+        "x0": 1621.7148475406068,
+        "y0": 22.842519683,
+        "x1": 1750.7838475406068,
+        "y1": 31.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 93.53,
+      "overlap_h": 9.0,
+      "overlap_area": 841.79
+    },
+    {
+      "a": {
+        "index": 469,
+        "category": "periods",
+        "keys": [
+          "gonghe"
+        ],
+        "text": "ගොංහේ රීජන්සි ක්‍රි.පූ. 841-828",
+        "x0": 1625.967121016115,
+        "y0": 529.2425196830001,
+        "x1": 1765.323121016115,
+        "y1": 538.2425196830001,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 198,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෧෫෯෩ දක්වා ෧෪෭෩ ක්‍රි.පූ. - ෧෨෦ අවුරුදු",
+        "x0": 1701.4137964332426,
+        "y0": 522.342519683,
+        "x1": 1967.6217964332427,
+        "y1": 534.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 63.91,
+      "overlap_h": 5.1,
+      "overlap_area": 325.94
+    },
+    {
+      "a": {
+        "index": 368,
+        "category": "periods",
+        "keys": [
+          "wilderness"
+        ],
+        "text": "ඊශ්‍රායෙල් පාළුකරයේ 1513 සිට 1473 දක්වා ක්‍රි.පූ. - අවුරුදු 40 යි",
+        "x0": 1675.5755817222487,
+        "y0": 423.64251968299993,
+        "x1": 1967.8955817222486,
+        "y1": 432.64251968299993,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 186,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෦෧෮ දක්වා ෧෮෪෩ ක්‍රි.පූ. - ෧෭෫ අවුරුදු",
+        "x0": 1919.4712873953604,
+        "y0": 428.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 440.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 48.42,
+      "overlap_h": 4.3,
+      "overlap_area": 208.22
+    },
+    {
+      "a": {
+        "index": 369,
+        "category": "periods",
+        "keys": [
+          "timespan_judges2"
+        ],
+        "text": "විනිශ්චයකරුවන්ගේ කාලය",
+        "x0": 1812.6410188361647,
+        "y0": 435.64251968299993,
+        "x1": 1932.2150188361647,
+        "y1": 444.64251968299993,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "b": {
+        "index": 186,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෦෧෮ දක්වා ෧෮෪෩ ක්‍රි.පූ. - ෧෭෫ අවුරුදු",
+        "x0": 1919.4712873953604,
+        "y0": 428.342519683,
+        "x1": 2170.2232873953603,
+        "y1": 440.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 12.74,
+      "overlap_h": 4.7,
+      "overlap_area": 59.9
+    },
+    {
+      "a": {
+        "index": 699,
+        "category": "pictures",
+        "keys": [],
+        "text": "Amarna EA 330",
+        "x0": 1864.5949158020858,
+        "y0": 301.842519683,
+        "x1": 1903.2281158020858,
+        "y1": 307.74251968299995,
+        "fontsize": 5.9,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 168,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෩෦෩ දක්වා ෧෮෩෯ ක්‍රි.පූ. - ෪෬෪ අවුරුදු",
+        "x0": 1886.8490050833136,
+        "y0": 292.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 304.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 16.38,
+      "overlap_h": 3.0,
+      "overlap_area": 49.14
+    },
+    {
+      "a": {
+        "index": 168,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෩෦෩ දක්වා ෧෮෩෯ ක්‍රි.පූ. - ෪෬෪ අවුරුදු",
+        "x0": 1886.8490050833136,
+        "y0": 292.842519683,
+        "x1": 2168.0330050833136,
+        "y1": 304.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 250,
+        "category": "judges",
+        "keys": [
+          "Othniel"
+        ],
+        "text": "ඔත්නියෙල්",
+        "x0": 1919.5081624199695,
+        "y0": 298.842519683,
+        "x1": 1965.2551624199696,
+        "y1": 307.842519683,
+        "fontsize": 9.0,
+        "position": "c",
+        "white_background": true
+      },
+      "overlap_w": 45.75,
+      "overlap_h": 6.0,
+      "overlap_area": 274.48
+    },
+    {
+      "a": {
+        "index": 356,
+        "category": "people",
+        "keys": [
+          "life-expectancy"
+        ],
+        "text": "ආයු අපේක්ෂාව අවුරුදු 75 යි",
+        "x0": 1894.4059303020606,
+        "y0": 364.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 373.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 177,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෨෦෭ දක්වා ෧෯෭෭ ක්‍රි.පූ. - ෨෩෦ අවුරුදු",
+        "x0": 1989.8577448489293,
+        "y0": 354.342519683,
+        "x1": 2243.5977448489293,
+        "y1": 366.342519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 30.28,
+      "overlap_h": 1.5,
+      "overlap_area": 45.42
+    },
+    {
+      "a": {
+        "index": 162,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෩෬෮ දක්වා ෧෯෩෦ ක්‍රි.පූ. - ෪෩෮ අවුරුදු",
+        "x0": 1937.7339276823786,
+        "y0": 251.842519683,
+        "x1": 2217.861927682379,
+        "y1": 263.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 325,
+        "category": "books",
+        "keys": [
+          "Ruth"
+        ],
+        "text": "රූත්",
+        "x0": 1939.4900680262856,
+        "y0": 250.84251968299998,
+        "x1": 1957.1660680262855,
+        "y1": 259.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 17.68,
+      "overlap_h": 8.0,
+      "overlap_area": 141.41
+    },
+    {
+      "a": {
+        "index": 355,
+        "category": "people",
+        "keys": [
+          "life-expectancy2"
+        ],
+        "text": "(ගීතාවලිය 90:10)",
+        "x0": 1944.9769303020607,
+        "y0": 376.842519683,
+        "x1": 2020.1359303020606,
+        "y1": 385.842519683,
+        "fontsize": 9.0,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 180,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෧෭෭ දක්වා ෨෦෨෯ ක්‍රි.පූ. - ෧෪෮ අවුරුදු",
+        "x0": 2017.1190378077524,
+        "y0": 374.842519683,
+        "x1": 2272.0710378077524,
+        "y1": 386.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "overlap_w": 3.02,
+      "overlap_h": 9.0,
+      "overlap_area": 27.15
+    },
+    {
+      "a": {
+        "index": 156,
+        "category": "adam_moses",
+        "keys": [],
+        "text": "෨෯෭෦ දක්වා ෨෦෨෦ ක්‍රි.පූ. - ෯෫෦ අවුරුදු",
+        "x0": 2022.0192797034326,
+        "y0": 210.842519683,
+        "x1": 2267.1432797034327,
+        "y1": 222.842519683,
+        "fontsize": 12,
+        "position": "l",
+        "white_background": true
+      },
+      "b": {
+        "index": 387,
+        "category": "periods",
+        "keys": [
+          "joshua"
+        ],
+        "text": "අවුරුදු 110 යි",
+        "x0": 2024.0509312306262,
+        "y0": 212.44251968300003,
+        "x1": 2083.7749312306264,
+        "y1": 221.44251968300003,
+        "fontsize": 9.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 59.72,
+      "overlap_h": 9.0,
+      "overlap_area": 537.52
+    },
+    {
+      "a": {
+        "index": 685,
+        "category": "terah_familytree",
+        "keys": [
+          "Cush_fn"
+        ],
+        "text": "7) ඉතියෝපියානුවෝ [කූෂ්වරු]: 2 රාජාවලිය 19:9",
+        "x0": 2998.3692718255006,
+        "y0": 553.842519683,
+        "x1": 3161.5252718255006,
+        "y1": 560.842519683,
+        "fontsize": 7.0,
+        "position": "r",
+        "white_background": true
+      },
+      "b": {
+        "index": 681,
+        "category": "terah_familytree",
+        "keys": [
+          "Aram_fn"
+        ],
+        "text": "3) අරමියවරු: හොෂෙයා 12:12",
+        "x0": 3135.261916328427,
+        "y0": 553.842519683,
+        "x1": 3237.4969163284272,
+        "y1": 560.842519683,
+        "fontsize": 7.0,
+        "position": "r",
+        "white_background": true
+      },
+      "overlap_w": 26.26,
+      "overlap_h": 7.0,
+      "overlap_area": 183.84
+    }
+  ]
+}
